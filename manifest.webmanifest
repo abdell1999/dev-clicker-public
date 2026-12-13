@@ -1,0 +1,20 @@
+{
+  "name": "NO RESPONSE: Job Not Found",
+  "short_name": "NO RESPONSE",
+  "description": "Un clicker pixel art sobre ATS, cafés y ofertas junior imposibles. Todo es ficción.",
+  "lang": "es",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101018",
+  "theme_color": "#101018",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "no-response/meta/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "no-response/meta/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "no-response/meta/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
