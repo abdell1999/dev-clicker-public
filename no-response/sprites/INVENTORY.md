@@ -30,3 +30,39 @@ Se excluyen por diseño los motivos de terceros del GBA (estante y pantalla de c
 | `orig-papers.png` | `tools/draw_original_layers.py` | — | Abdell | © Abdell, sin licencia declarada en el repo | original, paleta del GBA | dentro de NO RESPONSE |
 | `orig-minibot.png` | `tools/draw_original_layers.py` | — | Abdell | © Abdell, sin licencia declarada en el repo | original, paleta del GBA | dentro de NO RESPONSE |
 | `orig-card.png` | `tools/draw_original_layers.py` | — | Abdell | © Abdell, sin licencia declarada en el repo | original, paleta del GBA | dentro de NO RESPONSE |
+
+## Escena de Mi casa · E6
+
+El archivo src/ui/components/HomeScene.vue contiene un SVG original de 160 × 82 unidades, dibujado con formas geométricas para NO RESPONSE. Incluye la habitación, las variantes de ventana y luz, el mobiliario, el equipo, el trofeo, el gato y el perro. La animación de respiración usa CSS y respeta el movimiento reducido. No incorpora imágenes, fuentes, texturas ni sprites externos.
+
+## Retratos de Mi gente · E7
+
+src/ui/components/PersonAvatar.vue dibuja en SVG de 24 × 24 unidades los retratos originales de Dani, Laura, Sara, Roberto y Lucía. Las variantes usan formas geométricas, colores, peinados, gafas y auriculares propios, sin archivos externos. Mi gente y el móvil comparten estos retratos.
+
+## Oficina interactiva · R2.8
+
+src/ui/components/OfficeObjects.vue contiene tres dibujos SVG originales de 32 × 28 unidades. El portátil, el móvil y el maletín se superponen a la escena. La barra del escritorio reutiliza el atlas de iconos del juego.
+
+## Oficina viva · R2.9
+
+OfficeCast.vue aporta la cafetera, la barra, la pizarra y la mesa en SVG original sobre una cuadrícula de 240 × 144. PersonAvatar.vue amplía los retratos propios a 24 × 32 para los personajes en movimiento. No se necesitan archivos externos.
+
+## Álbum de finales · R2.13
+
+AlbumScene.vue dibuja una ilustración SVG original de 192 × 64 unidades. El atardecer, las ventanas de la ciudad y la mesa con el monitor comparten una composición que varía según vida, universo y desenlace. AlbumPanel.vue reutiliza PersonAvatar.vue para los reencuentros. Sin recursos externos.
+
+## Mundo visual · R2.15
+
+SkyWindow.vue contiene el cielo, la ciudad y la vegetación originales en SVG de 48 × 28. OfficeView.vue coloca el ventanal y tres motivos de empresa en 240 × 144. PixelScene.vue superpone la gorra y el portátil sobre los sprites propios del protagonista en 24 × 32. HomeScene.vue anima las mascotas y el servidor. MilestoneBanner.vue usa confeti CSS. Sin archivos de terceros adicionales.
+
+## Ciudad · R2.16
+
+CityMap.vue dibuja calles, parques y seis edificios originales en SVG. Reutiliza el protagonista propio de char-hero.png. Las bufandas de CityMap.vue y PixelScene.vue son trazados originales. Los retratos proceden de PersonAvatar.vue. Sin recursos externos.
+
+## Salón recreativo · R2.17
+
+ArcadePanel.vue dibuja dos máquinas originales en SVG de 56 × 48 unidades. Los tableros usan CSS y símbolos de texto. Los retratos de los rivales proceden de PersonAvatar.vue. Sin recursos externos.
+
+## Fuera de la oficina · R2.18
+
+HomeScene.vue incluye dos recuerdos enmarcados y una segunda taza en SVG original. SocialPanel.vue utiliza iniciales y estilos propios. Sin recursos externos.
