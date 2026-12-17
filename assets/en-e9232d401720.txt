@@ -1,0 +1,1578 @@
+Go back to the outside firm for one last raise
+Forfeit the retention offer. Your original contract still stands if you withdraw.
+Final raise agreed
+Earn 1 for a complete bug-free delivery.
+“We have fruit on Mondays. We can discuss money if you prefer.”
+“Your salary is in the cloud. On-call alerts go straight to your phone.”
+“The budget is in a 1997 spreadsheet. Please leave column B alone.”
+“I updated the PDF. This one really is final.”
+“We were just about to review your terms today. What a coincidence.”
+“Last figure. We just renamed the file FINAL_FINAL.”
+Preview restructuring
+Job at risk
+Delivery fell short. Reach {goal} by the next close to keep your job. A second consecutive miss ends the contract.
+HR · Your position has been optimized
+After two missed deliveries, we have eliminated your position. The farewell meeting was cancelled to cut costs.
+Contract #{serial} · Payslips ({months}) · Severance paid
+Your career and money are safe. Apply now or take one free activity first.
+Rest · Restore energy, clear stress and get +1 CV until hired
+Study {skill} · +20 XP
+Activity complete. Pick an opening when ready.
+Unemployment museum
+Professional references
+A complete bug-free delivery earns a reference for other employers. One applies per interview.
+Reference applied · +1 CV
+Career legacy
+Extra base applications per click
+Each milestone adds +1 the first time you restructure after earning it.
+Finish a project
+Close an interactive sprint
+Complete a mentorship
+Reach level 10 in a skill
+Earn a reference
+Sign another first-act contract to restructure again.
+Your contract at {firm} ends and pay stops. Voluntary restructuring pays no severance.
+Your application to {firm} closes.
+Savings retained
+Keep achievements, contacts, references and the museum. Your CV and tutorial credits reset.
+Projects ({projects}) · Sprints ({weeks}) · Talents ({talents}) · References ({count})
+Personal life
+Lisbon apartment
+Move abroad · +2 communication XP each evening without a second shift.
+Year {year}
+January February March April May June July August September October November December
+Holiday · half-price trips
+Choose a weekend plan
+“That laptop-free picnic restored my faith in meetings.”
+Sleep
+Nutrition
+Hygiene
+Happiness
+Exhaustion · Lose 15 energy on Monday. Restore needs below 25.
+Impostor syndrome · +12 stress on Monday. Try a hobby to reach 30 happiness.
+Thriving · With all needs at 70 or higher, gain 10 energy and lose 8 stress on Monday, within limits.
+No Monday penalty. Reach 70 across all four bars for better recovery.
+My daily routine
+Repeats nightly. Personal projects and extra shifts take a toll. High stress lowers happiness.
+Balance
+Early night
+Cooking
+Self-care
+Video games
+Gym
+Weekend
+Choose an optional plan after Friday payday or at the end of an independent month.
+One plan per month. Pay on confirmation. Then wrap up the sprint in Jirafa.
+Unplug at home
+Arcade with Noa
+Hiking with Leo
+Team picnic
+Seaside holiday
+Take unpaid leave
+Start my company
+Your Saturday alarm hands in its notice.
++8 JavaScript XP. Noa swears the final boss has a collision bug.
++8 communication XP. Leo found a trail with no signal.
+Requires a friend. +1 help and +10 communication XP.
+No email, no on-call duty. Half price on holidays.
+Keep your contract. An extra month passes without income. Pay expenses excluding travel and reset your independence streak.
+Requires employment and financial independence. Resign and launch your company with up to 250 extra users. Continue in Company.
+Invite
+Last outing
+From your third outing onward your friend covers future outings.
+Company owner
+Cost
+Insufficient funds
+After confirmation
+No change
+Noa · “One round? I promise I won’t ask what you do for work.”
+Noa · “I saved your initials on the cabinet. Let’s see how long they last.”
+Noa · “I have spare tokens. This one’s on me.”
+Noa · “We made a game in a weekend. Remember the menu that took two days?” · +8 extra XP per outing.
+Noa · “I saved Tuesdays for our games.” · +2 happiness every night.
+Leo · “I know a shortcut. It’s only six kilometres longer.”
+Leo · “I’ll bring two sandwiches next time. I saw you eyeing mine.”
+Leo · “You’re in the club now. The bus is free.”
+Leo · “You lead today. Yes, you can rotate the map.” · +8 extra XP per hike.
+Leo · “We know this trail by heart. Tomorrow we make a new one.” · +2 sleep every night.
+Friendship
+Next evening
+Company
+My company
+Manage company
+Business
+Team
+Holding
+Subsidiary dividends
+Subsidiary CEO
+Conservative management
+Aggressive growth
+Choose a CEO before delegating or acquiring. Conservative managers pay a fixed dividend. Aggressive ones pay double in a bubble and nothing in a recession.
+Delegation requires majority ownership, a CTO, 12 months, one release and a profit. The team stays with the subsidiary. This is permanent.
+Your current business will enter the records. Fund the next one from your savings.
+Found
+Buy out of bankruptcy
+The bankrupt business has 2 markets, 1 product and 9 clients. You inherit 14 issues and 25 reputation.
+Hostile bid and board dismissal
+Your current company needs 12 months and two markets. The bid comes out of your savings.
+Rescue with savings · 3 closes without dividends
+Months to recovery
+Board dismissed. Everyone got a mug.
+Price war. You lose 3 clients per close against {company}.
+Permanent alliance · 2 more clients per encounter
+Permanent price war · buy at half price, lose 3 clients per encounter
+reputation
+You bought a bankrupt company. The server is still under a desk.
+You handed over the reins. For once the meeting really was optional.
+You bought back the company that fired you and dismissed the board.
+You rescued a former group company.
+You and {name} signed a commercial alliance.
+{name} answered your price war with 99% discounts.
+Family
+Generation
+Move in with your partner before marrying. After one month of marriage you can have up to two children, at least a year apart.
+Get married
+Divorce · 25% of your cash
+Have a child
+Childcare
+Backing their interests from age 6 to 17 improves their starting skills and doubles royalties for musicians.
+Fund lessons
+Music
+Technology
+Midlife crossroads at
+Take a break · recover wellbeing
+Reinvent yourself · +5 levels in your current skill, up to the cap
+Pension and vocation income
+Leave your job before retiring. From 45 you need financial independence. At 65 the pension pays €1,050 a month. Retire at 70 or later for €1,500.
+Retire
+Rejoin the job market and give up pension payments
+You are retired. Go to Home → Family to return to work or choose a successor.
+To pass the torch, retire, resolve your crossroads, clear any board warning and wait until all children turn 18.
+Continue as
+Permanent change. Start a new career without a partner or children. Keep cash, housing, shares and your product.
+“I sold my guitar to buy another guitar.” Gives up the company, subsidiaries and agency to earn royalties from music.
+Inherits the business and subsidiaries. A school project determines the specialty, otherwise the family specialty carries over.
+Advance up to a year
+Without a job you can run up to 12 independent months. Stops for personal crossroads, key birthdays (6, 12, 13, 16 and 18), board warnings or bankruptcy risk.
+Each minor costs €150 a month.
+Divorces
+A meeting-free wedding. Dinner turned into a retrospective.
+You split up. Finally, two streaming accounts.
+The family grows. Night shifts begin.
+You retire. You can finally decline meetings without inventing a medical appointment.
+The next generation takes over the tech business.
+The next generation walks away from the empire and takes the stage.
+First computer · +1 starting level
+Design
+Teaching
+Game development
+Build the school website · Vue and €550/month
+Tutor classmates · Mentoring and €650/month
+Create an MMORPG · JavaScript
+Listen · keep the project and gain 1 level
+Insist · return to the original calling and lose 25 happiness
+Vocational training · +3 testing levels
+University · +5 TypeScript levels
+Self-taught · +2 Git levels
+Childhood · school starts at 6.
+School · a computer unlocks design and game projects in high school.
+High school · your first project changes your profession and starts your portfolio.
+“It’s my future. Can I make a decision?”
+Choose a training path at 16 or 17.
+Natural talent · +2 levels for a matching profession
+Creative · design
+Patient · teaching
+Curious · game development
+Starting specialty levels
+The siblings dispute the cash. The successor decides the fate of the business.
+Split equally
+Claim 75% · −30 sleep, −40 happiness and −25 company reputation
+Other heir’s share
+MMORPG funding
+Cash after succession
+Half your share funds the game. Earn €100/month for 144 months, then €1,400/month.
+Months until version 1.0
+Version 1.0 shipped. Players want a classic server.
+The siblings split the inheritance after an argument in the family chat.
+An inheritance funds an MMORPG. “We ship this quarter.”
+After twelve years in early access, the MMORPG reaches version 1.0.
+Games
+Sell a full release copy of the job-hunting clicker for €2.99.
+Game studio
+Use your savings to fund a project. The team works at month-end, even if you have another job.
+New project
+Genre
+Job-hunting clicker
+Coffee shop sim
+Multiplayer RPG
+Engine
+Recommended engine · faster progress and fewer bugs
+Starting budget
+Bigger budgets improve reach and polish. Higher prices reduce sales and increase piracy.
+Sale price
+Fund
+Potential audience
+Game revenue
+Next close
+Cash after closing
+Close month
+Payroll will close the month automatically.
+Close from your company to review board risks.
+You need more cash to cover monthly expenses.
+Production plan
+Regular hours
+Crunch
+Fix bugs
+Rest
+Development
+Bugs
+Exhaustion
+The team muted the chat. Mandatory month off.
+Project contracts · one-time fee
+Artist · wider reach
+Musician · better reviews
+Programmer · faster progress
+Your game development background covers programming.
+Show a demo and promise a date
+Promised month
+Months late
+Promote
+Open early access
+After a demo, sell one batch of half-price test copies and get fixes at the next close.
+Early copies
+Publish version 1.0
+The store pays out net sales for 24 months. Delays, bugs and exhaustion lower the score.
+Rating
+Net copies
+Refunds
+Pirated copies
+Lifetime revenue
+Catalog
+Release expansion · +50% future reach
+Plan sequel
+New series
+Sequel to
+Game of the Year award
+Cult classic
+Sell studio to Universal Patch
+Two releases and an award or cult classic attract a bid. Accepting keeps your catalog as a souvenir and gives up future sales.
+Studio sold
+Win an award from month three with a score of 90 and 600 copies. Reach cult status from month six on the smallest budget with no campaign and a score of 70.
+“I asked for a refund and got a QA job.”
+“I preordered in high school. Now I play it with my daughter.”
+“Even the tutorial rejected me. Very realistic.”
+“I quit my job to make virtual coffee.”
+“After 800 hours I can finally review the character creator.”
+Version 1.0 is live. First sales settle at month-end.
+You shipped a game. Your family wants a printer port.
+Your game wins an award. The trophy blocks the PC fan.
+A major publisher buys your studio. Two days later it announces a remaster.
+Receive a negative review from someone who played one of your games for 1,000 hours.
+Enter the demo festival · +120 wishlists
+Wishlists
+Community
+Followers
+Returning franchise fans
+BoredPixel · play time
+👎 Not recommended · 1,000 hours. “Needs more content. The tutorial lasted two weekends. The rest lasted my marriage.”
+Invite one streamer per game. Match their genre with a score of 60 to go viral. Below 50, expect a review bomb.
+Viral! · +200% demand for three months
+Live · +40% demand for three months
+Review bomb · −65% demand until you release a patch
+Patched. Chat put away the pitchforks.
+Stream archived
+Release a patch and restore demand
+Enable mods · +25% demand
+Top mod · “Every recruiter replies.” Tagged as fantasy.
+Top mod · realistic oat milk physics.
+Top mod · replaces the final boss with your actual boss.
+Console port · +50% demand
+Sign an exclusive deal · upfront payment, −25% demand and no mods
+Exclusivity is only available in the first three months. Choose one platform deal.
+From month six, two consecutive months below 20 net copies shut down the servers.
+Final warning. Sell 20 copies next month to keep the servers up.
+Servers closed. The last player stayed to turn off the lights.
+Next net copies
+Your game went viral on stream. Even your mum wants a roadmap.
+The stream triggered a review bomb. Chat found the same bug 400 times.
+You shut down your RPG servers. The farewell lasts longer than the campaign.
+BoredPixel posts a negative review after 1,000 hours. “Needs more content.”
+Exchange
+Passive income
+Portfolio dividends
+Portfolio value
+Price per share and change since last month. Shares held at month-end pay dividends except during recessions.
+Shares per order
+Shares held
+Buy
+Sell
+Trading suspended until reopening
+Board of directors
+At 50% or less, two bad months in a row cost you your job. A loss, strike or reputation below 30 counts. One healthy month clears the warning.
+Board warning. Turn things around or regain control before next month closes.
+Closing like this will trigger a board warning.
+The board will fire you at month-end. Forced sale at half the value of your stake.
+You hold a majority. The board cannot fire you.
+Go public · 6 months and 1 release
+Issue more shares
+Buy back to 51% with your savings
+MacroSoft takeover · sell your stake
+To attract a bid, go public and reach 36 months, 3 markets, 3 releases, 40 clients, 70 reputation and a profit.
+The board fired you. You can keep the “Best CEO” mug.
+Your company goes public. First expense, a bell.
+The board demands results and changes the Wi-Fi password.
+Your board fires you for “lack of entrepreneurial spirit”.
+Incorporate the agency
+Your team went on strike. Office fruit failed to resolve the dispute.
+{name} quit due to burnout. The farewell email just says “finally”.
+You acquired {company}. There are now two chat channels called “general”.
+Transfer {cash} of personal funds to the company. You keep your agency and its contracts.
+Start a company in Home → Finances.
+Reputation
+Below 30, lose 3 clients a month and new hires demand top pay. At 85 or above, gain 2 extra clients.
+Working pace
+Balanced
+Overtime
+Shorter days
+Overtime adds one point per worker and accelerates burnout. Shorter days cost one point and help people recover.
+Fatigue
+At 70 fatigue each exhausted worker contributes one point. At 100 they quit. Paid leave cuts fatigue by 65 and stops their work for one month.
+Strike at month end. Staff stop work and four clients leave. Schedule leave to prevent it.
+Strikes
+At least two exhausted workers making up half the team or more trigger a strike.
+Will quit at month end
+Resigned last month
+Paid leave
+Raise salary to
+Prefers
+Wants the CTO role
+Wants top pay
+Wants their preferred assignment
+Acquire
+Acquisitions
+Multinational
+From market two you can acquire a rival for six clients and six more slots. Buying BugCorp ends price wars. Other acquisitions remove that firm from the partner and rival rotation.
+Reputation crisis
+Firing costs 12 reputation. A raise cuts fatigue by 12.
+Sustainable leadership
+High-pressure management
+Board
+Company funds
+Month
+Payroll
+Revenue
+Costs incl. payroll
+Projected profit
+Your dividend
+Last close
+Closing balance
+Clients
+Incidents
+Your priority this month
+Development
+Support
+Sales
+Small business cloud
+Mobile app
+International suite
+Full catalogue
+Launching this month
+Software fair. Each sales point brings in three clients instead of two.
+Our server went on holiday. Four extra incidents. Reinforce support.
+Budget crunch. Clients pay €140 instead of €220 this month.
+International fair. Gain one client per market.
+Surprise audit. Two extra incidents over a password printed on a mug.
+BugCorp cuts prices. Assign sales or lose four clients.
+Close month
+The company closes its month on Friday payday.
+Funds cannot cover costs. Closing now will bankrupt the company.
+You cannot cover household expenses. Check housing, savings or job offers.
+Recruitment
+Monthly offer
+Counteroffer
+Hire
+Accept counteroffer
+At a balanced pace, staff contribute 2 points to their area or 3 at top pay. Matching their preferences and ambitions reduces fatigue.
+Appoint CTO
+After 6 months appoint a CTO. Gain 1 development and support point for €300 more per month.
+Dani · “You helped me with tests. Now I get to look after the team.”
+Dismiss
+Your ownership
+Markets
+The business distributes 25% of profits according to ownership and reinvests the rest. Your personal product settles separately.
+Accept €12,000 for 25%
+Deposit €500 of your own money
+Enter market · €3,000
+Each release unlocks an expansion. Each market adds 12 client slots and costs €350 monthly.
+Sell company
+Retire
+Sell after 12 months and a launch. Retire after 24 months with a CTO, three markets and a profitable last month. Both endings permanently close management.
+Company sold
+Retired from management
+Bankruptcy
+Your record is preserved. Continue with your personal product or return to employment.
+Proceeds
+Confirm this decision
+Closing also advances five evenings and settles your household budget.
+Personal balance at close
+Releases
+Each support point resolves two incidents. Every four open incidents cost one client monthly.
+Tech market
+My timeline
+The latest 60 milestones are kept. Dates follow the hiring calendar.
+Your first encounter or contract will appear here.
+COBOL
+Fortran
+Pascal
+The classics return
+Pick a subject in Career and schedule study blocks. During a comeback your technical score improves and the higher of your language and specialty premiums applies.
+Next surge
+In demand until
+Select a classic to study it. Check dates and premiums in the job market.
+Next premium
+{firm} needs {tech} developers. AI migrated half the system. Nobody knows which half.
+{firm} ends its {tech} hiring drive. The final migration moves to next quarter. Again.
+Specializations
+Economy
+Company
+Annual adjustment
+The minimum starting salary applies. Only the best matching equipped specialization counts.
+Adjustment locked when you applied
+Equip the specialization and reach level 10 in its skill to earn a maintenance premium when the technology turns 12.
+Next hiring period
+Next change
+Companies in your network
+{company} recommends your product. +2 clients before the cap.
+{company} is competing for your accounts. Assign sales or lose two clients.
+{name} founded {company}.
+Opens in {date}
+Stable
+Boom
+Bubble
+Recession
+Recovery
+Stable
+Growing
+Bankruptcy · hiring frozen
+Acquired by {firm}
+Debuts in {date}
+Emerging
+High demand
+Established
+Declining
+Obsolete
+Maintenance specialist
+You signed with {firm} for {pay} a year. The PDF arrived before the laptop.
+You left {firm}. Your chair already has another interview.
+{firm} ended your contract. The goodbye was shorter than the daily.
+{name} got promoted and moved companies.
+You met {name}.
+You founded your company with €500 and a spreadsheet.
+Your team shipped a product. Someone read the release notes this time.
+You sold your company.
+Your company closed. Your personal product lives on.
+You retired from management.
+You appointed {name} CTO.
+You began another career with your accumulated experience.
+{name} founded {company}. The first office fits in a chat.
+Hiring picks up. Even internships ask for less than five years.
+Tech bubble. A slide deck without a product receives three offers.
+Industry-wide layoffs hit starting salaries. Signed contracts remain intact.
+Job listings return. First up are the ones sitting in drafts for months.
+The market settles. HR starts printing business cards again.
+{firm} goes bankrupt and freezes hiring for three months.
+{buyer} buys {firm} and becomes an industry giant. Hiring resumes on a tighter budget.
+{tech} turns twelve. Maintenance expertise now earns a premium.
+You took a month of unpaid leave.
+You moved to Lisbon.
+Endings album
+Life
+Museum
+Endings
+New Game+
+Retire with this ending
+Finish your story before starting Monday or after Friday, outside negotiations and second shifts.
+Choose one ending per life. Your record stays in the album and you can keep playing. Only a new life clears this biography.
+Each unique ending grants +1 effort per click and 1 wisdom. Teaching adds 2 study XP and the freelance ending adds 1 CV point.
+Secret ending
+Saved ending
+Read again
+Keep playing
+The end · Thanks for playing NO RESPONSE
+Dani · “I hired my first junior today. I thought of you and gave them a chance.”
+Partial hours and income since the update.
+Sprint hours excluding breaks
+Income received
+Includes net salary, second job, product and dividends.
+Personal wealth
+Dismissals
+People helped
+Times helped
+Graduates
+Projects
+Companies
+Annual contract
+Months
+Focus skill
+Released product
+Your current biography
+Reunions
+Contracts in your timeline
+Wisdom
+1 · Restructuring
+Return to job hunting from the shop. Keep skills, contacts, home and album.
+2 · Reinvention
+Spend 1 wisdom per permanent perk. Reset rank, specializations and talents. Keep XP, refunded points, contract, home and album.
+Muscle memory · +4 XP when studying
+Contacts · +1 CV
+Boundaries · −1 stress per active block
+3 · New life
+4 · Work multiverse
+5 · Infinity
+Save an ending in this life to choose the next one.
+Return to your first application. Lose this life’s job, money, home, business, relationships, timeline and skills.
+Keep the album, its bonuses, experience years, permanent upgrades, achievements and settings.
+Classic life
+1998
+Sheetverse
+Infinity
+Standard rules. You can also abandon a challenge without completing it.
+Each fix block removes an extra bug. Pipeline and Robot are disabled.
+Each testing block adds 1 delivery point and costs 3 extra energy.
+Finish 1998 and Sheetverse to combine their rules. Retire in fewer months.
+Best months
+Runs
+Back to album
+Confirm decision
+The last person who understands the system
+Reach skill level 10 and complete 3 projects.
+Your last commit was a two-line comment. Nobody has called at midnight since.
+A pretty good life
+Complete 3 sprints.
+You shut the laptop at six. The company keeps running. You always suspected it could.
+Three-minute paperwork
+Work at Legacy, reach automation level 5 and finish 3 projects.
+City hall uses your automation. For once the queue is there to thank you.
+The last invoice, paid
+Have no employer and either 500 product users or 6 paid projects.
+The client paid on time. You took a screenshot so future generations will believe you.
+Profitable since Tuesday
+Run a business for 6 months and close in profit or sell it.
+You frame the first invoice. Your first server becomes a paperweight.
+I sold a clicker for €2.99
+Publish a game with 300 users.
+The first review says “I lost my afternoon to this.” You hang it above your desk.
+No video today
+Publish a course with 300 users.
+Your community organized today’s class. You join as a student.
+Your student opens the door
+Train a graduate and help the team 3 times.
+Someone explains your old debugging trick in an interview. This time you’re on the other side of the table.
+An incident-free holiday
+Git level 5, 10 acts of help and 3 projects.
+Thirty messages await you. Every one says “already fixed.” Your repository has new maintainers.
+It runs without you
+Appoint a CTO or reach rank 3 and two advanced leadership reviews.
+You delete the last recurring meeting. Your team celebrates in writing.
+I finally finished that Rust course
+Reach financial independence and leave employment.
+Monday comes without an alarm. The compiler welcomes you with nine borrow errors.
+Feline management
+Publish a game and earn 80% of your cat’s trust.
+Your cat shipped the most popular update. You still wonder how it wrote the patch notes.
+Tables turned
+Help Dani get promoted. Let him hire you or make him CTO.
+Dani opens your first ticket together. “Remember when we wanted to delete the tests?”
+Someone did reply
+Collect 5 different career endings. Train a graduate and reach skill level 10 in this life.
+You open the inbox again. One application awaits a reply. You write back to the person waiting just as you once did.
+Objective
+Side quests
+Buy
+Go to objective
+Claim
+Claimed
+to claim
+Get the remaining interviews
+Keep sending applications to secure the interviews you need.
+Compiler Coffee
+Press Send application. Coffee adds one application per click.
+CV template
+The template sends applications even when you stop clicking.
+Easy Apply bot
+Delegate the forms. Visit the shop to boost your rate.
+ATS translator
+Speak fluent recruiter filter. Boost your applications per second.
+Personal portfolio
+Required to sign. Someone will finally read your code.
+Tech District contact
+You need a contact to sign. Meet someone who knows someone.
+Build up applications
+Combine producers and upgrades. Spending never reduces your total applications.
+Your first contract
+Check your CV and sign when you are ready for Monday.
+Survive Monday
+Plan your day. Helping your team counts too.
+Take a break
+Recover from stress to keep going.
+First week
+Choose a priority. Leave time for testing before Friday.
+Day in progress
+The day runs automatically. Pause it from your schedule.
+Day paused
+Resume work to finish the day.
+Back on the market
+Compare offers and find a team that values your skills.
+Interview in progress
+Check the terms before you reply.
+Your own company
+Check the books and decide what comes next.
+Your team is waiting
+Time has stopped. Your colleagues will remember your answer.
+Wrap up the week
+Review the release and make weekend plans.
+Plan tomorrow
+Review the day and move on.
+Fix the bugs
+Schedule testing before delivery.
+Reduce technical debt
+Make time to refactor and stabilise the release.
+Friday release
+Plan development blocks in Jirafa and leave room for tests.
+Ready to ship
+Spend the remaining time on your team or recovery.
+Retirement unlocked
+Check your endings in the album or keep playing.
+Buy a producer
+Get an interview
+Help a colleague
+Finish your first week
+Pick a specialisation
+Help the same person three times
+Release a personal project
+Graduate an apprentice
+Earn a reference
+Character style
+Classic
+Cherry cap
+Mint cap
+Golden cap
+Contract signed!
+A life for the album!
+Promoted!
+Winter
+Spring
+Summer
+Autumn
+Night
+Day
+Sunset
+Clear
+Snow
+Rain
+City
+Home
+Office
+Café
+Gym
+Shop
+Arcade
+Rooftop
+Meet different people to discover the arcade and the rooftop.
+One chat a day. People change places at 13:00.
+Enter
+Visit rooftop
+Go downstairs
+You have already chatted today. Come back tomorrow.
+People met
+Today’s memory
+Try a fix
+Explain it in plain language
+“The Wi-Fi is called Free. The password costs two coffees. Shall we build a neighbourhood network?”
+“The receipt printer started printing my résumé. Is that a sign?”
+“The neighbourhood app says it’s Monday. That’s nine Mondays in a row.”
+The network works. The first device online is a toaster.
+The neighbourhood votes unanimously in favour and throws in two coffees.
+You fix the print queue. Your friend lands an interview at the copy shop.
+The owner gets it and offers to print cover letters for free.
+You fix the date. Now it’s Friday and nobody wants to deploy.
+The neighbourhood gets its weekend back. A neighbour gives you croquettes.
+Coral scarf
+Ice scarf
+Remove scarf
+Wear
+Worn
+Buy and wear
+For home
+Clothing
+Meet {n} different people to unlock
+From here you can see every office where the lights are still on.
+Someone carved “SQL was here, 1998” into the side of the cabinet.
+The specialty coffee comes with an interview question in the foam.
+Back day. Those hours at a desk add up.
+Cache miss
+Blackout
+Find four pairs in nine tries. After a mismatch, choose another card to continue.
+Turn off every light. Each press toggles the tile and its neighbours in a cross.
+Tokens
+Arcade room
+Play
+Memory
+Logic
+Best
+Level
+Turns
+Your next opponent is {name}.
+Beat {name} by scoring over {n} points for 2 extra tokens.
+Earn {n} tokens per win. Level up every three wins. Levels 2 and 5 increase prizes.
+Quit game
+Keep playing
+Rematch
+Back to games
+Out of turns. Try again.
+You tied with {name}
+You beat {name}!
+Cleared! {name} keeps the lead.
+points
+Arcade prizes
+Midnight
+Sunset
+Aurora
+Use
+Active
+Redeem
+Hidden card
+On
+Off
+Pairs
+Leave and lose this attempt?
+Star
+Moon
+Heart
+Diamond
+Our usual table
+Reach friendship 6 with both Noa and Leo and finish a project with either friend.
+The bar has changed hands three times. They still keep the back table for you on Fridays. In the photo from opening night, everyone’s eyes are closed except yours.
+After hours
+Noa
+Leo
+In Phone you can reply to Noa or Leo instead of picking a plan at Home.
+This uses your weekend plan at Home.
+Living together
+Dating
+Friendship
+Birthday
+Our first plan
+Last message
+Year {n}
+New invitation
+Co-op game
+Accessible trail guide
+Reach friendship 3 to start a project.
+At friendship 6 you can live together outside the family home.
+Living together adds 1 happiness each night. Moving back to your family home ends cohabitation.
+Moving back to your family home ends cohabitation
+You have already made plans this month.
+Dinner in the neighbourhood
+Gig
+Train getaway
+Birthday party
+Neighbourhood blackout
+We need to talk
+Can we try again?
+A bar with a pinball machine just opened. If I lose, I do the dishes.
+The band that scored my first game is playing. Front row?
+There’s a games fair on the coast. The last train leaves before the credits.
+It’s my birthday. I’d love to blow out the candles at the arcade.
+The power went out before I could save. Shall we invent a board game by torchlight?
+When I showed you my prototype you sent me a bug list. I just wanted us to play.
+I kept the second controller. Want to play without taking notes?
+Dinner at the market? I found a place that welcomes muddy boots.
+There’s live music at the lodge. I checked the way back this time, promise.
+The train stops in my village again. Want to see where I learned to ride a bike?
+For my birthday I want a picnic at the lookout and a photo with everyone in it.
+The storm took out the bridge. Want to help mark the detour?
+You went ahead without telling me on our last walk. I waited at the crossroads.
+I’m at the usual crossroads. We can walk back and talk.
+Count me in
+Can we stay in and chat?
+I’m sorry. I’m listening.
+I need a little time.
+Let’s work on our project
+Would you like to go on a date?
+Shall we move in together?
+End the relationship and stay friends
+I’ll remember your face when our song came on. It’s my ringtone now.
+I marked the spot on my map. I’ll bring the good camera next time.
+You came! I saved some cake for tomorrow.
+Thanks for making time. We talked in the kitchen until sunrise.
+Okay. Write when we can talk it through.
+We finally finished a game without opening the editor. Much better.
+We walked home at the same pace this time. That’s what I needed.
+Yes. And this time I want us both to know it’s a date.
+I put my mug next to yours. It feels like our home already.
+We can jump together. Landing in the same place is another story.
+Two people tried the game and are still friends. Good sign.
+Launch night! The arcade cabinet has two worn controllers. They’re ours.
+We measured the slopes. The easy trail had seventeen steps.
+The local group tested the detour. They added benches and fountains to the map.
+The guide is at the station. A family finished the whole trail for the first time today.
+Available funds
+“Remember our first plan {n} years ago? I still have the photo.”
+“It’s been a year since our first outing. Shall we recreate the photo?”
+You left the high score half beaten and your dessert untouched. Let’s finish both tomorrow.
+The owner wrote our recipe on a napkin. She’ll put it on the menu on Thursday.
+I tucked the tickets inside the box of our favourite game.
+The conductor recognised me after twenty years. I’m glad you were there.
+We didn’t even notice the lights coming back. We should write down the rules of this game.
+The first family made it through the detour before dark.
+Shared project keepsake
+Career tree
+Up to {n} previous lives, including repeat endings. Unique cards are kept separately.
+Trainees
+{name} bought {firm}, the company that fired their mentor. First change? Removing “we are family” from job ads.
+Mentored in life {n}
+Back to tree
+Business operating
+Unique endings
+Generation
+years old
+· Retired
+Pass the torch
+Finish {n} sessions with Dani in one week per trainee before saving your ending. Your successor starts at 22 in the same year, in classic mode. Pass on one level of your focus skill, two at age 40 and three at 65.
+Each field changes technology every 20 years. You keep your level.
+{tech} arrives. The tutorial is already obsolete.
+{name} steps down at {company}. The chat is finally muted.
+My home
+Housing
+Evenings
+Project
+Finances
+Product income
+Family room
+City flat
+Country house
+Private studio
+Rent-free. Leftovers included.
+−3 stress per evening.
+−6 stress per evening. Double commute.
++1 development per evening.
+Desk plant
+Ergonomic chair
+Bicycle
+Home server
+−2 stress per evening
++5 energy per evening
+−75% transport costs
++1 development per evening
+Equipment
+Owned
+monthly
+Move before starting Monday or after finishing Friday.
+Companion
+Pixel the cat
+Kernel the dog
+Adopt
+Choose a permanent companion. Care costs €30 a month. Affection never decays while away.
+Bond
+Inseparable. Pet care now also gives 3 communication XP.
+Pick an activity. It repeats after each shift until you change it.
+Free evening
+Play music
+Exercise
+Spend time with your pet
+Work on your product
+No planned activity
+−12 stress · +2 communication XP
++18 energy · −4 stress
++5 bond · +8 energy · stress relief
+−10 energy · development or maintenance
+Active
+Choose one project. Starting schedules development each evening. It ships automatically at 12 points.
+App · Due Yesterday?
+Game · The Last Standup
+Course · Git Without Tears
+Vue · €0.95 per user monthly
+JavaScript · €0.75 per user monthly
+Mentoring · €1.15 per user monthly
+Development
+per evening
+Users
+Live
+Spend one evening a month on the product or lose 10% of users after payout. Delegation costs 25% of revenue.
+Delegate maintenance
+Resume manual maintenance
+Maintenance covered
+Maintenance due
+Available
+Reserve
+Save €100
+Withdraw €100
+Net worth including equipment at cost
+Months covered by cash
+Rent
+Essentials
+Transport
+Pet care
+Monthly costs
+Independent coverage
+Monthly estimate
+Financial independence
+Cover costs with product income or dividends for three consecutive months to live off them.
+Self-employed · advance one month
+Five evenings follow your routine, then income and bills settle. If coverage falls, you can apply for work again.
+You keep your home, equipment, pet, reserve and product.
+Your room
+Months settled
+Day
+Night
+Second chance · +10 extra trust for working together after a shortcut.
+You rebuilt trust by working together again (+10).
+My people
+Respond to Jirafa incidents to meet your team. You can also train Dani.
+Friends
+Professional ally
+Rival · Respects your work but does not trust you.
+Affinity
+Trust
+Respect
+First encounter
+Latest memory
+Promotion
+Collaborations
+Shortcuts
+“Eight sessions together and I finally know why the test only passed on your machine.”
+Junior tester
+QA engineer
+Hiring lead
+Backend developer
+TypeScript specialist
+Principal architect
+QA analyst
+Automation engineer
+QA director
+Coordinator
+Product lead
+Operations director
+On-call technician
+Platform engineer
+International director
+Learns by breaking things locally. Wants to interview people without asking about binary trees.
+Reads every change twice. Wants to retire the last “any” in the repository.
+Collects impossible bugs. Wants to automate even the coffee machine test.
+Loves calendars. Seeks the perfect meeting, the one that lasts zero minutes.
+Logs every outage in a notebook. Wants the team to sleep even when the service is global.
+“You did my ticket in two minutes. I still have no idea how.”
+“Debugging with you taught me to read the error before deleting the test.”
+“You wrote ‘done’ 47 times. Comment 38 is still waiting for a reply.”
+“Remember that review? Comment 47 saved us a migration.”
+“The patch worked. My regression test is still red.”
+“We isolated that save bug and now the test is named after you.”
+“I heard you typing the entire meeting. Even during the minute of silence.”
+“Your summary replaced six meetings. I can see the bottom of my calendar.”
+“You crossed your fingers. I crossed town at three in the morning.”
+“You checked the release and I had dinner with my family that Friday.”
+Three collaborations open opportunities with at least 55 trust.
+Now at {firm}. Choose one favor per person.
+Learn from {name} · +35 {skill} XP
+Partner on your product · up to 150 new users
+Requires a published product with room to grow.
+Taught you {skill}.
+Helped launch your product.
+“You taught me to debug. Today I get to interview you.”
+{name} recommended you · +1 CV
+Second job
+International contract · Remote from Lisbon
+Tuesday and Thursday evenings for one sprint, replacing your home routine. Each shift costs 12 energy and adds 6 stress and 5 {skill} XP.
+Accept both shifts
+Friday net pay
+Accept before Monday starts, with a job elsewhere and no open application.
+Tuesday and Thursday evenings booked. Cancel before starting Monday. The market reopens after Friday payday.
+Release both evenings
+Tonight you work with {name} at {firm}. Your home routine pauses.
+Restructuring cancels the second job at {firm} and its pending payment. You keep your relationships.
+Company history
+Shared months
+Advanced career
+From Expert, earn 2, 4 and 8 successful reviews per path. Your best level adds up to 3 CV points.
+Technical
+Management
+Expert
+Staff
+Principal
+Fellow
+Expert
+Lead
+Director
+CTO
+Secret title · Taught the boss
++5 respect · −15 trust · −8 affinity
++7 respect · +12 trust · +10 affinity
+{name} will remember this.
+{name} remembers you.
+Shifts with {name} replace your routine on Tuesdays and Thursdays.
+“Thanks for that coffee. You saved me a meeting about reducing meetings.”
+“I still have that whiteboard photo. Three bugs down with just two arrows.”
+Café
+Meeting room
+Your desk
+Talk to {name}
+{name} joined {firm}. You can still chat by phone.
+{name} is calling from {firm}.
+The team is remote today. Check your phone and Jirafa.
+{name} · {place} · Today’s conversation
+One conversation per day · +1 help
+Requires 8 energy.
+Back to the office
+If we comment out the test, everything goes green. Want to see what broke?
+Your PR has 42 comments. Only one is mine. Got a minute?
+I found a bug that only shows up when the client shares their screen.
+I booked the room to cancel the meeting. We have 29 minutes left.
+The release has been “almost ready” since Tuesday. Shall we do something?
+Opening the office…
+Could not open the office. Retry
+Office
+Phone
+Jirafa
+Home
+Jobs
+Desktop
+Work archive
+Messages
+Chat with {name}
+Back to messages
+{name} is waiting for you
+Reply in Jirafa
+Your team will message you after your first incident together.
+Next level
+Plan shift
+Return to Jirafa
+Resume negotiations
+Find a job
+Open profile
+Open {app}
+Decision pending
+Delivery
+I got promoted! I’m at {firm} now. Remember where we started?
+All signed. This time we’re on the same side of the table.
+A decision is waiting in Jirafa.
+Sprint progress
+Pending
+Your next delivery could decide your contract.
+Level {n}
+Select the laptop, phone or briefcase to open them.
+Jobs and payslips
+Balance
+Open to work
+Freelance
+Agency · guaranteed payment
+After 3 payments, start an agency for €900 before your next project. Your team prevents delays and defaults.
+Start agency
+404 Bakery website
+Legacy payroll rescue
+Fix Botijo
+16 h · 5 days
+16 h · 2 days · rush
+Hotel Cache booking system
+Recover Null Warehouse inventory
+“One tiny change. Can we add invoicing?”
+“While you are at it, could you translate it into fourteen languages?”
+That adds 8 h. Rush projects need help to avoid a late fee.
+Overdue invoice
+Deliver as agreed
+Handle extras yourself
+Subcontract
+Delegate to
+Rush client flagged for nonpayment. Only 60% recoverable.
+Unpaid invoice · recover 60%
+Paid · next project next month
+Between jobs, advance a month in home finances if you can cover bills.
+Net amounts after delivery costs.
+Each interactive sprint closes one month. Fictional euros are separate from tutorial credits.
+The market opens before Monday starts and after Friday ends.
+Deal closed. New openings after your next sprint.
+Your contract
+Open positions
+Start interview
+Matching specializations equipped
+Interview
+“What if the client asks for another start button?”
+“The author of this code retired in 1998. How would you recover it?”
+“Production is down. What do you show in the meeting?”
+Show a tested prototype
+Coordinate the team and split the work
+Pitch my track record and CV
+Score
+Outside offer
+Retention offer
+Negotiation
+Rounds
+Leverage
+Each request takes one round. With little leverage, expect a compromise or rejection. Previous agreements stand.
+Ask for €1,500 more per year
+Aim high with €4,000 more
+Add up to 2 remote days
+Paid training · +20 XP monthly
+Drop on-call shifts and bonus
+Trade €1,000 for 2 leverage
+Accepted
+They offer €2,200
+Declined
+Request a counteroffer
+Choose one priority. Asking ends the rounds and costs 1 trust with your employer, even if you walk away.
+Trust
+Match pay up to their cap
+Fully remote without on-call
+Training and up to €1,000 more
+Withdraw application
+Sign with
+Accept counteroffer
+Switching resets internal rank. You keep skills, contacts and savings.
+Resign
+Confirm resignation
+Cancel
+Shifts and pay stop. You can apply again immediately.
+Latest payslip
+gross/year
+Monthly net
+Monthly savings
+Living costs and transport
+Base gross
+On-call bonus
+Fictional deduction
+remote
+h/week incl. commute
+stress Tue–Fri
+On-call
+No on-call
+XP/month
+Opening
+Savings vs current contract
+Resolve the application to resume work.
+Technical skill
+Communication and mentoring
+CV and contacts
+Contacts
+Choose a response. Skills and roles are fixed when the interview starts.
+They cannot improve this term.
+Final offer
+Internal rank
+Application in progress
+Career
+Technique · One per day
+Technique used
+Rapid prototype
+Bug hunt
+Clean deploy
+Cancel the meeting
+Level
+Talent points · {n}
+{n} XP to the next point
+All 16 talent points earned
+Learned
++6 delivery points
+Fix 5 bugs
+Clear 8 debt and fix one bug
+Restore 12 energy and reduce stress by 18
+Unspecialised
+Learn · 1 point
+Refund point
+Requires
+Refund dependent talents first.
+Equip
+Unequip
+Active
+Specialisations · {n}/{max}
+Unequip another specialisation to free a slot.
+Finish the First Monday project to equip a specialisation.
+Learn the first talent in this branch.
+Finish your second sprint to combine two branches.
+Every {xp} XP earns a point. Only equipped branches affect Jirafa. Refund points without losing mastery.
+Study focus
+Pick a subject. Study in Jirafa for 8 XP. Your first {max} manual applications award 1 XP per {step} clicks.
+Study
+Mentor Dani
+Dani · {n}/{goal} sessions
+Friday review
+Technical · deliver {goal} points, zero bugs and at most {debt}% debt.
+Team · deliver {goal} points, {sessions} sessions with Dani and at most 5 bugs.
+Junior
+Developer
+Senior
+Principal
+Passed on technical excellence.
+Passed on team leadership.
+Review deferred. Try a different schedule next week.
+Your first review comes at the end of an interactive sprint.
+{projects} projects · {weeks} sprints · {graduates} completed mentorships
+Skills, talents and specialisations carry over. Company rank and current sessions reset.
+Hybrid class
+Hidden title · Train Dani in three sprints.
+Title · Mentor of mentors
+Talent tree
+Studying
+JavaScript
+Vue
+TypeScript
+Testing
+Git
+Automation
+Communication
+Mentoring
+Frontend
+Quality
+DevOps
+Leadership
+Web artisan · Coding clears 1 debt.
+Continuous delivery · Tests cost no energy.
+Indie studio · Mentoring adds 1 delivery point.
+SRE · Each break fixes one bug.
+QA mentor · Mentoring clears 2 debt.
+Autonomous team · Work blocks cause 2 less stress.
+Possible synergies
+Each promotion adds 1 delivery point at the start of the next sprint.
+Earn more talent points
+Keyboard shortcuts
+Coding adds 1 delivery point.
+Vue components
+Coding costs 2 less energy.
+Flow state
+Coding causes 1 less stress.
+Design system
+Coding also fixes a bug.
+Breakpoint
+Fix one additional bug per repair.
+Full coverage
+Tests clear 2 extra debt.
+Root cause
+Fixing bugs clears 1 debt.
+Production guardian
+Tests also fix a bug.
+Fast terminal
+Studying costs 2 less energy.
+Continuous integration
+Tests add 1 delivery point.
+Rollback
+Risky shortcuts add 4 less debt.
+On-call bot
+Your bot adds 1 delivery point during breaks.
+Active listening
+Mentoring causes 3 less stress.
+Delegation
+Mentoring adds 1 delivery point.
+Pair review
+Mentoring also fixes a bug.
+Training academy
+Mentoring costs 2 less energy.
+Sprint {n}
+Plan your shift
+Working
+Break
+Delegate to Botijo AI
+Botijo AI
+Audit code
++{work} work · +{debt} debt · +1 unchecked
+Review up to {n} earlier blocks and reduce their debt.
+Botijo AI · {n} unchecked · {end} by close today
+Leave {n} blocks unchecked at Friday close and Botijo gets your job. Audit before shipping.
+Automation layoff risk
+Botijo got your chair and an email account. It already filed a ticket because nobody understands your code. Can you come back on Monday?
+Rescue offer · +2 CV to come back and fix the mess.
+{firm} replaced you with Botijo AI. Now they need someone to supervise Botijo.
+AI auditor · Level 5 testing and automation let you review four blocks at once.
+Software archaeologist · Level 3 Git and a classic language remove 3 extra debt when reviewing generated code.
+Code
+Fix bugs
+Run tests
+JRF-405 · Revision history
+JRF-404 · Save errors
+Bugs
+Energy
+Stress
+Now
+Start shift
+Focus (+1)
+Focused
+Skip to the next decision
+Each slot lasts 5s. Pick a time and change its task, even while working. Pause to plan at your own pace.
+Also apply to the rest of the day
+Repeat this plan every morning
+Update routine
+Clear routine
+Routine saved for tomorrow
+Decision required
+Next shift
+Shift complete
+Weekend
+Take the weekend off
+Prepare for next sprint
+Monday · Sprint {n}
+Burnout. Work is on hold. Recover for free and keep your project.
+Recover
+Fatigue or stress is slowing you down. Schedule a break.
+Stable release. Someone just typed “thanks” in Jirafa.
+Fragile release. Debt will cause more bugs on Monday.
+Unfinished work. The team will join in on Monday.
+Open bugs remain. Some will return on Monday.
+Friday goal · {goal} points, zero bugs and at most {limit}% debt.
+Monday starts with {bugs} bugs and a new delivery goal.
+No change
+That slot has passed. Pick another.
+Your sprint, routine and current tickets will reset.
+Sara reproduced the save bug. Just hit Save.
+Ship a hotfix
+Isolate the bug with Sara
+Laura left 47 review comments. The first says “one tiny thing”.
+Mark everything as done
+Review the code with Laura
+The client wants a button to undo the Undo button.
+Add another button
+Clarify the request
+Roberto wants a meeting to decide if you need another meeting.
+Keep coding during the call
+Send notes and end the meeting
+Dani asks if deleting failing tests counts as fixing them.
+Finish his ticket for him
+Debug together
+The demo starts in five minutes. History only works for your account.
+Demo it from my laptop
+Test with a new account
+Friday. Lucía asks who is on call if we deploy now.
+Deploy and cross your fingers
+Verify before deploying
+Previous week and first contract
+The save button won’t save
+Mon Tue Wed Thu Fri
+Delivery
+Technical debt
+Pick a priority for today ({time} s). If you finish with more than {limit}% debt, the ticket reopens.
+Quick patch
+Fix with tests
+Automate
++1 delivery point on each later shift
+Delivery {work}/{goal} · Debt {debt}%
+Pause shift
+Resume shift
+Paused
+Friday. It saves on the first try. Nobody believes it.
+Friday. The team helped finish delivery.
+Friday. It saved everything except the changes. Ticket reopened.
+This will also clear the Jirafa workweek and its report.
+Choose a priority
+Weekly report
+First Monday · Lunes Labs
+Add two TypeScript levels to your fictional CV. Expect a high-pressure review.
+JavaScript {js} · Actual TypeScript {ts} · CV {declared}
+Code review. Your CV says you can fix it.
+Pair debugging. The docs say “write the docs”.
+Shifts {day}/3 · Delivery {work}/{target} · Stress {stress}% · Balance {cash} credits
+Study TypeScript
+Practise JavaScript and automate checks
+Ask for help, document the fix and rest
+Work overtime
+Rest for free
+Take a holiday for 100 credits
+Burnout. Choose how to recover. You keep your skills.
+Project delivered. Salary paid.
+Your team finished the job. Salary paid.
+Automated checks active.
+Outcome of this choice
+Restructuring keeps JS and TS. Your CV, project and salary balance reset.
+→ Delivery {work} · Stress {stress}%
+{cash} credits
+The script will do part of the work on each following shift.
+Stress is slowing you down. Rest helps.
+Triggers burnout
+In-game credits. Separate from the application shop.
+NO RESPONSE: Job Not Found
+Send application
+Effort
+Applications
+Per second
+Interviews
+Rejections
+Ghosted (sim.)
+Buy
+Unlock at {count} applications
+Requires {count} × {name}
+Not enough effort
+While you were away…
+Could not save. Your progress only lives in this tab.
+Satirical simulation. No real applications are sent.
+Play
+Shop
+Log
+Upgrades
+Producers
+x1
+x10
+x25
+x100
+MAX
+Show all (+{count})
+Show fewer
+Amount to buy
+???
+Owned {count}
++{rate}/s each
+While you were away ({duration}): +{count} applications.
++{count} applications: {rejected} rejections, {ghosted} ghosted, {interviews} interviews.
+An interview! It was an automated survey, but it counts.
+Requires “{name}”
+
++{count} more in the log
+{act} · Ch. {n} · {name}
+The offer
+Applications
+Interviews
+Accept contract
+Contract accepted
+It wasn't impossible. It was just badly designed.
+Keep playing
+View portfolio
+Save
+Export
+Import
+Reset game
+Replace your game with this one? ({count} applications)
+Game imported.
+The file is too large to be a save.
+The file is not a valid save (not JSON).
+This save is from a newer version.
+The save is damaged or not from this game.
+Your game will be deleted. This cannot be undone.
+Confirm
+Cancel
+The game is open in another tab. This one only shows progress.
+Play here
+Close
+Language
+Your inbox is empty. For now.
+Pixel art bedroom with a bed, a bookcase and a desk with two monitors.
+Pixel art Tech District plaza with glass façades and a terminal.
+Pixel art No-Filter Lab with tables, racks and a simulator.
+The lab in a different light: the office of the future.
+A recruiter replied. Quick, before they change their mind.
+The recruiter stopped typing.
+Open the recruiter's email
+They forwarded you to the whole department! Production ×7 for 60 s.
+Interview mode: every click is worth ×50 for 15 s.
+They asked for your CV "just in case": +{count} applications.
+Production ×{factor} · {seconds} s
+Click ×{factor} · {seconds} s
+Years of experience
+{years} years · +{percent} % production
+Available to spend: {count}
+Permanent upgrades
+Owned
+{count} year
+{count} years
+Restructure
+You would gain {count} years of experience.
+You will gain 0 years of experience. {count} more applications for the next one.
+You lose: effort, this run's applications, producers, upgrades and the act.
+You keep: years of experience, permanent upgrades, total history and settings.
+Restructuring complete: +{years} years of experience.
+From: Human Resources
+Subject: An update about your role
+[ Accept ]
++{count} years of experience
+Act {n}
+{title}: milestone passed again.
+✓ {title}
+Pass the milestone
+Arrives in Act {n}
+From: HR Assistant (AI), on behalf of the People AI
+Credits
+Design and code: Abdell
+Art: abdell.gba backgrounds (MIT licence, © 2026 abdell.gba starter contributors); original characters and additions
+Art licence
+Fictional game: no real company or person
+Sound: original effects generated with WebAudio
+Made with Vue 3 (MIT licence, © Evan You and contributors)
+Play abdell.gba
+Close
+Achievements {n}/{total}
+Achievement: {name}
+{count} new achievements. See them in Achievements.
+???
+Locked
+Unlocked
+Hover or tap a tile to see the achievement.
+{percent}% of the collection
+Achievement unlocked
++{count} more
+Reach {count} applications in total
+Get {count} interviews in one run
+Click apply {count} times
+Open {count} golden emails
+Own {count} × {name}
+Own {count} producers at once
+Buy {count} upgrades in one run
+Produce {count} applications per second
+Pass {count} act milestones
+Restructure {count} times
+Reach {count} years of experience
+Buy {count} permanent upgrades
+Sound: on
+Sound: off
+Send your first application
+Get your first interview
+Click apply for the first time
+Open your first golden email
+Pass your first act milestone
+Restructure for the first time
+Buy your first permanent upgrade
+Live through {count} story events
+{n} of {total}
+Menu
+Achievements
+Stats
+Options
+Info
+Back to the game
+{count} new
+This run
+All time
+Producers
+Upgrades bought
+Applications per click
+Passive production per second
+Applications in total
+Apply clicks
+Golden emails opened
+Restructures
+Years of experience
+Act
+Response rate
+Applications per interview
+Time played
+News
+Pause news
+Job ad
+Apply to {count} impossible offers
+Apply to your first impossible offer
+Pass on {count} impossible offers
+Pass on your first impossible offer
+Impossible offer
+Install
+Install on this device
+Installed. It also works offline.
+You can install it from the browser menu (“Install app” or “Add to Home Screen”). It works offline.
+Apply anyway
+Applications at once
+Pass on it
+Clicks ×{factor} · {seconds} s
+An impossible offer arrived. Apply or pass?
+You apply anyway: +{count} applications. You love their mission, apparently.
+You pass on the impossible offer. Your dignity gives you clicks ×{factor} for {seconds} s.
+The impossible offer expires. Nobody notices.
+Impossible offers applied to
+Impossible offers passed on
+{passive} passive · {clicks} from clicks
+Sound
+Animations
+Reduced motion: on
+Reduced motion: off
+Your system already asks for less motion, so animations are off.
+A pixel-art clicker about ATS filters, coffee and impossible junior offers. Play free in the browser. Everything is fiction.

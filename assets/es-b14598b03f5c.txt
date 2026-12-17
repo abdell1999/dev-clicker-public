@@ -1,0 +1,1578 @@
+Volver a la empresa externa para una última subida
+Renuncias a la contraoferta. Tu contrato original sigue vigente si te retiras.
+Subida final pactada
+Ganas 1 al completar la entrega sin bugs.
+«Tenemos fruta los lunes. Si prefieres dinero, lo hablamos.»
+«El sueldo está en la nube. Las guardias, en tu móvil.»
+«El presupuesto está en una hoja de cálculo de 1997. No toques la columna B.»
+«He actualizado el PDF. Este sí que es el definitivo.»
+«Justo hoy íbamos a revisar tus condiciones. Qué casualidad.»
+«Última cifra. Acabamos de cambiar el nombre del archivo a FINAL_FINAL.»
+Ver resumen de reestructuración
+Aviso de despido
+Faltó entrega. Llega a {goal} en el siguiente cierre para conservar el puesto. Otro incumplimiento seguido acaba el contrato.
+RR. HH. · El puesto ha sido optimizado
+Tras dos entregas incompletas, hemos decidido prescindir de tu puesto. La reunión de despedida se ha cancelado para ahorrar costes.
+Contrato #{serial} · Nóminas ({months}) · Indemnización abonada
+Conservas tu carrera y tu dinero. Puedes buscar empleo ya o elegir antes una actividad gratuita.
+Descansar · Recupera energía, elimina estrés y gana +1 al CV hasta firmar
+Estudiar {skill} · +20 XP
+Actividad completada. Ya puedes elegir una oferta.
+Museo del desempleo
+Referencias profesionales
+Una entrega completa sin bugs te consigue una referencia para otras empresas. Se aplica una por entrevista.
+Referencia aplicada · +1 al CV
+Legado profesional
+Candidaturas base extra por clic
+Cada hito aporta +1 al reestructurar por primera vez tras conseguirlo.
+Terminar un proyecto
+Cerrar un sprint interactivo
+Completar una mentoría
+Alcanzar nivel 10 en una habilidad
+Conseguir una referencia
+Firma otro contrato en el primer acto para volver a reestructurar.
+Se cierra el contrato con {firm} y cesan las nóminas. No hay indemnización por reestructurar.
+Se cancela la candidatura a {firm}.
+Ahorro conservado
+Mantienes logros, contactos, referencias y el museo. Se reinician el CV y los créditos del tutorial.
+Proyectos ({projects}) · Sprints ({weeks}) · Talentos ({talents}) · Referencias ({count})
+Vida personal
+Piso en Lisboa
+Mudanza internacional · +2 XP de comunicación por tarde libre de pluriempleo.
+Año {year}
+Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre
+Festivo · viajes al 50 %
+Elegir plan de fin de semana
+«Aquel pícnic sin portátiles me devolvió la fe en las reuniones.»
+Sueño
+Alimentación
+Higiene
+Felicidad
+Agotamiento · El lunes pierdes 15 de energía. Recupera las necesidades por debajo de 25.
+Síndrome del impostor · +12 de estrés el lunes. Prueba algo que te divierta para llegar a 30 de felicidad.
+En forma · Con todo a 70 o más, el lunes ganas 10 de energía y reduces el estrés en 8, dentro de los límites.
+Sin penalización el lunes. Llega a 70 en las cuatro barras para mejorar el descanso.
+Mi rutina diaria
+Se repite cada noche. El proyecto personal y los segundos turnos desgastan más. El estrés alto resta felicidad.
+Equilibrio
+Dormir pronto
+Cocinar
+Ducha y cuidados
+Videojuegos
+Gimnasio
+Fin de semana
+Elige un plan opcional tras la nómina del viernes o al cerrar un mes por tu cuenta.
+Un plan por mes. Se cobra al confirmar. Después puedes cerrar el sprint en Jirafa.
+Desconectar en casa
+Recreativos con Noa
+Senderismo con Leo
+Pícnic con el equipo
+Vacaciones en la costa
+Pedir una excedencia
+Fundar mi empresa
+La alarma del sábado presenta su dimisión.
++8 XP de JavaScript. Noa insiste en que el jefe final tiene un fallo de colisión.
++8 XP de comunicación. Leo ha encontrado una ruta sin cobertura.
+Necesitas una amistad. +1 ayuda y +10 XP de comunicación.
+Sin correo, sin guardias. En festivos cuesta la mitad.
+Conservas el contrato. Pasa un mes extra sin ingresos. Pagas los gastos sin desplazamientos y reinicias la racha de independencia.
+Requiere empleo e independencia financiera. Renuncias al contrato y lanzas tu empresa con hasta 250 usuarios extra. Continúa en Empresa.
+Invitar a
+Último plan
+A partir de tres quedadas, tu amistad te invita y el plan sale gratis.
+Empresa propia
+Coste
+Saldo insuficiente
+Al confirmar
+Sin cambios
+Noa · «¿Una partida? Prometo no preguntar a qué te dedicas.»
+Noa · «Guardé tus iniciales en la máquina. A ver cuánto duran.»
+Noa · «Tengo fichas de sobra. Hoy invito yo.»
+Noa · «Montamos un juego en un finde. ¿Te acuerdas del menú que tardó dos días?» · +8 XP extra por partida.
+Noa · «He reservado los martes para jugar contigo.» · +2 de felicidad cada noche.
+Leo · «Conozco un atajo. Solo son seis kilómetros más.»
+Leo · «La próxima vez traigo dos bocatas. He visto cómo mirabas el mío.»
+Leo · «Ya tienes plaza en el club. El bus sale gratis.»
+Leo · «Hoy guías tú. Y sí, el mapa se puede girar.» · +8 XP extra por ruta.
+Leo · «Ya hacemos la ruta de memoria. Mañana inventamos otra.» · +2 de sueño cada noche.
+Amistad
+Próxima noche
+Empresa
+Mi empresa
+Gestionar empresa
+Negocio
+Equipo
+Holding
+Dividendos de filiales
+Dirección de la filial
+Gestión prudente
+Crecimiento agresivo
+Elige la dirección antes de delegar o comprar. La gestión prudente paga lo mismo cada mes. La agresiva duplica dividendos en burbuja y los suspende en recesión.
+Para delegar necesitas mayoría, CTO, 12 meses, un lanzamiento y beneficios. La plantilla se queda en la filial. La decisión es definitiva.
+La empresa actual pasará al historial. Financia la siguiente con tus ahorros.
+Fundar
+Comprar en quiebra
+La empresa en quiebra incluye 2 mercados, 1 producto y 9 clientes. Heredas 14 incidencias y 25 de reputación.
+OPA hostil y destitución del consejo
+Necesitas 12 meses y dos mercados en tu empresa actual. La OPA se paga con tus ahorros.
+Reflotar con ahorros · 3 cierres sin dividendos
+Cierres hasta la recuperación
+Consejo destituido. Les has regalado una taza por persona.
+Guerra de precios. Pierdes 3 clientes por cierre frente a {company}.
+Alianza permanente · 2 clientes extra por encuentro
+Guerra permanente · compra a mitad de precio, pierdes 3 clientes por encuentro
+reputación
+Has comprado una empresa en quiebra. El servidor sigue debajo de una mesa.
+Has delegado la dirección. Por primera vez la reunión era opcional.
+Compras la empresa que te despidió y destituyes al consejo.
+Rescatas una antigua empresa del grupo.
+Tú y {name} firmáis una alianza comercial.
+{name} responde a tu guerra de precios con descuentos del 99 %.
+Familia
+Generación
+Convive con tu pareja para casarte. Después de un mes de matrimonio puedes tener hasta dos hijos, separados al menos un año.
+Casarse
+Divorciarse · 25 % de tu efectivo
+Tener un hijo
+Crianza
+Apoyar su vocación entre los 6 y los 17 años mejora su carrera inicial y duplica los derechos de autor si elige música.
+Financiar clases
+Música
+Tecnología
+Crisis de los
+Tomarte un respiro · recuperar bienestar
+Reinventarte · +5 niveles en tu habilidad actual, hasta el máximo
+Pensión e ingresos por vocación
+Deja tu empleo para jubilarte. Desde los 45 necesitas independencia financiera. A los 65 cobras 1.050 € al mes. Si esperas hasta los 70 cobras 1.500 €.
+Jubilarme
+Volver al mercado laboral y dejar la pensión
+Te has jubilado. En Casa → Familia puedes volver al mercado laboral o preparar el relevo.
+Para el relevo debes jubilarte, resolver tus crisis, superar los avisos del consejo y esperar a que todos tus hijos cumplan 18.
+Continuar como
+Cambio definitivo. Empiezas una nueva carrera sin pareja ni hijos. Conservas el dinero, la casa, las acciones y el producto.
+«He vendido la guitarra para comprar otra guitarra». Renuncia a la empresa, las filiales y la consultora. Vivirá de sus canciones.
+Hereda la empresa y las filiales. Su proyecto escolar define su especialidad. Sin proyecto sigue la especialidad familiar.
+Avanzar hasta un año
+Sin empleo puedes encadenar hasta 12 cierres independientes. Se detiene por crisis, cumpleaños clave (6, 12, 13, 16 y 18), avisos del consejo o riesgo de quiebra.
+Cada menor cuesta 150 € al mes.
+Divorcios
+Boda sin reuniones. El banquete acabó siendo una retro.
+Os separáis. Por fin dos cuentas de streaming.
+La familia crece. Se inaugura la guardia de madrugada.
+Te jubilas. Por fin puedes rechazar reuniones sin inventarte una cita médica.
+La siguiente generación toma el relevo tecnológico.
+La siguiente generación rechaza el imperio y se sube al escenario.
+Primer ordenador · +1 nivel inicial
+Diseño
+Docencia
+Desarrollo de videojuegos
+Diseñar la web escolar · Vue y 550 €/mes
+Dar clases · Mentoría y 650 €/mes
+Crear un MMORPG · JavaScript
+Escuchar · conserva el proyecto y gana 1 nivel
+Imponer el plan familiar · vuelve a la vocación inicial y pierdes 25 de felicidad
+FP · +3 niveles de pruebas
+Universidad · +5 niveles de TypeScript
+Autodidacta · +2 niveles de Git
+Infancia · el colegio empieza a los 6 años.
+Colegio · el ordenador abre proyectos de diseño y videojuegos en el instituto.
+Instituto · el primer proyecto cambia la profesión y suma una pieza al portfolio.
+«Es mi futuro. ¿Puedo decidir algo?»
+Elige una formación entre los 16 y los 17 años.
+Talento natural · +2 niveles si coincide con la profesión
+Creatividad · diseño
+Paciencia · docencia
+Curiosidad · videojuegos
+Niveles iniciales de la especialidad
+Los hermanos se disputan el efectivo. Quien hereda decide el futuro de la empresa.
+Repartir a medias
+Reclamar el 75 % · −30 sueño, −40 felicidad y −25 reputación empresarial
+Parte del otro heredero
+Financiación del MMORPG
+Efectivo tras el relevo
+La mitad de tu parte financia el juego. Cobras 100 €/mes durante 144 meses y después 1.400 €/mes.
+Meses hasta la versión 1.0
+Versión 1.0 publicada. Los jugadores piden un servidor clásico.
+Los hermanos se reparten la herencia tras una discusión en el chat familiar.
+La herencia financia un MMORPG. «Lo lanzamos este trimestre».
+Tras doce años en acceso anticipado, el MMORPG llega a la versión 1.0.
+Videojuegos
+Vende una copia de la versión final del clicker de buscar trabajo por 2,99 €.
+Estudio de videojuegos
+Financia un proyecto con tus ahorros. El equipo trabaja al cierre de cada mes, incluso si tienes otro empleo.
+Nuevo proyecto
+Género
+Clicker de buscar trabajo
+Simulador de cafetería
+RPG multijugador
+Motor
+Motor recomendado · más progreso y menos errores
+Presupuesto inicial
+A mayor presupuesto, más público y mejor acabado. Un precio alto reduce las ventas y aumenta la piratería.
+Precio de venta
+Financiar
+Público potencial
+Ventas de videojuegos
+Próximo cierre
+Saldo tras el cierre
+Cerrar el mes
+La nómina cerrará el mes automáticamente.
+Cierra desde tu empresa para revisar los riesgos del consejo.
+Falta dinero para cubrir los gastos del mes.
+Plan de producción
+Jornada normal
+Horas extra
+Corregir errores
+Dar descanso
+Desarrollo
+Errores
+Agotamiento
+El equipo ha silenciado el chat. Descanso obligatorio durante un mes.
+Contratos por proyecto · pago único
+Arte · más público
+Música · mejores críticas
+Programación · más progreso
+Tu experiencia en videojuegos cubre la programación.
+Mostrar demo y prometer una fecha
+Mes prometido
+Meses de retraso
+Promocionar
+Abrir acceso anticipado
+Tras la demo puedes vender una tanda de pruebas a mitad de precio y recibir correcciones al próximo cierre.
+Copias anticipadas
+Publicar la versión 1.0
+La tienda paga las ventas netas durante 24 cierres. Los retrasos, errores y el agotamiento bajan la nota.
+Nota
+Copias netas
+Devoluciones
+Copias pirata
+Ingresos acumulados
+Catálogo
+Publicar expansión · +50 % de público futuro
+Preparar secuela
+Nueva saga
+Secuela de
+Premio al juego del año
+Juego de culto
+Vender el estudio a Parche Universal
+Con dos lanzamientos y un premio o un clásico de culto, llega una oferta. Si aceptas, conservas el catálogo como recuerdo y cedes las ventas futuras.
+Estudio vendido
+Premio desde el tercer mes con nota 90 y 600 copias. Culto desde el sexto con presupuesto mínimo, sin promoción y nota 70.
+«Pedí el reembolso y me dieron un puesto en QA».
+«Lo reservé en el instituto. Hoy lo juego con mi hija».
+«Me han rechazado hasta en el tutorial. Muy realista».
+«He dejado mi trabajo para hacer cafés virtuales».
+«Tras 800 horas ya puedo opinar sobre el creador de personajes».
+Versión 1.0 en la tienda. La primera liquidación llega al cerrar el mes.
+Publicas un videojuego. Tu familia pregunta cuándo sale para la impresora.
+Tu juego gana un premio. El trofeo tapa la ventilación del PC.
+Una gran editora compra tu estudio. Dos días después anuncia una remasterización.
+Recibe una reseña negativa de alguien que ha jugado 1.000 horas a uno de tus títulos.
+Inscribir la demo en el festival · +120 deseados
+Listas de deseados
+Comunidad
+Seguidores
+Fans heredados de la saga
+PíxelCansado · tiempo de juego
+👎 No recomendado · 1.000 horas. «Le falta contenido. El tutorial me duró dos fines de semana y el resto, mi matrimonio».
+Invita a un streamer. Solo hay un directo por juego. Con 60 puntos y afinidad de género puedes hacerte viral. Por debajo de 50 te arriesgas a una avalancha de críticas.
+¡Viral! · +200 % de demanda durante tres meses
+Directo · +40 % de demanda durante tres meses
+Avalancha de reseñas negativas · −65 % de demanda hasta que publiques un parche
+Parche publicado. El chat ha retirado las antorchas.
+Directo archivado
+Publicar parche y recuperar la demanda
+Abrir herramientas de mods · +25 % de demanda
+Mod popular · «Todos los reclutadores responden». Etiqueta de fantasía.
+Mod popular · leche de avena con físicas realistas.
+Mod popular · sustituye al jefe final por tu jefe real.
+Adaptar a consola · +50 % de demanda
+Firmar exclusiva · cobras ahora, −25 % de demanda y sin mods
+La exclusiva solo está disponible durante los tres primeros meses. Las dos opciones son incompatibles.
+Desde el sexto mes, dos meses seguidos con menos de 20 copias netas cierran los servidores.
+Último aviso. Vende 20 copias en el próximo cierre para mantener los servidores.
+Servidores cerrados. El último jugador se quedó para apagar la luz.
+Próximas copias netas
+Tu juego se ha hecho viral en directo. Hasta tu madre pregunta por la hoja de ruta.
+El directo acaba en una oleada de críticas. El chat ha encontrado el mismo error 400 veces.
+Cierras los servidores de tu RPG. La despedida dura más que la campaña.
+PíxelCansado deja una reseña negativa tras 1.000 horas. «Le falta contenido».
+Bolsa
+Ingresos pasivos
+Dividendos de la cartera
+Valor de la cartera
+Precio por acción y cambio desde el mes anterior. Cobras por las acciones que tengas al cerrar el mes. En recesión se suspenden los dividendos.
+Acciones por operación
+En cartera
+Comprar
+Vender
+Cotización suspendida hasta la reapertura
+Consejo de administración
+Con el 50 % o menos, dos cierres malos seguidos te cuestan el puesto. Cuentan las pérdidas, la huelga o la reputación por debajo de 30. Un cierre sano borra el aviso.
+Primer aviso del consejo. Corrige el rumbo o recupera la mayoría antes del próximo cierre.
+Si cierras así, recibirás un aviso del consejo.
+El consejo votará tu despido al cerrar el mes. Venta forzosa al 50 % del valor de tu parte.
+Tienes mayoría. Tu puesto está a salvo del consejo.
+Salir a bolsa · 6 meses y 1 lanzamiento
+Emitir más acciones
+Recuperar el 51 % con tus ahorros
+OPA de MacroSuave · vender tu parte
+Para atraer una OPA necesitas cotizar, 36 meses, 3 mercados, 3 lanzamientos, 40 clientes, reputación de 70 y beneficios.
+El consejo te ha despedido. Te dejan quedarte con la taza de «mejor CEO».
+Tu empresa sale a bolsa. El primer gasto es una campana.
+El consejo pide resultados y cambia la contraseña del wifi.
+El consejo te despide de tu propia empresa por «falta de espíritu emprendedor».
+Convertir la consultora en empresa
+La plantilla se declara en huelga. La fruta de la oficina no ha resuelto el conflicto.
+{name} ha dimitido por agotamiento. El último correo solo dice «por fin».
+Has comprado {company}. Ya hay dos canales de chat llamados «general».
+Transfiere {cash} de tu bolsillo a la caja de la empresa. Conservas la consultora y sus encargos.
+Puedes abrir una empresa desde Hogar → Finanzas.
+Reputación
+Por debajo de 30, pierdes 3 clientes al mes y las nuevas contrataciones exigen el sueldo máximo. A partir de 85 llegan 2 clientes extra.
+Ritmo de trabajo
+Normal
+Horas extra
+Jornada reducida
+Las horas extra dan un punto más por persona y aceleran el agotamiento. La jornada reducida resta un punto y permite recuperarse.
+Fatiga
+A partir de 70, cada persona agotada aporta un punto. Al llegar a 100 dimite. Las vacaciones pagadas reducen 65 de fatiga y paran su trabajo un mes.
+Huelga al cierre. El equipo no produce y se pierden cuatro clientes. Programa vacaciones para evitarla.
+Huelgas
+Si hay al menos dos personas agotadas y son la mitad de la plantilla o más, habrá huelga.
+Dimitirá al cierre
+Dimitieron el mes pasado
+Vacaciones pagadas
+Subir sueldo a
+Prefiere
+Aspira al puesto de CTO
+Busca el sueldo máximo
+Quiere trabajar en su área favorita
+Comprar
+Empresas adquiridas
+Multinacional
+Desde el segundo mercado puedes comprar un rival. Ganas seis clientes y seis plazas. BugCorp deja de competir en precios. Las demás compras retiran a la empresa de la rotación de rivales y socios.
+Crisis de reputación
+Despedir cuesta 12 de reputación. Una subida salarial reduce 12 de fatiga.
+Liderazgo sostenible
+Dirección al límite
+Consejo
+Caja de la empresa
+Mes
+Nómina
+Facturación
+Gastos con nóminas
+Resultado previsto
+Tu dividendo
+Último cierre
+Caja al cierre
+Clientes
+Incidencias
+Tu prioridad del mes
+Desarrollo
+Soporte
+Ventas
+Nube para pymes
+Aplicación móvil
+Suite internacional
+Catálogo completo
+Lanzamiento este mes
+Feria de software. Cada punto de ventas atrae tres clientes en lugar de dos.
+El servidor ha pedido vacaciones. Cuatro incidencias extra. Refuerza soporte.
+Crisis de presupuesto. Los clientes pagan 140 € en lugar de 220 € este mes.
+Feria internacional. Ganas un cliente por mercado.
+Auditoría sorpresa. Dos incidencias extra por una contraseña escrita en una taza.
+BugCorp rebaja precios. Asigna ventas o perderás cuatro clientes.
+Cerrar el mes
+Tu empresa cierra el mes al cobrar tu nómina del viernes.
+La caja no cubre los gastos. Si cierras así, la empresa quebrará.
+No puedes cubrir tus gastos personales. Revisa la vivienda, los ahorros o las ofertas de empleo.
+Contratación
+Oferta mensual
+Contraoferta
+Contratar
+Aceptar contraoferta
+Con ritmo normal, cada persona aporta 2 puntos a su área y 3 con el sueldo máximo. Respetar su vocación y cumplir sus aspiraciones reduce la fatiga.
+Nombrar CTO
+Tras 6 meses puedes nombrar un CTO. Suma 1 a desarrollo y soporte por 300 € más al mes.
+Dani · «Antes me ayudabas con los tests. Hoy me toca cuidar del equipo.»
+Despedir
+Tu participación
+Mercados
+La empresa reparte el 25 % de los beneficios según la participación. El resto se reinvierte. Tu producto personal se liquida aparte.
+Aceptar 12.000 € por el 25 %
+Aportar 500 € personales
+Abrir mercado · 3000 €
+Cada lanzamiento habilita una expansión. Cada mercado suma 12 plazas de cliente y cuesta 350 € al mes.
+Vender empresa
+Jubilarme
+Venta desde el mes 12 con un lanzamiento. Jubilación tras 24 meses con CTO, tres mercados y un último cierre rentable. Ambos finales cierran la gestión de forma permanente.
+Empresa vendida
+Jubilación de la dirección
+Quiebra
+Se conserva tu trayectoria. Puedes seguir con tu producto personal o volver al mercado laboral.
+Importe recibido
+Confirma esta decisión
+El cierre también avanza cinco tardes y liquida tu presupuesto personal.
+Saldo personal al cierre
+Lanzamientos
+Cada punto de soporte resuelve dos incidencias. Cada cuatro pendientes se pierde un cliente al mes.
+Mercado tecnológico
+Mi trayectoria
+Se conservan los últimos 60 hitos. Las fechas siguen el calendario de contratación.
+Tu primer encuentro o contrato aparecerá aquí.
+COBOL
+Fortran
+Pascal
+El regreso de los clásicos
+Elige una materia en Carrera y programa bloques de estudio. Durante el repunte mejora tu prueba técnica y se aplica la mayor prima entre lenguaje y especialización.
+Próxima demanda
+En demanda hasta
+Selecciona un clásico para estudiarlo. Consulta las fechas y las primas en el mercado de empleo.
+Siguiente prima
+{firm} busca gente que sepa {tech}. La IA migró la mitad del sistema. Nadie sabe qué mitad.
+{firm} cierra la campaña de {tech}. La migración definitiva pasa al próximo trimestre. Otra vez.
+Especializaciones
+Ciclo económico
+Empresa
+Ajuste anual
+Se respeta el salario base mínimo y se aplica la mejor especialización equipada compatible.
+Ajuste fijado al solicitar el puesto
+Con la especialización equipada y nivel 10 en su habilidad, una tecnología de 12 años paga una prima de mantenimiento.
+Próxima contratación
+Próximo cambio
+Empresas de tu red
+{company} recomienda tu producto. +2 clientes antes del límite.
+{company} compite por tus cuentas. Asigna ventas o perderás dos clientes.
+{name} ha fundado {company}.
+Abre en {date}
+Estabilidad
+Expansión
+Burbuja
+Recesión
+Recuperación
+Estable
+En crecimiento
+Quiebra · vacantes cerradas
+Adquirida por {firm}
+Debuta en {date}
+Emergente
+Alta demanda
+Consolidada
+En retirada
+Obsoleta
+Especialista en mantenimiento
+Firmaste con {firm} por {pay} al año. El PDF llegó antes que el portátil.
+Dejaste {firm}. Tu silla ya tiene otra entrevista.
+{firm} rescindió tu contrato. La despedida duró menos que la daily.
+{name} ascendió y cambió de empresa.
+Conociste a {name}.
+Fundaste tu empresa con 500 € y una hoja de cálculo.
+Tu equipo lanzó un producto. Esta vez alguien leyó las notas de versión.
+Vendiste tu empresa.
+Tu empresa cerró. El producto personal sigue en pie.
+Te jubilaste de la dirección.
+Nombraste a {name} CTO.
+Comenzaste otra carrera con tu experiencia acumulada.
+{name} fundó {company}. La primera oficina cabe en un chat.
+Crece la contratación. Hasta las prácticas piden menos de cinco años.
+Burbuja tecnológica. Una presentación sin producto recibe tres ofertas.
+Despidos masivos en el sector. Caen los salarios de entrada. Los contratos firmados se mantienen.
+Vuelven las ofertas. Primero las que llevaban meses en borradores.
+El mercado se estabiliza. Recursos Humanos vuelve a imprimir tarjetas.
+{firm} entra en quiebra y congela la contratación durante tres meses.
+{buyer} compra {firm} y se convierte en el gigante del sector. Vuelven las vacantes, con menos presupuesto.
+{tech} cumple doce años. Ahora se paga por saber mantenerlo.
+Te tomaste un mes de excedencia.
+Te mudaste a Lisboa.
+Álbum de finales
+Vida
+Museo
+Finales
+Nueva partida+
+Jubilarme con este final
+Cierra tu historia antes de empezar el lunes o al terminar el viernes, sin negociaciones ni segundo turno.
+Elige un final por vida. Tu ficha queda guardada y puedes seguir jugando. Solo una nueva vida borra esta biografía.
+Cada final distinto concede +1 al esfuerzo por clic y 1 de sabiduría. Enseñar suma 2 XP al estudiar y el final freelance suma 1 al CV.
+Final secreto
+Final guardado
+Volver a leer
+Seguir jugando
+Fin · Gracias por jugar a NO RESPONSE
+Dani · «Hoy he contratado a mi primer junior. Me he acordado de ti y le he dado una oportunidad.»
+Horas e ingresos parciales desde la actualización.
+Horas de sprint sin descansos
+Ingresos cobrados
+Incluye sueldo neto, segundo empleo, producto y dividendos.
+Patrimonio personal
+Despidos
+Personas ayudadas
+Ayudas
+Alumnos formados
+Proyectos
+Empresas
+Contrato anual
+Meses
+Habilidad prioritaria
+Producto publicado
+Tu biografía actual
+Reencuentros
+Contratos conservados en la cronología
+Sabiduría
+1 · Reestructuración
+Vuelve a buscar empleo desde la tienda. Conservas conocimientos, contactos, hogar y álbum.
+2 · Reinvención
+Gasta 1 de sabiduría por ventaja permanente. Reinicias rango, especializaciones y talentos. Mantienes XP, puntos recuperados, contrato, hogar y álbum.
+Memoria muscular · +4 XP al estudiar
+Contactos · +1 al CV
+Límites · −1 estrés por bloque activo
+3 · Nueva vida
+4 · Multiverso laboral
+5 · Infinito
+Guarda un final en esta vida para elegir la siguiente.
+Empiezas desde la primera candidatura. Pierdes el empleo, dinero, hogar, empresa, relaciones, cronología y habilidades de esta vida.
+Conservas el álbum, sus ventajas, Años de Experiencia, mejoras permanentes, logros y ajustes.
+Vida clásica
+1998
+Excelverso
+Infinito
+Reglas normales. También permite abandonar un desafío sin completarlo.
+Cada bloque de corrección arregla un error extra. Pipeline y Robot se desactivan.
+Cada bloque de pruebas aporta 1 de entrega y gasta 3 de energía adicionales.
+Completa 1998 y Excelverso para combinar sus reglas. Intenta jubilarte en menos meses.
+Mejor marca en meses
+Vueltas
+Volver al álbum
+Confirmar decisión
+La última persona que entiende el sistema
+Nivel 10 en una habilidad y 3 proyectos.
+Tu último commit fue un comentario de dos líneas. Desde entonces nadie ha vuelto a llamar de madrugada.
+Una vida bastante decente
+Completa 3 sprints.
+A las seis apagas el portátil. La empresa sigue funcionando. Siempre sospechaste que podía hacerlo.
+El trámite tarda tres minutos
+Trabaja en Legacy, alcanza nivel 5 en automatización y completa 3 proyectos.
+El ayuntamiento usa tu automatización. Por primera vez la cola de la ventanilla es para darte las gracias.
+La última factura, cobrada
+Sin empleo, con 500 usuarios de tu producto o 6 encargos cobrados.
+El cliente pagó a tiempo. Has hecho una captura para que las futuras generaciones te crean.
+Rentable desde el martes
+Gestiona una empresa 6 meses y cierra con beneficios o véndela.
+Enmarcas la primera factura. El primer servidor se queda de pisapapeles.
+He vendido un clicker por 2,99 €
+Publica un juego con 300 usuarios.
+La primera reseña dice «me ha robado la tarde». La imprimes y la cuelgas sobre el escritorio.
+Hoy no hay vídeo
+Publica un curso con 300 usuarios.
+Tu comunidad ha organizado la clase de hoy. Entras con una cuenta de alumno.
+Tu alumno abre la puerta
+Forma a un alumno y ayuda al equipo 3 veces.
+Alguien explica tu viejo truco de depuración en una entrevista. Esta vez estás al otro lado de la mesa.
+Vacaciones sin incidencias
+Nivel 5 de Git, 10 ayudas y 3 proyectos.
+Al volver tienes treinta mensajes. Todos dicen «ya está resuelto». El repositorio tiene nuevos mantenedores.
+La empresa funciona sin ti
+Nombra a un CTO o alcanza rango 3 y dos cierres de coordinación avanzada.
+Borras la última reunión recurrente. Tu equipo celebra la decisión por escrito.
+Por fin he terminado el curso de Rust
+Alcanza la independencia financiera y deja el empleo.
+El lunes llega sin alarma. El compilador te da la bienvenida con nueve errores de préstamo.
+Dirección felina
+Un juego publicado y un gato que ya confíe en ti al 80 %.
+La actualización más popular la subió tu gato. Sigues intentando averiguar cómo escribió las notas.
+La entrevista da la vuelta
+Ayuda a Dani a ascender. Deja que te contrate o nómbralo CTO.
+Dani abre tu primer ticket juntos. «¿Te acuerdas de cuando queríamos borrar los tests?»
+Sí hubo respuesta
+Guarda 5 finales profesionales distintos. En esta vida forma a un alumno y alcanza nivel 10 en una habilidad.
+Vuelves a abrir el buzón. Hay una candidatura sin responder. Escribes a la persona que espera lo mismo que esperabas tú.
+Objetivo
+Misiones extra
+Comprar
+Ir al objetivo
+Cobrar
+Cobrado
+por cobrar
+Consigue las entrevistas pendientes
+Sigue enviando candidaturas para conseguir las entrevistas que faltan.
+Café Compilador
+Pulsa Enviar candidatura. Con café enviarás una más por clic.
+Plantilla de CV
+La plantilla envía candidaturas por ti, incluso sin hacer clic.
+Bot de Easy Apply
+Delega los formularios. Aprovecha la tienda para mejorar tu ritmo.
+Traductor ATS
+Aprende a hablar con los filtros de selección. Aumenta tus envíos por segundo.
+Portfolio personal
+Lo necesitas para firmar. Por fin alguien va a mirar tu código.
+Contacto del Distrito Tech
+Necesitas un contacto para firmar. Conoce a alguien que conoce a alguien.
+Acumula candidaturas
+Combina productores y mejoras. Los envíos siguen contando aunque gastes el saldo.
+Tu primer contrato
+Revisa el CV y firma cuando quieras empezar el lunes.
+Sobrevive al lunes
+Elige cómo repartir el día. Ayudar al equipo también cuenta.
+Toca parar
+Recupérate del estrés para poder seguir.
+Primera semana
+Elige una prioridad. Reserva tiempo para pruebas antes del viernes.
+Jornada en marcha
+El día avanza solo. Puedes pausarlo desde la agenda.
+Jornada en pausa
+Reanuda la jornada para cerrar el día.
+Vuelve al mercado
+Compara ofertas y busca un equipo que valore tus habilidades.
+Entrevista abierta
+Revisa las condiciones antes de responder.
+Tu propia empresa
+Revisa las cuentas y decide el siguiente paso.
+El equipo espera
+El reloj se ha parado. Tu respuesta quedará en la memoria del equipo.
+Cierra la semana
+Revisa la entrega y decide qué hacer el fin de semana.
+Prepara mañana
+Revisa el balance del día y pasa al siguiente.
+Corrige los fallos
+Dedica bloques a pruebas antes de entregar.
+Reduce deuda técnica
+Reserva tiempo para refactorizar y estabilizar la entrega.
+Entrega del viernes
+Planifica bloques de desarrollo en Jirafa y deja margen para las pruebas.
+Entrega lista
+Puedes dedicar el tiempo restante al equipo o a recuperarte.
+Ya puedes jubilarte
+Consulta tus finales en el álbum o sigue jugando.
+Compra un productor
+Consigue una entrevista
+Ayuda a un compañero
+Completa tu primera semana
+Elige una especialización
+Ayuda tres veces a la misma persona
+Publica un proyecto personal
+Gradúa a un aprendiz
+Consigue una referencia
+Estilo del personaje
+Clásico
+Gorra cereza
+Gorra menta
+Gorra dorada
+¡Contrato firmado!
+¡Una vida para el álbum!
+¡Ascenso conseguido!
+Invierno
+Primavera
+Verano
+Otoño
+Noche
+Día
+Atardecer
+Despejado
+Nieve
+Lluvia
+Ciudad
+Casa
+Oficina
+Café
+Gimnasio
+Tienda
+Arcade
+Azotea
+Habla con gente distinta para descubrir el arcade y la azotea.
+Una charla al día. Los personajes cambian a las 13:00.
+Entrar
+Subir a la azotea
+Bajar
+Ya has charlado hoy. Vuelve mañana.
+Personas conocidas
+Recuerdo de hoy
+Probar una solución
+Explicarlo sin tecnicismos
+«El wifi se llama Gratis. La contraseña cuesta dos cafés. ¿Montamos una red entre vecinos?»
+«La impresora de tickets ha empezado a imprimir mi CV. ¿Es una señal?»
+«La app del barrio dice que hoy es lunes. Lleva nueve lunes seguidos.»
+La red funciona. El primer dispositivo conectado es una tostadora.
+La asociación vecinal aprueba el proyecto por unanimidad y dos cafés.
+Arregláis la cola de impresión. Tu colega consigue una entrevista en la copistería.
+El encargado entiende el problema y ofrece imprimir las cartas de presentación gratis.
+Corregís la fecha. Ahora es viernes y nadie quiere desplegar.
+El barrio recupera el fin de semana. Una vecina te regala croquetas.
+Bufanda coral
+Bufanda hielo
+Quitar bufanda
+Poner
+Puesta
+Comprar y poner
+Para casa
+Ropa
+Se abre con {n} personas distintas
+Desde aquí se ven todas las oficinas que aún tienen las luces encendidas.
+En el lateral de la máquina alguien grabó «SQL estuvo aquí, 1998».
+El café de especialidad viene con una pregunta de entrevista en la espuma.
+Hoy toca espalda. Las horas de escritorio se notan.
+Caché perdida
+Apagón
+Encuentra las cuatro parejas en nueve intentos. Tras un fallo, elige otra carta para continuar.
+Apaga todas las luces. Cada pulsación cambia la casilla y sus vecinas en cruz.
+Fichas
+Salón recreativo
+Jugar
+Memoria
+Lógica
+Récord
+Nivel
+Turnos
+Tu próximo rival es {name}.
+{name} ha conseguido {n} puntos. Supera su marca y gana 2 fichas extra.
+Gana {n} fichas por victoria. Cada tres victorias subes de nivel. Los niveles 2 y 5 mejoran los premios.
+Abandonar partida
+Seguir jugando
+Revancha
+Volver a las máquinas
+Sin turnos. Prueba otra vez.
+Has igualado a {name}
+¡Has superado a {name}!
+¡Completado! {name} conserva el liderato.
+puntos
+Premios del salón
+Medianoche
+Atardecer
+Aurora
+Usar
+En uso
+Canjear
+Carta oculta
+Encendida
+Apagada
+Parejas
+¿Salir y perder este intento?
+Estrella
+Luna
+Corazón
+Diamante
+La mesa de siempre
+Llega a 6 de amistad con Noa y Leo y termina un proyecto con cualquiera de los dos.
+El bar ha cambiado de dueño tres veces. Aún os guardan la mesa del fondo los viernes. En la pared hay una foto del estreno, con todos los ojos cerrados menos los tuyos.
+Fuera de la oficina
+Noa
+Leo
+En Móvil puedes responder a Noa o Leo en lugar de elegir un plan de Casa.
+Este plan ocupa el fin de semana de Casa.
+Vivís juntos
+Pareja
+Amistad
+Cumpleaños
+Nuestro primer plan
+Último mensaje
+Año {n}
+Invitación pendiente
+Juego cooperativo
+Guía de rutas accesibles
+Con 3 de amistad podéis empezar un proyecto.
+Con 6 de amistad podéis convivir en una vivienda propia o de alquiler.
+Convivir suma 1 de felicidad cada noche. Volver a casa de tu familia termina la convivencia.
+Dejar de convivir al volver a casa de tu familia
+Ya has hecho un plan este mes.
+Cena en el barrio
+Concierto
+Escapada en tren
+Fiesta de cumpleaños
+Apagón en el barrio
+Tenemos que hablar
+¿Lo intentamos otra vez?
+Han abierto un bar con una máquina de pinball. Si pierdo, friego los platos.
+Toca el grupo que compuso la música de mi primer juego. ¿Primera fila?
+Hay una feria de juegos en la costa. El último tren vuelve antes de los créditos.
+Hoy cumplo años. Me haría ilusión soplar las velas en los recreativos.
+Se ha ido la luz justo antes de guardar. ¿Inventamos un juego de mesa con linternas?
+Cuando te enseñé mi prototipo me mandaste una lista de fallos. Solo quería que jugáramos.
+Guardé el segundo mando. ¿Te apetece probarlo sin tomar notas?
+¿Cenamos en el mercado? He encontrado un sitio que admite botas llenas de barro.
+Hay música en el refugio. Prometo que esta vez he mirado el camino de vuelta.
+El tren vuelve a parar en mi pueblo. ¿Te enseño dónde aprendí a montar en bici?
+Para mi cumple quiero una merienda en el mirador y una foto en la que salgamos todos.
+La tormenta se ha llevado el puente. ¿Ayudamos a señalizar el desvío?
+En la última ruta te adelantaste sin avisar. Me quedé esperando en el cruce.
+Sigo en el cruce de siempre. Podemos volver andando y hablar.
+Cuenta conmigo
+¿Nos quedamos en casa a charlar?
+Perdona. Te escucho.
+Necesito un poco de tiempo.
+Trabajemos en nuestro proyecto
+¿Te apetece una cita romántica?
+¿Nos vamos a vivir juntos?
+Terminar la relación y conservar la amistad
+Me quedo con tu cara cuando empezó a sonar nuestra canción. La he puesto de tono.
+He marcado el sitio en el mapa. La próxima vez traigo la cámara buena.
+¡Has venido! He guardado un trozo de tarta para mañana.
+Gracias por hacer hueco. Se nos hizo de día hablando en la cocina.
+Vale. Escríbeme cuando podamos hablar con calma.
+Por fin terminamos una partida sin abrir el editor. Así sí.
+Esta vez hemos vuelto al mismo ritmo. Eso era lo que te pedía.
+Sí. Y esta vez quiero que quede claro que es una cita.
+He dejado mi taza al lado de la tuya. Ya parece nuestra casa.
+Ya saltamos a la vez. Aterrizar en el mismo sitio es otra historia.
+Dos personas han probado el juego y siguen siendo amigas. Buena señal.
+¡Estreno! Hay dos mandos gastados en la máquina del barrio. Son los nuestros.
+Hemos medido las pendientes. El sendero fácil tenía diecisiete escalones.
+La asociación ha probado el desvío. Han añadido bancos y fuentes al mapa.
+La guía ya está en la estación. Hoy una familia hizo la ruta completa por primera vez.
+Saldo disponible
+«¿Te acuerdas de aquel plan de hace {n} años? Todavía guardo la foto.»
+«Hoy hace un año de nuestro primer plan. ¿Repetimos la foto?»
+Te has dejado el récord a medias y el postre entero. Mañana volvemos a por los dos.
+La dueña apuntó nuestra receta en una servilleta. Dice que el jueves la pone en el menú.
+He guardado los billetes en la caja de nuestro juego favorito.
+El revisor me ha reconocido después de veinte años. Me alegro de que estuvieras allí.
+Volvió la luz y ni nos dimos cuenta. Hay que apuntar las reglas de este juego.
+La primera familia acaba de pasar por el desvío. Llegaron antes de que oscureciera.
+Recuerdo de un proyecto compartido
+Árbol profesional
+Hasta {n} vidas anteriores, incluso si repites final. Las tarjetas únicas se guardan aparte.
+Aprendices
+{name} ha comprado {firm}, la empresa que despidió a su mentor. Primer cambio, quitar «somos una familia» de las ofertas.
+Mentoría de la vida {n}
+Volver al árbol
+Empresa en activo
+Finales únicos
+Generación
+años
+· En retiro
+Pasar el testigo
+Completa {n} sesiones con Dani en una semana por aprendiz antes de guardar tu final. Tu relevo empieza a los 22 en el mismo año, en modo clásico. Transmites un nivel de tu materia de estudio, dos a los 40 años y tres a los 65.
+Cada 20 años cambia la tecnología de cada rama. Conservas tu nivel.
+Llega {tech}. El tutorial ya está obsoleto.
+{name} deja {company}. Por fin se ha silenciado el chat.
+Mi casa
+Vivienda
+Tardes
+Proyecto
+Finanzas
+Ingresos del producto
+Habitación familiar
+Piso en la ciudad
+Casa rural
+Estudio propio
+Sin alquiler. El táper viene incluido.
+−3 de estrés por tarde.
+−6 de estrés por tarde. Doble trayecto.
++1 de desarrollo por tarde.
+Planta de escritorio
+Silla ergonómica
+Bicicleta
+Servidor casero
+−2 de estrés por tarde
++5 de energía por tarde
+−75 % de gasto en transporte
++1 de desarrollo por tarde
+Equipamiento
+En casa
+al mes
+Puedes mudarte antes de empezar el lunes o al terminar el viernes.
+Compañía
+Pixel, el gato
+Kernel, el perro
+Adoptar
+Elige un compañero permanente. Los cuidados cuestan 30 € al mes. El cariño se conserva aunque no juegues.
+Afinidad
+Ya sois inseparables. Cuidar también da 3 XP de comunicación.
+Elige una actividad. Se repite al terminar cada jornada hasta que la cambies.
+Tarde libre
+Tocar música
+Hacer ejercicio
+Cuidar de tu mascota
+Trabajar en tu producto
+Sin actividad programada
+−12 estrés · +2 XP en comunicación
++18 energía · −4 estrés
++5 afinidad · +8 energía · menos estrés
+−10 energía · desarrollo o mantenimiento
+En curso
+Elige tu único proyecto. Empezar activa la rutina de desarrollo. Se publica automáticamente al completar 12 puntos.
+Aplicación · ¿Era para ayer?
+Juego · La última daily
+Curso · Git sin llorar
+Vue · 0,95 € por usuario al mes
+JavaScript · 0,75 € por usuario al mes
+Mentoría · 1,15 € por usuario al mes
+Desarrollo
+por tarde
+Usuarios
+Publicado
+Dedica una tarde al mes al producto o perderás el 10 % de usuarios tras el cobro. Delegar cuesta el 25 % de los ingresos.
+Delegar mantenimiento
+Volver al mantenimiento manual
+Mantenimiento cubierto
+Mantenimiento pendiente
+Disponible
+Reserva
+Reservar 100 €
+Retirar 100 €
+Patrimonio con equipo a coste de compra
+Meses de colchón
+Alquiler
+Gastos básicos
+Transporte
+Cuidados
+Gastos mensuales
+Cobertura independiente
+Estimación mensual
+Independencia financiera
+Cubre los gastos con tu producto o tus dividendos durante tres cierres seguidos para poder vivir de ellos.
+Por cuenta propia · avanzar un mes
+Transcurren cinco tardes con tu rutina y se liquidan ingresos y gastos. Si baja la cobertura, puedes volver a solicitar empleo.
+Conservas vivienda, equipamiento, mascota, reserva y producto.
+Vista de tu habitación
+Cierres
+Día
+Noche
+Segunda oportunidad · +10 de confianza adicional por volver a colaborar tras un atajo.
+Recuperaste su confianza al volver a colaborar (+10).
+Mi gente
+Responde a las incidencias de Jirafa para conocer a tu equipo. También puedes formar a Dani.
+Amistades
+Aliado profesional
+Rival · Respeta tu trabajo, pero no se fía de ti.
+Afinidad
+Confianza
+Respeto
+Primer encuentro
+Último recuerdo
+Ascenso
+Colaboraciones
+Atajos
+«Ocho sesiones juntos y por fin sé por qué el test pasaba solo en tu ordenador.»
+Junior de pruebas
+Ingeniero de calidad
+Responsable de contratación
+Desarrolladora backend
+Especialista en TypeScript
+Arquitecta principal
+Analista de calidad
+Ingeniera de automatización
+Directora de calidad
+Coordinador
+Responsable de producto
+Director de operaciones
+Técnica de guardia
+Ingeniera de plataforma
+Directora internacional
+Aprende rompiendo cosas en local. Algún día quiere entrevistar sin preguntar por árboles binarios.
+Lee cada cambio dos veces. Sueña con jubilar el último «any» del repositorio.
+Colecciona fallos imposibles. Quiere automatizar hasta la prueba de la cafetera.
+Le encantan las agendas. Busca la reunión perfecta, esa que dura cero minutos.
+Anota cada caída en una libreta. Quiere que su equipo duerma aunque el servicio sea global.
+«Hiciste mi ticket en dos minutos. Todavía no sé cómo.»
+«Cuando depuramos juntos aprendí a leer el error antes de borrar el test.»
+«Pusiste “hecho” 47 veces. Mi comentario 38 sigue esperando respuesta.»
+«¿Te acuerdas de aquella revisión? El comentario 47 nos ahorró una migración.»
+«El parche funcionó. Mi prueba de regresión sigue en rojo.»
+«Aislamos aquel fallo de guardado y ahora la prueba lleva tu nombre.»
+«Oí tu teclado durante toda la reunión. También durante el minuto de silencio.»
+«Tu resumen sustituyó seis reuniones. Ya puedo ver el fondo de mi calendario.»
+«Tú cruzaste los dedos. Yo crucé la ciudad a las tres de la mañana.»
+«Validaste antes de desplegar y cené con mi familia aquel viernes.»
+Tres colaboraciones abren nuevas oportunidades si mantienes al menos 55 de confianza.
+Ahora trabaja en {firm}. Puedes elegir un favor por persona.
+Aprender con {name} · +35 XP en {skill}
+Colaborar en el producto · hasta 150 usuarios nuevos
+Requiere un producto publicado con espacio para crecer.
+Te enseñó {skill}.
+Colaboró en el lanzamiento de tu producto.
+«Tú me enseñaste a depurar. Hoy me toca a mí hacerte la entrevista.»
+{name} ha recomendado tu candidatura · +1 al CV
+Segundo empleo
+Contrato internacional · Lisboa en remoto
+Martes y jueves por la tarde durante un sprint. Sustituye tu rutina de casa. Por turno gastas 12 de energía, sumas 6 de estrés y ganas 5 XP en {skill}.
+Aceptar los dos turnos
+Pago neto del viernes
+Acepta antes de empezar el lunes, con empleo en otra empresa y sin negociación abierta.
+Tardes del martes y jueves reservadas. Puedes cancelar antes de empezar el lunes. El mercado se reabre al cobrar el viernes.
+Liberar ambas tardes
+Esta tarde trabajas con {name} en {firm}. Tu rutina de casa se pausa.
+La reestructuración cancela el segundo empleo con {firm} y su pago pendiente. Conservas tus relaciones.
+Historial de empresas
+Cierres compartidos
+Carrera avanzada
+Desde Referente, consigue 2, 4 y 8 evaluaciones favorables por vía. Tu mejor nivel suma hasta 3 al CV.
+Técnica
+Coordinación
+Referente
+Staff
+Principal
+Fellow
+Referente
+Lead
+Dirección
+CTO
+Título secreto · Quien enseñó al jefe
++5 respeto · −15 confianza · −8 afinidad
++7 respeto · +12 confianza · +10 afinidad
+{name} lo recordará.
+{name} se acuerda de ti.
+Los turnos de {name} reemplazan tu rutina los martes y jueves.
+«Gracias por aquel café. Me ahorraste una reunión sobre cómo reducir reuniones.»
+«Todavía guardo la foto de la pizarra. Tres bugs menos y solo dibujamos dos flechas.»
+Cafetería
+Sala de reuniones
+Tu mesa
+Hablar con {name}
+{name} ha fichado por {firm}. Puedes seguir en contacto por el móvil.
+{name} te llama desde {firm}.
+Hoy el equipo trabaja a distancia. Tienes el móvil y Jirafa a mano.
+{name} · {place} · Encuentro de hoy
+Un encuentro por jornada · +1 ayuda
+Necesitas 8 de energía.
+Volver a la oficina
+Si comentamos el test, todo sale verde. ¿Te enseño lo que falla?
+Tu PR tiene 42 comentarios. Solo uno es mío. ¿Lo vemos?
+He encontrado un bug que solo sale cuando el cliente comparte pantalla.
+He reservado la sala para cancelar la reunión. Nos sobran 29 minutos.
+El despliegue pone «casi listo» desde el martes. ¿Hacemos algo?
+Abriendo la oficina…
+No se pudo abrir la oficina. Reintentar
+Oficina
+Móvil
+Jirafa
+Casa
+Empleo
+Escritorio
+Archivo laboral
+Mensajes
+Conversación con {name}
+Volver a mensajes
+{name} espera tu respuesta
+Responder en Jirafa
+Tu equipo te escribirá cuando compartáis una incidencia.
+Siguiente nivel
+Organizar jornada
+Volver a Jirafa
+Continuar negociación
+Buscar empleo
+Abrir ficha
+Abrir {app}
+Decisión pendiente
+Entrega
+¡Me han ascendido! Ahora estoy en {firm}. ¿Te acuerdas de dónde empezamos?
+Ya está firmado. Esta vez nos toca trabajar en el mismo lado de la mesa.
+Tienes una decisión pendiente en Jirafa.
+Progreso del sprint
+Pendiente
+Tu próxima entrega puede decidir el contrato.
+Nivel {n}
+Pulsa el portátil, el móvil o el maletín para abrirlos.
+Empleo y nóminas
+Saldo
+En búsqueda activa
+Freelance
+Consultora · cobro garantizado
+Tras 3 cobros, puedes abrir una consultora antes del siguiente encargo por 900 €. Tu equipo evita retrasos e impagos.
+Fundar consultora
+Web de la Panadería 404
+Rescate de nóminas antiguas
+Reparar a Botijo
+16 h · 5 días
+16 h · 2 días · urgente
+Reservas para el Hotel Caché
+Recuperar el inventario de Almacenes Null
+«Un cambio pequeñito. ¿Podemos añadir facturación?»
+«Ya que estás, ¿nos lo traduces a catorce idiomas?»
+Son 8 h extra. En urgencias necesitas ayuda para evitar la penalización.
+Factura vencida
+Entregar lo pactado
+Ampliar por tu cuenta
+Subcontratar
+Delegar en
+Cliente moroso en urgencias. Solo recuperarás el 60 %.
+Factura impagada · recuperar el 60 %
+Cobrado · siguiente encargo el próximo mes
+Sin empleo puedes cerrar el mes desde las finanzas del hogar si cubres los gastos.
+Importes netos tras gastos de entrega.
+Cada sprint interactivo representa un cierre mensual. Euros ficticios, independientes de los créditos del tutorial.
+El mercado abre el lunes antes de empezar y al cerrar el viernes.
+Acuerdo cerrado. Nuevas ofertas al terminar el próximo sprint.
+Tu contrato
+Ofertas disponibles
+Ir a entrevista
+Ramas afines equipadas
+Entrevista
+«¿Qué harías si el cliente pide otro botón de empezar?»
+«El autor de este código se jubiló en 1998. ¿Cómo lo recuperarías?»
+«Producción se ha caído. ¿Qué enseñas en la reunión?»
+Presentar un prototipo con pruebas
+Coordinar al equipo y repartir tareas
+Defender mi trayectoria y el CV
+Valoración
+Propuesta externa
+Contraoferta actual
+Negociación
+Rondas
+Margen
+Cada petición consume una ronda. Si falta margen, la empresa puede ceder en parte o rechazarla. Conservas lo ya pactado.
+Pedir 1.500 € más al año
+Abrir fuerte con 4.000 € más
+Sumar hasta 2 días en remoto
+Formación pagada · +20 XP al mes
+Eliminar guardias y su plus
+Ceder 1.000 € por 2 de margen
+Aceptada
+Ofrecen 2.200 €
+Rechazada
+Pedir una contraoferta
+Elige una sola prioridad. Al pedirla cierras las rondas y pierdes 1 de confianza con tu empresa, incluso si luego te retiras.
+Confianza
+Igualar el sueldo hasta su límite
+Remoto completo sin guardias
+Formación y hasta 1.000 € más
+Retirar candidatura
+Firmar con
+Aceptar la contraoferta
+Cambiar de empresa reinicia el rango interno. Conservas habilidades, contactos y saldo.
+Dejar el puesto
+Confirmar dimisión
+Cancelar
+Se paran las jornadas y las nóminas. Puedes volver a solicitar empleo inmediatamente.
+Última nómina
+brutos/año
+Neto mensual
+Ahorro al mes
+Gastos básicos y transporte
+Bruto base
+Plus de guardia
+Deducción ficticia
+remoto
+h/sem. con trayectos
+estrés de martes a viernes
+Con guardias
+Sin guardias
+XP/mes
+Salida
+Ahorro frente a tu contrato
+Resuelve la candidatura para continuar la jornada.
+Dominio técnico
+Comunicación y mentoría
+CV y contactos
+Contactos
+Elige cómo responder. El dominio y las ramas quedan fijados al iniciar la entrevista.
+No pueden mejorar esa condición.
+Propuesta final
+Rango interno
+Candidatura en curso
+Carrera
+Técnica · Una por día
+Técnica usada
+Prototipo exprés
+Caza de bugs
+Despliegue limpio
+Cancelar la reunión
+Nivel
+{n} puntos de talento
+{n} XP para el próximo punto
+Has ganado los 16 puntos disponibles
+Aprendido
++6 de entrega
+Resuelve 5 bugs
+Elimina 8 de deuda y un bug
+Recupera 12 de energía y reduce 18 de estrés
+Sin especializar
+Aprender · 1 punto
+Devolver punto
+Requiere
+Devuelve primero los talentos que dependen de este.
+Equipar
+Quitar
+Activa
+Especializaciones · {n}/{max}
+Quita otra especialización para hacer sitio.
+Completa el proyecto del primer lunes para equipar una especialización.
+Aprende el primer talento de esta rama.
+Termina tu segundo sprint para combinar dos ramas.
+Por cada {xp} XP ganas un punto. Solo las ramas equipadas aplican sus efectos en Jirafa. Puedes devolver puntos sin perder dominio.
+Materia de estudio
+Elige una materia. Estudiar en Jirafa da 8 XP. Las primeras {max} candidaturas manuales dan 1 XP cada {step} clics.
+Estudiar
+Formar a Dani
+Dani · {n}/{goal} sesiones
+Evaluación del viernes
+Técnica · entrega {goal}, cero bugs y deuda máxima del {debt} %.
+Coordinación · entrega {goal}, {sessions} sesiones con Dani y hasta 5 bugs.
+Junior
+Profesional
+Senior
+Referente
+Evaluación superada por excelencia técnica.
+Evaluación superada por coordinación del equipo.
+Evaluación pendiente. Prueba otra distribución la semana que viene.
+La primera evaluación llega al terminar un sprint interactivo.
+{projects} proyectos · {weeks} sprints · {graduates} mentorías completas
+Conservas tus habilidades, talentos y especializaciones. El rango de la empresa y las sesiones en curso se reinician.
+Clase híbrida
+Título oculto · Forma a Dani durante tres sprints.
+Título · Maestro de maestros
+Árbol de talentos
+En estudio
+JavaScript
+Vue
+TypeScript
+Pruebas
+Git
+Automatización
+Comunicación
+Mentoría
+Frontend
+Calidad
+DevOps
+Liderazgo
+Artesano web · Programar quita 1 de deuda.
+Despliegue continuo · Las pruebas no gastan energía.
+Estudio indie · Formar a Dani aporta 1 entrega extra.
+SRE · Cada descanso resuelve un bug.
+Mentor de QA · Formar a Dani quita 2 de deuda.
+Equipo autónomo · Cada bloque de trabajo genera 2 menos de estrés.
+Sinergias posibles
+Cada ascenso añade 1 punto de entrega al iniciar el siguiente sprint.
+Faltan puntos de talento
+Atajos de teclado
+Programar suma 1 de entrega extra.
+Componentes Vue
+Programar ahorra 2 de energía.
+Flujo mental
+Programar genera 1 menos de estrés.
+Sistema de diseño
+Programar también resuelve un bug.
+Punto de ruptura
+Cada corrección elimina un bug extra.
+Cobertura total
+Las pruebas eliminan 2 de deuda extra.
+Causa raíz
+Corregir bugs quita 1 de deuda.
+Guardián de producción
+Las pruebas también resuelven un bug.
+Terminal veloz
+Estudiar ahorra 2 de energía.
+Integración continua
+Las pruebas suman 1 de entrega.
+Vuelta atrás
+Las respuestas rápidas que generan deuda suman 4 menos.
+Bot de guardia
+El bot suma 1 de entrega mientras descansas.
+Escucha activa
+Formar a Dani genera 3 menos de estrés.
+Delegación
+Formar a Dani suma 1 de entrega extra.
+Revisión en pareja
+Formar a Dani también resuelve un bug.
+Escuela interna
+Formar a Dani ahorra 2 de energía.
+Sprint {n}
+Planifica tu jornada
+En curso
+Descanso
+Delegar en Botijo IA
+Botijo IA
+Auditar código
++{work} avance · +{debt} deuda · +1 sin revisar
+Revisa hasta {n} bloques anteriores y reduce su deuda.
+Botijo IA · {n} sin revisar · {end} al acabar hoy
+Con {n} bloques sin revisar al cierre del viernes, Botijo se queda con tu puesto. Audita antes de entregar.
+Riesgo de despido por automatización
+Botijo ha recibido tu silla y una cuenta de correo. Ya ha abierto una incidencia porque nadie entiende tu código. ¿Puedes volver el lunes?
+Oferta de rescate · +2 al CV para volver y arreglar el desastre.
+{firm} te sustituyó por Botijo IA. Ahora busca a alguien que supervise a Botijo.
+Auditoría de IA · Pruebas y automatización al nivel 5 permiten revisar cuatro bloques a la vez.
+Arqueología de software · Git y un lenguaje clásico al nivel 3 eliminan 3 de deuda extra al revisar código generado.
+Programar
+Corregir bugs
+Hacer pruebas
+JRF-405 · Historial de cambios
+JRF-404 · Errores al guardar
+Bugs
+Energía
+Estrés
+Ahora
+Empezar jornada
+Concentrarse (+1)
+Concentración activa
+Avanzar hasta la próxima decisión
+Cada bloque dura 5 s. Elige una hora y cambia su tarea, incluso mientras trabajas. Puedes pausar para planificar.
+Aplicar también al resto del día
+Repetir este plan cada mañana
+Actualizar rutina
+Quitar rutina
+Rutina guardada para mañana
+Decisión pendiente
+Siguiente jornada
+Fin de jornada
+Fin de semana
+Desconectar hasta el lunes
+Preparar el próximo sprint
+Lunes · Sprint {n}
+Burnout. El trabajo queda en pausa. Recuperarte no cuesta créditos ni te hace perder el proyecto.
+Recuperarme
+Rindes menos por cansancio o estrés. Programa un descanso.
+Entrega estable. Alguien acaba de escribir «gracias» en Jirafa.
+Entrega frágil. La deuda generará más bugs el lunes.
+Queda trabajo pendiente. El equipo se sumará el lunes.
+Quedan bugs abiertos. Algunos volverán el lunes.
+Objetivo del viernes · {goal} puntos, cero bugs y deuda del {limit} % o menos.
+El lunes llega con {bugs} bugs y un nuevo objetivo de entrega.
+Sin cambios
+Ya pasó ese bloque. Elige otro.
+Se perderán el sprint, la rutina y los tickets en curso.
+Sara ha reproducido el fallo de guardado. Basta con darle a guardar.
+Aplicar un parche urgente
+Aislar el fallo con Sara
+Laura ha dejado 47 comentarios en tu revisión. El primero dice «una cosita».
+Resolverlos todos con un «hecho»
+Revisar el código con Laura
+El cliente quiere un botón para deshacer el botón de deshacer.
+Añadir otro botón
+Aclarar qué necesita
+Roberto propone una reunión para decidir si hace falta otra reunión.
+Seguir programando en la llamada
+Mandar un resumen y cerrar la sala
+Dani pregunta si borrar los tests que fallan cuenta como arreglarlos.
+Hacer su ticket por él
+Depurar juntos
+La demo empieza en cinco minutos. El historial solo funciona con tu usuario.
+Mostrarlo desde mi portátil
+Probar con una cuenta nueva
+Viernes. Lucía pregunta quién se queda de guardia si desplegamos ahora.
+Desplegar y cruzar los dedos
+Validar antes del despliegue
+Semana anterior y primer contrato
+El botón de guardar no guarda
+Lun Mar Mié Jue Vie
+Entrega
+Deuda técnica
+Elige una prioridad para hoy ({time} s). Si terminas con más del {limit} % de deuda, el ticket se reabre.
+Parche rápido
+Corregir con pruebas
+Automatizar
++1 de entrega por jornada posterior
+Entrega {work}/{goal} · Deuda {debt} %
+Pausar jornada
+Reanudar jornada
+En pausa
+Viernes. Guarda a la primera. Nadie se lo cree.
+Viernes. El equipo ayudó a terminar la entrega.
+Viernes. Lo guardó todo menos los cambios. Ticket reabierto.
+También se borrará la semana de Jirafa y su informe.
+Elegir prioridad
+Informe semanal
+El primer lunes · Lunes Labs
+Sumar dos niveles de TypeScript al CV ficticio. Te asignarán una revisión con más presión.
+JavaScript {js} · TypeScript real {ts} · CV {declared}
+Revisión de código. Tu CV dice que sabes arreglarlo.
+Corrección en pareja. La documentación dice «escribir documentación».
+Jornadas {day}/3 · Entrega {work}/{target} · Estrés {stress}% · Saldo {cash} créditos
+Estudiar TypeScript
+Practicar JavaScript y automatizar la comprobación
+Pedir ayuda, documentar y descansar
+Hacer horas extra
+Descansar gratis
+Vacaciones por 100 créditos
+Burnout. Elige cómo recuperarte. Conservas tus conocimientos.
+Proyecto entregado. Nómina cobrada.
+El equipo completó la entrega. Nómina cobrada.
+Comprobación automática activa.
+Resultado de esta decisión
+Al reestructurar conservas JS y TS. Se reinician el CV, el proyecto y el saldo laboral.
+→ Entrega {work} · Estrés {stress}%
+{cash} créditos
+El script hará parte del trabajo en cada jornada siguiente.
+Con este estrés avanzas menos. Descansar ayuda.
+Provoca burnout
+Créditos de la partida. No se gastan en la tienda de candidaturas.
+NO RESPONSE: Job Not Found
+Enviar candidatura
+Esfuerzo
+Candidaturas
+Por segundo
+Entrevistas
+Rechazos
+Sin respuesta (sim.)
+Comprar
+Desbloquea con {count} candidaturas
+Requiere {count} × {name}
+Falta esfuerzo
+Mientras estabas fuera…
+No se ha podido guardar. Tu progreso solo vive en esta pestaña.
+Simulación satírica. No se envían candidaturas reales.
+Jugar
+Tienda
+Registro
+Mejoras
+Productores
+x1
+x10
+x25
+x100
+MAX
+Ver todas (+{count})
+Ver menos
+Cantidad a comprar
+???
+Tienes {count}
++{rate}/s cada uno
+Mientras estabas fuera ({duration}): +{count} candidaturas.
++{count} candidaturas: {rejected} rechazos, {ghosted} silencios, {interviews} entrevistas.
+¡Una entrevista! Era una encuesta automática, pero cuenta.
+Requiere «{name}»
+
++{count} más en el registro
+{act} · Cap. {n} · {name}
+La oferta
+Candidaturas
+Entrevistas
+Aceptar contrato
+Contrato aceptado
+No era imposible. Solo estaba mal diseñado.
+Seguir jugando
+Ver el portfolio
+Partida
+Exportar
+Importar
+Reiniciar partida
+¿Sustituir tu partida por esta? ({count} candidaturas)
+Partida importada.
+El archivo es demasiado grande para ser un guardado.
+El archivo no es un guardado válido (no es JSON).
+Este guardado es de una versión más nueva.
+El guardado está dañado o no es de este juego.
+Se borrará tu partida. No se puede deshacer.
+Confirmar
+Cancelar
+La partida está abierta en otra pestaña. Esta solo muestra el progreso.
+Jugar aquí
+Cerrar
+Idioma
+Tu bandeja de entrada está vacía. Por ahora.
+Dormitorio pixel art con cama, estantería y un escritorio con dos monitores.
+Plaza del Distrito Tech en pixel art, con fachadas de cristal y una terminal.
+Laboratorio Sin Filtros en pixel art, con mesas, racks y un simulador.
+El laboratorio con otra luz: la oficina del futuro.
+Un recruiter ha respondido. Rápido, antes de que se arrepienta.
+El recruiter ha dejado de escribir.
+Abrir el email del recruiter
+¡Te han reenviado a todo el departamento! Producción ×7 durante 60 s.
+Modo entrevista: cada click vale ×50 durante 15 s.
+Te pidieron el CV «por si acaso»: +{count} candidaturas.
+Producción ×{factor} · {seconds} s
+Click ×{factor} · {seconds} s
+Años de experiencia
+{years} años · +{percent} % de producción
+Disponibles para gastar: {count}
+Mejoras permanentes
+Comprada
+{count} año
+{count} años
+Reestructurar
+Ganarías {count} años de experiencia.
+Ganarás 0 años de experiencia. Candidaturas pendientes para el siguiente año ({count}).
+Pierdes: esfuerzo, candidaturas de esta partida, productores, mejoras y el acto.
+Conservas: años de experiencia, mejoras permanentes, histórico total y ajustes.
+Reestructuración completada: +{years} años de experiencia.
+De: Recursos Humanos
+Asunto: Actualización sobre tu puesto
+[ Aceptar ]
++{count} años de experiencia
+Acto {n}
+{title}: hito superado otra vez.
+✓ {title}
+Superar el hito
+Llega en el Acto {n}
+De: Asistente de RR. HH. (IA), en nombre de la IA de Personas
+Créditos
+Diseño y código: Abdell
+Arte: fondos de abdell.gba (licencia MIT, © 2026 abdell.gba starter contributors); personajes y añadidos originales
+Licencia del arte
+Juego ficticio: ninguna empresa ni persona real
+Sonido: efectos originales generados con WebAudio
+Hecho con Vue 3 (licencia MIT, © Evan You y colaboradores)
+Jugar abdell.gba
+Cerrar
+Logros {n}/{total}
+Logro: {name}
+{count} logros nuevos. Míralos en Logros.
+???
+Bloqueado
+Conseguido
+Pasa el ratón o toca una casilla para ver el logro.
+{percent} % de la colección
+Logro conseguido
++{count} más
+Acumula {count} candidaturas en total
+Consigue {count} entrevistas en una partida
+Haz {count} clics de candidatura
+Abre {count} emails dorados
+Ten {count} × {name}
+Ten {count} productores a la vez
+Compra {count} mejoras en una partida
+Produce {count} candidaturas por segundo
+Supera {count} hitos de acto
+Reestructura {count} veces
+Acumula {count} años de experiencia
+Compra {count} mejoras permanentes
+Sonido: sí
+Sonido: no
+Envía tu primera candidatura
+Consigue tu primera entrevista
+Haz tu primer clic de candidatura
+Abre tu primer email dorado
+Supera tu primer hito de acto
+Reestructura por primera vez
+Compra tu primera mejora permanente
+Vive {count} eventos de la historia
+{n} de {total}
+Menú
+Logros
+Estadísticas
+Opciones
+Info
+Volver al juego
+{count} nuevos
+Esta partida
+Desde siempre
+Productores
+Mejoras compradas
+Candidaturas por clic
+Producción pasiva por segundo
+Candidaturas en total
+Clics de candidatura
+Emails dorados abiertos
+Reestructuraciones
+Años de experiencia
+Acto
+Tasa de respuesta
+Candidaturas por entrevista
+Tiempo jugado
+Noticias
+Pausar noticias
+Oferta
+Aplica a {count} ofertas imposibles
+Aplica a tu primera oferta imposible
+Pasa de {count} ofertas imposibles
+Pasa de tu primera oferta imposible
+Oferta imposible
+Instalar
+Instalar en este dispositivo
+Instalado. También funciona sin conexión.
+Puedes instalarlo desde el menú del navegador («Instalar app» o «Añadir a pantalla de inicio»). Funciona sin conexión.
+Aplicar igualmente
+Candidaturas de golpe
+Pasar de ella
+Clics ×{factor} · {seconds} s
+Ha llegado una oferta imposible. ¿Aplicas o pasas?
+Aplicas igualmente: +{count} candidaturas. Te apasiona su misión, por lo visto.
+Pasas de la oferta imposible. Tu dignidad te da clics ×{factor} durante {seconds} s.
+La oferta imposible caduca. Nadie se da cuenta.
+Ofertas imposibles aplicadas
+Ofertas imposibles rechazadas
+{passive} pasivas · {clicks} de clics
+Sonido
+Animaciones
+Movimiento reducido: sí
+Movimiento reducido: no
+Tu sistema ya pide menos movimiento, así que las animaciones están apagadas.
+Un clicker pixel art sobre ATS, cafés y ofertas junior imposibles. Juega gratis en el navegador. Todo es ficción.
