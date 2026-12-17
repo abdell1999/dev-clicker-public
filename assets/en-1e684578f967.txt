@@ -297,6 +297,39 @@ Your game went viral on stream. Even your mum wants a roadmap.
 The stream triggered a review bomb. Chat found the same bug 400 times.
 You shut down your RPG servers. The farewell lasts longer than the campaign.
 BoredPixel posts a negative review after 1,000 hours. “Needs more content.”
+Fame
+Earn more teaching code than writing it in one lifetime, with income from both.
+Fans
+Critics
+Reputation
+Coding
+Teaching
+Lifetime earnings
+This save tracks separate earnings since the update.
+Coding includes net wages, contracts, apps and games. Teaching includes tuition and courses.
+Tour · one action per month
+Booked for this month.
+Interview · Show the code that actually compiles
+Podcast · “I copy and paste too” · 80 fans
+Keynote · The future of the button · 300 fans
+Promise a live MMO build · 300 fans
+Host the demo next month or get cancelled and lose your active course.
+Run the free demo · two players make a crowd
+Demo due. Close this month without it and you will be cancelled.
+Cancelled. Courses and appearances are suspended.
+Post a free apology · lose a quarter of your fans
+Guru academy
+Requires 300 fans and paid coding experience. High reputation and fewer critics attract more students.
+Cancellation strikes below 25 reputation or when critics match fans.
+Coding workshop · 6 months
+Get rich coding · 3 months
+Next payout
+Months left
+Your story
+Memoir “I started with a laptop” · 2,000 fans
+Documentary “It was my dad’s” · memoir and 5,000 fans
+Your schedule refreshes on payday.
+Check expenses or finish negotiations to advance.
 Exchange
 Passive income
 Portfolio dividends

@@ -297,6 +297,39 @@ Tu juego se ha hecho viral en directo. Hasta tu madre pregunta por la hoja de ru
 El directo acaba en una oleada de críticas. El chat ha encontrado el mismo error 400 veces.
 Cierras los servidores de tu RPG. La despedida dura más que la campaña.
 PíxelCansado deja una reseña negativa tras 1.000 horas. «Le falta contenido».
+Fama
+Gana más enseñando a programar que programando en una misma vida, con ingresos en ambas.
+Fans
+Detractores
+Reputación
+Programando
+Enseñando
+Ingresos de esta vida
+Esta partida solo distingue ingresos desde la actualización.
+Código incluye nóminas netas, encargos, apps y juegos. Enseñanza suma docencia y cursos.
+Agenda · una acción por mes
+Agenda completa este mes.
+Entrevista · Enseña el código que sí compila
+Podcast · «Yo también copio y pego» · 80 fans
+Conferencia · El futuro del botón · 300 fans
+Prometer un MMO en directo · 300 fans
+El mes que viene tendrás que hacer la demo o te cancelarán y perderás el curso activo.
+Hacer la demo gratis · dos jugadores ya son multitud
+Demo pendiente. Si cierras este mes sin hacerla, te cancelarán.
+Te han cancelado. Se suspenden los cursos y las apariciones.
+Publicar una disculpa sin monetizar · pierdes un cuarto de tus fans
+Academia de gurús
+Necesitas 300 fans y haber cobrado por programar. Se matriculan más alumnos si tienes buena reputación y pocos detractores.
+Te cancelan con menos de 25 de reputación o tantos detractores como fans.
+Taller de código · 6 meses
+Hazte millonario programando · 3 meses
+Próximo cobro
+Meses restantes
+Tu historia
+Biografía «Empecé con un portátil» · 2.000 fans
+Documental «Era de mi padre» · biografía y 5.000 fans
+La agenda se renueva con la nómina.
+Revisa los gastos o termina la negociación para avanzar.
 Bolsa
 Ingresos pasivos
 Dividendos de la cartera
