@@ -118,6 +118,7 @@ Abre tu primer email dorado
 Gana más enseñando a programar que programando en una misma vida, con ingresos en ambas.
 Consigue {count} entrevistas en una partida
 Consigue tu primera entrevista
+Abre un ticket en Jirafa durante una discusión de pareja.
 Recibe una reseña negativa de alguien que ha jugado 1.000 horas a uno de tus títulos.
 Aplica a {count} ofertas imposibles
 Aplica a tu primera oferta imposible
@@ -132,6 +133,7 @@ Produce {count} candidaturas por segundo
 Reestructura {count} veces
 Reestructura por primera vez
 Haz que tu agencia rechace automáticamente tu candidatura a un puesto interno.
+Resuelve una caída de producción desde la playa durante tus vacaciones.
 Acumula {count} candidaturas en total
 Envía tu primera candidatura
 Ten {count} productores a la vez
@@ -169,10 +171,13 @@ Por fin he terminado el curso de Rust
 La actualización más popular la subió tu gato. Sigues intentando averiguar cómo escribió las notas.
 Borras la última reunión recurrente. Tu equipo celebra la decisión por escrito.
 El bar ha cambiado de dueño tres veces. Aún os guardan la mesa del fondo los viernes. En la pared hay una foto del estreno, con todos los ojos cerrados menos los tuyos.
+Has vendido un clicker por 2,99 €. Tu primer cliente pregunta si también puede comprar la versión gratuita.
 Tu comunidad ha organizado la clase de hoy. Entras con una cuenta de alumno.
+Tu CTO resuelve la incidencia sin llamarte. Te enteras al leer la factura del restaurante donde lo celebraron.
 El lunes llega sin alarma. El compilador te da la bienvenida con nueve errores de préstamo.
 Tu último commit fue un comentario de dos líneas. Desde entonces nadie ha vuelto a llamar de madrugada.
 Enmarcas la primera factura. El primer servidor se queda de pisapapeles.
+Cedes el repositorio y sales de guardia. Al volver, tu primera contribución recibe un «faltan pruebas». Sonríes.
 La primera reseña dice «me ha robado la tarde». La imprimes y la cuelgas sobre el escritorio.
 Dani abre tu primer ticket juntos. «¿Te acuerdas de cuando queríamos borrar los tests?»
 Al volver tienes treinta mensajes. Todos dicen «ya está resuelto». El repositorio tiene nuevos mantenedores.
@@ -213,7 +218,7 @@ Botijo clásico
 Burbuja inversora
 Estallido
 Modelo local para empresas
-He vendido un clicker por 2,99 €
+Un estudio en mi habitación
 Infinito
 Ingeniería de prompts · +2 de avance por generación
 Recuperación
@@ -229,19 +234,19 @@ Enviar candidatura
 Memoria muscular · +4 XP al estudiar
 El trámite tarda tres minutos
 Un juego publicado y un gato que ya confíe en ti al 80 %.
-Nombra a un CTO o alcanza rango 3 y dos cierres de coordinación avanzada.
+Rango 3, 12 evaluaciones avanzadas de equipo y 3 ascensos de compañeros. Otra vía es dirigir una empresa activa con CTO, 3 empleados y beneficios.
 Llega a 6 de amistad con Noa y Leo y termina un proyecto con cualquiera de los dos.
-Publica un curso con 300 usuarios.
+Publica un curso con 300 usuarios y reúne 2.000 seguidores.
 Alcanza la independencia financiera y deja el empleo.
 Nivel 10 en una habilidad y 3 proyectos.
 Gestiona una empresa 6 meses y cierra con beneficios o véndela.
-Publica un juego con 300 usuarios.
-Ayuda a Dani a ascender. Deja que te contrate o nómbralo CTO.
-Nivel 5 de Git, 10 ayudas y 3 proyectos.
-Trabaja en Legacy, alcanza nivel 5 en automatización y completa 3 proyectos.
-Sin empleo, con 500 usuarios de tu producto o 6 encargos cobrados.
+Lanza un título desde el estudio. Tras 6 meses de ventas, sus ingresos deben superar el presupuesto inicial.
+Completa una mentoría con Dani, ayúdale a ascender y conserva su confianza. Cinco años después de la mentoría, responde a su entrevista en Empleo.
+Git 5 y un paquete activo o cedido con patrocinio, ingresos, 2 colaboradores y 3 incidencias como máximo.
+Acumula 6 meses en Legacy, nivel 5 de automatización y 3 proyectos.
+Cobra 6 encargos y deja el empleo asalariado.
 Completa 3 sprints.
-Forma a un alumno y ayuda al equipo 3 veces.
+Gradúa a 4 aprendices y ayuda a ascender a 2 compañeros distintos.
 Guarda 5 finales profesionales distintos. En esta vida forma a un alumno y alcanza nivel 10 en una habilidad.
 1998
 Excelverso
@@ -444,6 +449,19 @@ Entrega
 Pulsa el portátil, el móvil o el maletín para abrirlos.
 {name} espera tu respuesta
 Jirafa
+Dani adelanta el reloj al viernes. Por fin pasa la prueba. En Jirafa aparece vuestro primer comentario. «Lo miramos el lunes».
+Dani deja el teclado en medio. La nueva becaria detecta el fallo antes de que terminéis de presentaros. Esta vez sois dos los que tomáis apuntes.
+Dani abre su CV. Los dos habéis liderado la misma migración de un cron. Acordáis escribir «liderazgo compartido».
+Dani participa en las entrevistas de {firm}. Presenta tu candidatura allí para reencontraros.
+JRF-001 · «Vuelve a fallar los viernes. ¿Por dónde empezarías?»
+«Sigue en rojo. Te he cambiado la zona horaria».
+«Eso hiciste conmigo. Por eso he guardado el ticket».
+«¿Arquitectura de alta disponibilidad? Era un cron, profe».
+Reproducir el fallo con la prueba que escribimos juntos.
+Sentarme con la persona en prácticas y dejarle el teclado.
+Enseñarte la línea del CV que me gané arreglando esto.
+Mensaje de Dani · «Me han invitado al próximo comité de selección de {firm}. ¿Todavía guardas aquel ticket?»
+Dani conserva vuestro primer ticket. Faltan {months} meses para el reencuentro en {firm}.
 Simulación satírica. No se envían candidaturas reales.
 Cerrar
 Disponibles para gastar: {count}
@@ -564,19 +582,26 @@ Negocios
 Elige un compañero permanente. Los cuidados cuestan 30 € al mes. El cariño se conserva aunque no juegues.
 Estimación mensual
 Elige tu único proyecto. Empezar activa la rutina de desarrollo. Se publica automáticamente al completar 12 puntos.
+Cierre del mes · cuenta personal
+Saldo previsto
 Empresa
+Retirar {amount} de la reserva de {reserve}
 Cobertura independiente
 Día
 Delegar mantenimiento
+Dividendo de tu empresa
 Mantenimiento pendiente
 Bolsa
 Fama
 Familia
+Buscar empleo
+Ir a empleo · encargos y ofertas
 Gastos básicos
 Independencia financiera
 Ya sois inseparables. Cuidar también da 3 XP de comunicación.
 Disponible
 Videojuegos
+Falta para cerrar el mes
 Equipamiento
 Cubre los gastos con tu producto o tus dividendos durante tres cierres seguidos para poder vivir de ellos.
 Vivienda
@@ -595,15 +620,18 @@ Noche
 Vida nómada
 Código abierto
 En casa
+Liquidación por cese
 por tarde
 Vida personal
 Compañía
 Proyectos
 Mantenimiento cubierto
+Ver opciones de jubilación en Familia
 Vista de tu habitación
 Elige una actividad. Se repite al terminar cada jornada hasta que la cambies.
 Meses de colchón
 Reservar 100 €
+El beneficio se queda en la empresa. A tu cuenta llega el dividendo.
 Cierres
 Transcurren cinco tardes con tu rutina y se liquidan ingresos y gastos. Si baja la cobertura, puedes volver a solicitar empleo.
 Reserva
@@ -971,7 +999,7 @@ Primer encuentro
 Amistades
 Colaboraciones
 Responde a las incidencias de Jirafa para conocer a tu equipo. También puedes formar a Dani.
-«Tú me enseñaste a depurar. Hoy me toca a mí hacerte la entrevista.»
+Dani gira el portátil. «Hace {years} años, en {firm}, me enseñaste a escribir mi primera prueba. Hoy me han invitado a entrevistarte. Mira lo que he guardado».
 Historial de empresas
 Los turnos de {name} reemplazan tu rutina los martes y jueves.
 Contrato internacional · Lisboa en remoto
@@ -1309,16 +1337,17 @@ Clase híbrida
 Técnica · Una por día
 Dani · {n}/{goal} sesiones
 Devuelve primero los talentos que dependen de este.
-Termina tu segundo sprint para combinar dos ramas.
+Cierra un sprint y gana {n} puntos para combinar dos ramas.
 Equipar
 Materia de estudio
 Devolver punto
-Por cada {xp} XP ganas un punto. Solo las ramas equipadas aplican sus efectos en Jirafa. Puedes devolver puntos sin perder dominio.
+Cada punto requiere más XP. Solo las ramas equipadas aplican sus efectos en Jirafa. Puedes devolver puntos sin perder dominio.
 Conservas tus habilidades, talentos y especializaciones. El rango de la empresa y las sesiones en curso se reinician.
 Aprender · 1 punto
 Nivel
 Requiere
 Título · Maestro de maestros
+Maestría · nivel 10
 Carrera
 Completa el proyecto del primer lunes para equipar una especialización.
 Aprende el primer talento de esta rama.
@@ -1531,6 +1560,7 @@ Registro
 Jugar
 Tienda
 Candidaturas
+Nuestro álbum
 «¿Te acuerdas de aquel plan de hace {n} años? Todavía guardo la foto.»
 Cumpleaños
 Hemos medido las pendientes. El sendero fácil tenía diecisiete escalones.
@@ -1540,10 +1570,14 @@ Ya saltamos a la vez. Aterrizar en el mismo sitio es otra historia.
 Dos personas han probado el juego y siguen siendo amigas. Buena señal.
 ¡Estreno! Hay dos mandos gastados en la máquina del barrio. Son los nuestros.
 ¡Has venido! He guardado un trozo de tarta para mañana.
+Aniversario de pareja · Años desde la primera cita: {n}.
+Con 4 de amistad puedes proponer una cita cuando no haya una discusión pendiente.
 Sí. Y esta vez quiero que quede claro que es una cita.
 Pareja
 La dueña apuntó nuestra receta en una servilleta. Dice que el jueves la pone en el menú.
 Te has dejado el récord a medias y el postre entero. Mañana volvemos a por los dos.
+Nos perdimos tres veces sin el mapa. Hacía mucho que no me reía así.
+Hice un juego de mesa con los pósits que sobraron de tu retro. Has perdido por un post-it.
 Nuestro primer plan
 Esta vez hemos vuelto al mismo ritmo. Eso era lo que te pedía.
 Por fin terminamos una partida sin abrir el editor. Así sí.
@@ -1551,6 +1585,8 @@ Con 6 de amistad podéis convivir en una vivienda propia o de alquiler.
 Amistad
 Saldo disponible
 Invitación pendiente
+He cambiado la prioridad de «cuando se pueda» a «antes de que me canse».
+¿En serio me has puesto de observadora en nuestra propia discusión?
 He marcado el sitio en el mapa. La próxima vez traigo la cámara buena.
 Me quedo con tu cara cuando empezó a sonar nuestra canción. La he puesto de tono.
 Último mensaje
@@ -1559,53 +1595,82 @@ Leo
 Ya has hecho un plan este mes.
 Vivís juntos
 He dejado mi taza al lado de la tuya. Ya parece nuestra casa.
+Reservad tiempo juntos antes de {date}. Con turno doble hay menos margen.
 Noa
+Hemos vuelto con barro hasta las orejas. La mascota también.
 En Móvil puedes responder a Noa o Leo en lugar de elegir un plan de Casa.
+Velas para dos
+Primera cita
+Sin pantallas
+Hicimos las paces
+Bajo las estrellas
+Huellas
 Recuerdo de un proyecto compartido
 Guía de rutas accesibles
 Juego cooperativo
 Gracias por hacer hueco. Se nos hizo de día hablando en la cocina.
+El banco sigue aquí. ¿Te acuerdas de que la primera vez se nos hizo de noche?
+Hasta has traído el mando que se atasca. Esta vez me toca a mí el bueno.
 Convivir suma 1 de felicidad cada noche. Volver a casa de tu familia termina la convivencia.
+En pareja desde
+Gracias por escucharme. Dejemos el domingo para nosotros. Esta vez sin recordatorio.
 Vale. Escríbeme cuando podamos hablar con calma.
+Vimos una estrella fugaz. Por una vez no pedí que te ascendieran.
 Con 3 de amistad podéis empezar un proyecto.
 La primera familia acaba de pasar por el desvío. Llegaron antes de que oscureciera.
 Volvió la luz y ni nos dimos cuenta. Hay que apuntar las reglas de este juego.
+AMOR-404 · Falta tiempo en pareja. Asignado a ti. Pendiente de hablar por mensajes.
+El ticket seguirá abierto hasta que habléis otro fin de semana.
 Fuera de la oficina
 El revisor me ha reconocido después de veinte años. Me alegro de que estuvieras allí.
 He guardado los billetes en la caja de nuestro juego favorito.
+Confianza
+Con 7 de confianza podéis escaparos a ver las estrellas.
 Este plan ocupa el fin de semana de Casa.
 Año {n}
 «Hoy hace un año de nuestro primer plan. ¿Repetimos la foto?»
+Tenemos que hablar
 Fiesta de cumpleaños
 Concierto
 Tenemos que hablar
 Cena en el barrio
+Reservé la mesa junto a la ventana. Llegó tu mensaje de «cinco minutos» antes que el pan. Me fui después del postre.
 Para mi cumple quiero una merienda en el mirador y una foto en la que salgamos todos.
 Hay música en el refugio. Prometo que esta vez he mirado el camino de vuelta.
 En la última ruta te adelantaste sin avisar. Me quedé esperando en el cruce.
 ¿Cenamos en el mercado? He encontrado un sitio que admite botas llenas de barro.
+No quiero una fecha de entrega. Quiero que estés cuando quedamos.
 Sigo en el cruce de siempre. Podemos volver andando y hablar.
 La tormenta se ha llevado el puente. ¿Ayudamos a señalizar el desvío?
 El tren vuelve a parar en mi pueblo. ¿Te enseño dónde aprendí a montar en bici?
 ???
+Ayer dejé el segundo mando en el sofá. Cuando por fin cerraste el portátil, ya me había pasado el juego.
 Hoy cumplo años. Me haría ilusión soplar las velas en los recreativos.
 Toca el grupo que compuso la música de mi primer juego. ¿Primera fila?
 Cuando te enseñé mi prototipo me mandaste una lista de fallos. Solo quería que jugáramos.
 Han abierto un bar con una máquina de pinball. Si pierdo, friego los platos.
+He rechazado tu solicitud de cierre. ¿Podemos hablar sin pantallas?
 Guardé el segundo mando. ¿Te apetece probarlo sin tomar notas?
 Se ha ido la luz justo antes de guardar. ¿Inventamos un juego de mesa con linternas?
 Hay una feria de juegos en la costa. El último tren vuelve antes de los créditos.
 Ver menos
 Ver todas (+{count})
+Cerrar el portátil, pedir perdón y escuchar
 Trabajemos en nuestro proyecto
 ¿Te apetece una cita romántica?
+AMOR-404 · Reabierto
 ¿Lo intentamos otra vez?
+Una noche sin pantallas
+Abrir un ticket en Jirafa
 Cuenta conmigo
 Perdona. Te escucho.
 ¿Nos vamos a vivir juntos?
 ¿Nos quedamos en casa a charlar?
+Recrear nuestra primera cita
 Necesito un poco de tiempo.
 Terminar la relación y conservar la amistad
+Escapada para ver las estrellas
+Pasear con nuestra mascota
 Apagón en el barrio
 Escapada en tren
 Accesorio
@@ -1617,6 +1682,46 @@ Ropa
 ¡Una vida para el álbum!
 Mascota dormida
 Estilo del personaje
+Postales
+Confirmar día libre
+Llama tu jefe · Producción caída
+días disponibles
+Surf al atardecer
+Ruta sin cobertura
+Baño termal
+Aún no tienes un día completo disponible.
+Solo amistad
+Oculta las propuestas de cita. Puedes cambiarlo cuando quieras sin gastar el fin de semana.
+Invitar a
+Saldo tras reservar
+Leo guarda la chancla en la bolsa. «Por si mañana vuelve la otra».
+Leo despliega el mapa del primer paseo. Esta vez llegáis de la mano al cruce.
+Leo te pide que cierres los ojos. Cuando los abres hay dos tazas de té junto a la piscina.
+Noa dibuja en la arena el mapa de un juego. La marea se come el jefe final.
+Noa saca una consola. Habéis subido dos horas para jugar con las mejores vistas del mundo.
+Noa propone un reto. Pierde quien diga primero «sprint». Duráis nueve minutos.
+Un desconocido te hace una foto cabalgando la ola. Es la primera foto tuya en años sin una acreditación al cuello.
+Encuentras un cuaderno en la cima. Escribes tu nombre sin añadir el cargo.
+Reservaste una hora de silencio. Te quedas dos.
+«¿Te pillo bien? Desde el último despliegue el carrito solo admite arena». El equipo de guardia puede encargarse.
+Viaje en pareja
+Nóminas para el siguiente día
+La guardia lo arregló antes de que se derritiera tu helado.
+Producción vuelve a funcionar. Tu respuesta automática sigue diciendo «sin acceso al correo».
+Un día por sprint de lunes a jueves. Ganas un día cada tres nóminas y puedes guardar dos. Descansas con el sueldo completo y recuperas toda la energía. La fecha de entrega no cambia.
+Hoy tienes un segundo turno contratado. Prueba el lunes o el miércoles.
+Viaje en solitario
+La primera ola te tira de la tabla. La segunda te devuelve una chancla que no es tuya. Vibra el móvil.
+En la cima hay un cartel. «Aquí se pierde la señal y se recupera la perspectiva».
+El único proceso en segundo plano es una burbuja que te hace cosquillas en la espalda.
+estrés
+Ya has viajado este sprint.
+Elige un día de lunes a jueves antes de hacer visitas o usar técnicas.
+Costa del Bug
+Silenciar y dejarlo en manos de la guardia. Conservas el descanso.
+Sierra del Ping
+Abrir el portátil y revertir la versión · +25 estrés, −30 energía y hasta 3 errores menos
+Termas de Caché
 Otoño
 Gorra cereza
 Clásico
@@ -2234,6 +2339,10 @@ Lo intento igual
 Copiar, pegar, cambiar el nombre
 Me apasiona vuestra misión
 Cien veces. Sigues sin saber cuál es.
+Estoy de vacaciones
+Volvió producción. La arena sigue en el teclado.
+Tenemos que hablar
+Prioridad crítica. Responsable asignado por tu pareja: tú.
 Vivo en el paraíso
 La playa tiene cinco estrellas. La vi en el fondo de la videollamada.
 Dependencia crítica

@@ -118,6 +118,7 @@ Open your first golden email
 Earn more teaching code than writing it in one lifetime, with income from both.
 Get {count} interviews in one run
 Get your first interview
+Open a Jirafa ticket during an argument with your partner.
 Receive a negative review from someone who played one of your games for 1,000 hours.
 Apply to {count} impossible offers
 Apply to your first impossible offer
@@ -132,6 +133,7 @@ Produce {count} applications per second
 Restructure {count} times
 Restructure for the first time
 Get automatically rejected for a job at your own agency.
+Restore production from the beach on a paid day off.
 Reach {count} applications in total
 Send your first application
 Own {count} producers at once
@@ -169,10 +171,13 @@ I finally finished that Rust course
 Your cat shipped the most popular update. You still wonder how it wrote the patch notes.
 You delete the last recurring meeting. Your team celebrates in writing.
 The bar has changed hands three times. They still keep the back table for you on Fridays. In the photo from opening night, everyone’s eyes are closed except yours.
+You sold a clicker for €2.99. Your first customer asks if the free edition is for sale too.
 Your community organized today’s class. You join as a student.
+Your CTO fixes the outage without calling you. You find out from the receipt for the team’s celebration dinner.
 Monday comes without an alarm. The compiler welcomes you with nine borrow errors.
 Your last commit was a two-line comment. Nobody has called at midnight since.
 You frame the first invoice. Your first server becomes a paperweight.
+You hand over the repository and go off call. When you return, your first contribution gets a “needs tests”. You smile.
 The first review says “I lost my afternoon to this.” You hang it above your desk.
 Dani opens your first ticket together. “Remember when we wanted to delete the tests?”
 Thirty messages await you. Every one says “already fixed.” Your repository has new maintainers.
@@ -213,7 +218,7 @@ Classic Botijo
 Investment bubble
 Crash
 Local model for businesses
-I sold a clicker for €2.99
+A studio in my bedroom
 Infinity
 Prompt engineering · +2 progress per generation
 Recovery
@@ -229,19 +234,19 @@ Send application
 Muscle memory · +4 XP when studying
 Three-minute paperwork
 Publish a game and earn 80% of your cat’s trust.
-Appoint a CTO or reach rank 3 and two advanced leadership reviews.
+Reach rank 3, 12 advanced team reviews and 3 coworker promotions. Or run a profitable active company with a CTO and 3 staff.
 Reach friendship 6 with both Noa and Leo and finish a project with either friend.
-Publish a course with 300 users.
+Publish a course with 300 users and reach 2,000 followers.
 Reach financial independence and leave employment.
 Reach skill level 10 and complete 3 projects.
 Run a business for 6 months and close in profit or sell it.
-Publish a game with 300 users.
-Help Dani get promoted. Let him hire you or make him CTO.
-Git level 5, 10 acts of help and 3 projects.
-Work at Legacy, reach automation level 5 and finish 3 projects.
-Have no employer and either 500 product users or 6 paid projects.
+Release a studio title. After 6 months of sales, revenue must exceed its initial budget.
+Mentor Dani, help him get promoted and keep his trust. Five years after mentoring him, answer his interview question in Jobs.
+Reach Git 5. Maintain or hand over a sponsored package with earnings, 2 contributors and at most 3 issues.
+Spend 6 months at Legacy, reach automation level 5 and finish 3 projects.
+Collect payment for 6 gigs and leave salaried work.
 Complete 3 sprints.
-Train a graduate and help the team 3 times.
+Train 4 graduates and help 2 different coworkers get promoted.
 Collect 5 different career endings. Train a graduate and reach skill level 10 in this life.
 1998
 Sheetverse
@@ -444,6 +449,19 @@ Delivery
 Select the laptop, phone or briefcase to open them.
 {name} is waiting for you
 Jirafa
+Dani sets the clock to Friday. The test finally passes. You find your first Jirafa comment. “Let’s look at it on Monday.”
+Dani slides the keyboard across. The new intern spots the bug before introductions are over. This time both of you take notes.
+Dani opens his CV. You both led the same cron migration. You agree to call it “shared leadership”.
+Dani is interviewing candidates at {firm}. Apply there to meet him again.
+JRF-001 · “It’s failing on Fridays again. Where would you start?”
+“Still red. I changed your time zone.”
+“That’s what you did for me. That’s why I kept the ticket.”
+“High availability architecture? It was a cron job, boss.”
+Reproduce the bug with the test we wrote together.
+Sit with the intern and let them drive.
+Show you the line on my CV I earned fixing this.
+Message from Dani · “I’ve been invited to the next hiring panel at {firm}. Do you still have that ticket?”
+Dani still has your first ticket. You can meet again at {firm} in {months} months.
 Satirical simulation. No real applications are sent.
 Close
 Available to spend: {count}
@@ -564,19 +582,26 @@ Business
 Choose a permanent companion. Care costs €30 a month. Affection never decays while away.
 Monthly estimate
 Choose one project. Starting schedules development each evening. It ships automatically at 12 points.
+Month end · personal account
+Projected balance
 Company
+Withdraw {amount} from your {reserve} reserve
 Independent coverage
 Day
 Delegate maintenance
+Company dividend
 Maintenance due
 Exchange
 Fame
 Family
+Find a job
+View freelance gigs and job openings
 Essentials
 Financial independence
 Inseparable. Pet care now also gives 3 communication XP.
 Available
 Games
+Shortfall at month end
 Equipment
 Cover costs with product income or dividends for three consecutive months to live off them.
 Housing
@@ -595,15 +620,18 @@ Night
 Nomad life
 Open source
 Owned
+Severance payment
 per evening
 Personal life
 Companion
 Projects
 Maintenance covered
+Review retirement options in Family
 Your room
 Pick an activity. It repeats after each shift until you change it.
 Months covered by cash
 Save €100
+Your company keeps its profits. You receive the dividend.
 Months settled
 Five evenings follow your routine, then income and bills settle. If coverage falls, you can apply for work again.
 Reserve
@@ -971,7 +999,7 @@ First encounter
 Friends
 Collaborations
 Respond to Jirafa incidents to meet your team. You can also train Dani.
-“You taught me to debug. Today I get to interview you.”
+Dani turns his laptop around. “You taught me to write my first test at {firm} {years} years ago. Today I’m your guest interviewer. Look what I kept.”
 Company history
 Shifts with {name} replace your routine on Tuesdays and Thursdays.
 International contract · Remote from Lisbon
@@ -1309,16 +1337,17 @@ Hybrid class
 Technique · One per day
 Dani · {n}/{goal} sessions
 Refund dependent talents first.
-Finish your second sprint to combine two branches.
+Finish a sprint and earn {n} points to combine two branches.
 Equip
 Study focus
 Refund point
-Every {xp} XP earns a point. Only equipped branches affect Jirafa. Refund points without losing mastery.
+Each point takes more XP. Only equipped branches affect Jirafa. Refund points without losing mastery.
 Skills, talents and specialisations carry over. Company rank and current sessions reset.
 Learn · 1 point
 Level
 Requires
 Title · Mentor of mentors
+Mastery · level 10
 Career
 Finish the First Monday project to equip a specialisation.
 Learn the first talent in this branch.
@@ -1531,6 +1560,7 @@ Log
 Play
 Shop
 Applications
+Our album
 “Remember our first plan {n} years ago? I still have the photo.”
 Birthday
 We measured the slopes. The easy trail had seventeen steps.
@@ -1540,10 +1570,14 @@ We can jump together. Landing in the same place is another story.
 Two people tried the game and are still friends. Good sign.
 Launch night! The arcade cabinet has two worn controllers. They’re ours.
 You came! I saved some cake for tomorrow.
+Anniversary · Years since your first date: {n}.
+At 4 friendship you can ask for a date once any disagreements are settled.
 Yes. And this time I want us both to know it’s a date.
 Dating
 The owner wrote our recipe on a napkin. She’ll put it on the menu on Thursday.
 You left the high score half beaten and your dessert untouched. Let’s finish both tomorrow.
+We got lost three times without the map. I haven’t laughed like that in ages.
+I made a board game from your leftover retro notes. You lost by one sticky note.
 Our first plan
 We walked home at the same pace this time. That’s what I needed.
 We finally finished a game without opening the editor. Much better.
@@ -1551,6 +1585,8 @@ At friendship 6 you can live together outside the family home.
 Friendship
 Available funds
 New invitation
+I changed the priority from “whenever” to “before I give up”.
+Did you really add me as a watcher to our own argument?
 I marked the spot on my map. I’ll bring the good camera next time.
 I’ll remember your face when our song came on. It’s my ringtone now.
 Last message
@@ -1559,53 +1595,82 @@ Leo
 You have already made plans this month.
 Living together
 I put my mug next to yours. It feels like our home already.
+Make time for each other before {date}. A double shift leaves less time.
 Noa
+We came home covered in mud. So did the pet.
 In Phone you can reply to Noa or Leo instead of picking a plan at Home.
+Birthday candles
+First date
+Unplugged
+Making up
+Stargazing
+Paw prints
 Shared project keepsake
 Accessible trail guide
 Co-op game
 Thanks for making time. We talked in the kitchen until sunrise.
+The bench is still here. Remember how we talked until dark that first night?
+You even brought the controller that sticks. I get the good one this time.
 Living together adds 1 happiness each night. Moving back to your family home ends cohabitation.
+Together since
+Thanks for listening. Let’s keep Sunday for us. No reminders this time.
 Okay. Write when we can talk it through.
+We saw a shooting star. For once I didn’t wish for your promotion.
 Reach friendship 3 to start a project.
 The first family made it through the detour before dark.
 We didn’t even notice the lights coming back. We should write down the rules of this game.
+LOVE-404 · Couple time missing. Assigned to you. Talk in Messages.
+The ticket stays open until you talk another weekend.
 After hours
 The conductor recognised me after twenty years. I’m glad you were there.
 I tucked the tickets inside the box of our favourite game.
+Trust
+At 7 trust you can spend a night under the stars.
 This uses your weekend plan at Home.
 Year {n}
 “It’s been a year since our first outing. Shall we recreate the photo?”
+We need to talk
 Birthday party
 Gig
 We need to talk
 Dinner in the neighbourhood
+I booked the window table. Your “five more minutes” arrived before the bread. I left after dessert.
 For my birthday I want a picnic at the lookout and a photo with everyone in it.
 There’s live music at the lodge. I checked the way back this time, promise.
 You went ahead without telling me on our last walk. I waited at the crossroads.
 Dinner at the market? I found a place that welcomes muddy boots.
+I don’t want a delivery date. I want you to show up when we make plans.
 I’m at the usual crossroads. We can walk back and talk.
 The storm took out the bridge. Want to help mark the detour?
 The train stops in my village again. Want to see where I learned to ride a bike?
 ???
+I left the second controller on the sofa yesterday. By the time you closed the laptop I’d beaten the game.
 It’s my birthday. I’d love to blow out the candles at the arcade.
 The band that scored my first game is playing. Front row?
 When I showed you my prototype you sent me a bug list. I just wanted us to play.
 A bar with a pinball machine just opened. If I lose, I do the dishes.
+I declined your request to close this. Can we talk without screens?
 I kept the second controller. Want to play without taking notes?
 The power went out before I could save. Shall we invent a board game by torchlight?
 There’s a games fair on the coast. The last train leaves before the credits.
 Show fewer
 Show all (+{count})
+Close the laptop, apologise and listen
 Let’s work on our project
 Would you like to go on a date?
+LOVE-404 · Reopened
 Can we try again?
+A screen-free evening
+Open a ticket in Jirafa
 Count me in
 I’m sorry. I’m listening.
 Shall we move in together?
 Can we stay in and chat?
+Recreate our first date
 I need a little time.
 End the relationship and stay friends
+A night under the stars
+Walk our pet together
 Neighbourhood blackout
 Train getaway
 Accessory
@@ -1617,6 +1682,46 @@ Promoted!
 A life for the album!
 Sleeping pet
 Character style
+Postcards
+Confirm day off
+Your boss is calling · Production is down
+days available
+Sunset surfing
+Off-grid hike
+Hot spring soak
+You haven’t earned a full day yet.
+Friends only
+Hide romantic invitations. Change this anytime without using your weekend.
+Invite
+Balance after booking
+Leo packs the flip-flop. “In case the other one washes up tomorrow.”
+Leo unfolds the map from your first hike. This time you reach the crossroads hand in hand.
+Leo asks you to close your eyes. When you open them there are two cups of tea by the pool.
+Noa draws a game map in the sand. The tide eats the final boss.
+Noa pulls out a handheld. Two hours uphill for the best gaming view in the world.
+Noa proposes a challenge. First to say “sprint” loses. You last nine minutes.
+A stranger takes a photo of you riding the wave. Your first picture in years without a conference badge.
+There’s a notebook at the summit. You sign your name without adding your job title.
+You booked an hour of silence. You stay for two.
+“Got a minute? Since the last release the cart only accepts sand.” The on-call team can handle it.
+Trip for two
+Paychecks towards the next day
+The on-call team fixed it before your ice cream melted.
+Production is back. Your auto-reply still says “no access to email”.
+Take one day per sprint, Monday to Thursday. Earn a day every three paychecks and bank up to two. Get full pay and restore all energy. The deadline stays the same.
+You have a second job today. Try Monday or Wednesday.
+Solo trip
+The first wave knocks you off the board. The next one brings you somebody else’s flip-flop. Your phone buzzes.
+A sign at the summit reads “Lose signal here. Regain perspective.”
+The only background process is a bubble tickling your back.
+stress
+You already travelled this sprint.
+Choose Monday to Thursday before visiting anyone or using a special move.
+Bug Bay
+Mute the phone and let the on-call team handle it. Keep your rest.
+Ping Peaks
+Open the laptop and roll back the release · +25 stress, −30 energy and up to 3 fewer bugs
+Cache Springs
 Autumn
 Cherry cap
 Classic
@@ -2234,6 +2339,10 @@ Applying anyway
 Copy, paste, change the name
 I love your mission
 A hundred times. You still do not know what it is.
+I’m on holiday
+Production is back. The sand is still in the keyboard.
+We need to talk
+Critical priority. Your partner assigned it to you.
 Living in paradise
 Five-star beach. I saw it in the background of a video call.
 Critical dependency
