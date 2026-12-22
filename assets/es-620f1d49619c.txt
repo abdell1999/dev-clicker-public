@@ -108,7 +108,9 @@ Firmar exclusiva · cobras ahora, −25 % de demanda y sin mods
 Recibe un rechazo por falta de experiencia de alguien que estudió en tu academia.
 Haz {count} clics de candidatura
 Haz tu primer clic de candidatura
+Empieza como Senior o Tech Lead y completa una entrega semanal sin programar a mano.
 Deja sin servicio a tres multinacionales al abandonar una librería de once líneas.
+Delega los cinco tickets de entrega en Dani ya formado. Sin programación manual, bots ni reuniones de coordinación.
 Vive {count} eventos de la historia
 Vende una copia de la versión final del clicker de buscar trabajo por 2,99 €.
 Supera {count} hitos de acto
@@ -119,6 +121,8 @@ Gana más enseñando a programar que programando en una misma vida, con ingresos
 Consigue {count} entrevistas en una partida
 Consigue tu primera entrevista
 Abre un ticket en Jirafa durante una discusión de pareja.
+Asegura que está todo probado y tira producción.
+Cobra 120 nóminas seguidas en la misma empresa.
 Recibe una reseña negativa de alguien que ha jugado 1.000 horas a uno de tus títulos.
 Aplica a {count} ofertas imposibles
 Aplica a tu primera oferta imposible
@@ -127,6 +131,8 @@ Pasa de tu primera oferta imposible
 Trabaja cinco jornadas seguidas de 14 horas en tu apartamento de Bali.
 Compra {count} mejoras permanentes
 Compra tu primera mejora permanente
+Alcanza {count} de vínculo con tu mascota.
+Guarda fotos de {count} destinos distintos de vacaciones.
 Ten {count} × {name}
 Cobra 150.000 € anuales durante doce entregas mensuales consecutivas con IA, sin programar a mano y con todo auditado.
 Produce {count} candidaturas por segundo
@@ -200,7 +206,7 @@ Avance por bloque generado
 Usa Botijo, cumple el objetivo de trabajo y termina el viernes sin bloques pendientes. La primera entrega desbloquea agentes y la segunda permite especializarte.
 Despido desde este número de bloques sin revisar
 Programar, corregir, trabajar en pareja o usar técnicas distintas de liderazgo rompe la racha del mes.
-Con cuatro entregas, un contrato y la especialidad de prompts puedes ascender durante la burbuja. La especialidad queda ligada al contrato.
+Con ocho entregas revisadas y un contrato puedes ascender en prompts durante la burbuja. El puesto fija tu especialidad. Tres bloques sin revisar al cierre suponen el despido. En crisis basta uno.
 Próximo ingreso
 Errores latentes
 Negociar puesto sénior
@@ -347,7 +353,7 @@ Dani · «Antes me ayudabas con los tests. Hoy me toca cuidar del equipo.»
 Aportar 500 € personales
 Venta desde el mes 12 con un lanzamiento. Jubilación tras 24 meses con CTO, tres mercados y un último cierre rentable. Ambos finales cierran la gestión de forma permanente.
 Abrir mercado · 3000 €
-La empresa reparte el 25 % de los beneficios según la participación. El resto se reinvierte. Tu producto personal se liquida aparte.
+Se reparte el 25 % del beneficio según la participación. Sube al 35 % con CTO trabajando, dos lanzamientos previos y caja para seis meses de gastos. El resto se reinvierte.
 Despedir
 Tu prioridad del mes
 Contratar
@@ -418,36 +424,55 @@ Soporte
 BugCorp rebaja precios. Asigna ventas o perderás cuatro clientes.
 Decisión pendiente
 Escritorio
+Ticket en curso
+Al iniciar o responder, salta hasta la próxima decisión, crisis o fin de jornada. Tú eliges cada respuesta.
+Activar avance automático
+Avance automático activado
 Volver a mensajes
 Conversación con {name}
 Ciudad
+Copia el plan actual al día que elijas. Tendrá prioridad sobre la rutina general la próxima vez que llegue ese día.
+Delegar un ticket de hoy
+Ticket entregado
 Abrir ficha
+No hay compañeros disponibles.
 Archivo laboral
+Dani ha fundado su propia empresa y ya no acepta tickets del equipo.
 Ya está firmado. Esta vez nos toca trabajar en el mismo lado de la mesa.
 Casa
 Tu equipo te escribirá cuando compartáis una incidencia.
 Empleo
+Tipo de ticket
 Nivel {n}
 Abriendo la oficina…
+Especialidad
 Mensajes
+Fuera de especialidad
 Tienes una decisión pendiente en Jirafa.
 Siguiente nivel
 Continuar negociación
 Oficina
+Sobrecarga
 Pendiente
 Móvil
 Organizar jornada
 Progreso del sprint
 ¡Me han ascendido! Ahora estoy en {firm}. ¿Te acuerdas de dónde empezamos?
+Retirar el ticket
+Sustituir plan
 Responder en Jirafa
+Quitar plan
 Volver a Jirafa
 No se pudo abrir la oficina. Reintentar
 Tu próxima entrega puede decidir el contrato.
 Abrir {app}
 Buscar empleo
+Copiar plan
 Entrega
 Pulsa el portátil, el móvil o el maletín para abrirlos.
+Un ticket por día. Se entrega al cierre. Desde el tercer encargo semanal a la misma persona hay sobrecarga. Dani puede asumir los cinco tras completar sus mentorías ({n}/{goal}).
 {name} espera tu respuesta
+Rutinas por día
 Jirafa
 Dani adelanta el reloj al viernes. Por fin pasa la prueba. En Jirafa aparece vuestro primer comentario. «Lo miramos el lunes».
 Dani deja el teclado en medio. La nueva becaria detecta el fallo antes de que terminéis de presentaros. Esta vez sois dos los que tomáis apuntes.
@@ -462,8 +487,12 @@ Sentarme con la persona en prácticas y dejarle el teclado.
 Enseñarte la línea del CV que me gané arreglando esto.
 Mensaje de Dani · «Me han invitado al próximo comité de selección de {firm}. ¿Todavía guardas aquel ticket?»
 Dani conserva vuestro primer ticket. Faltan {months} meses para el reencuentro en {firm}.
+Reducir deuda
+Entrega
 Simulación satírica. No se envían candidaturas reales.
 Cerrar
+Corregir errores
+Negociar alcance
 Disponibles para gastar: {count}
 {years} años · +{percent} % de producción
 Años de experiencia
@@ -473,8 +502,8 @@ Factura vencida
 Reparar a Botijo
 «Un cambio pequeñito. ¿Podemos añadir facturación?»
 «Ya que estás, ¿nos lo traduces a catorce idiomas?»
-Tras 3 cobros, puedes abrir una consultora antes del siguiente encargo por 900 €. Tu equipo evita retrasos e impagos.
-Importes netos tras gastos de entrega.
+Tras 3 cobros, abre una consultora por 900 €. Tu equipo evita impagos y factura 20 horas en vez de 16 por encargo fijo.
+Importes netos. Si además tienes empleo, cobrar un encargo añade 5 de estrés cada día de martes a viernes.
 Sin empleo puedes cerrar el mes desde las finanzas del hogar si cubres los gastos.
 Cobrado · siguiente encargo el próximo mes
 Cliente moroso en urgencias. Solo recuperarás el 60 %.
@@ -486,7 +515,7 @@ Factura impagada · recuperar el 60 %
 Entregar lo pactado
 Tu bandeja de entrada está vacía. Por ahora.
 Ampliar por tu cuenta
-16 h · 5 días
+{hours} h · 5 días
 Fundar consultora
 No era imposible. Solo estaba mal diseñado.
 ¡Una entrevista! Era una encuesta automática, pero cuenta.
@@ -577,6 +606,8 @@ Adoptar
 Selección
 Por cuenta propia · avanzar un mes
 Patrimonio con equipo a coste de compra
+{n} por recoger
+Reconocimientos
 Afinidad
 Negocios
 Elige un compañero permanente. Los cuidados cuestan 30 € al mes. El cariño se conserva aunque no juegues.
@@ -599,6 +630,7 @@ Ir a empleo · encargos y ofertas
 Gastos básicos
 Independencia financiera
 Ya sois inseparables. Cuidar también da 3 XP de comunicación.
+Elige otra habilidad con espacio para estos XP.
 Disponible
 Videojuegos
 Falta para cerrar el mes
@@ -616,6 +648,7 @@ Volver al mantenimiento manual
 Finanzas
 al mes
 Puedes mudarte antes de empezar el lunes o al terminar el viernes.
+Próximo objetivo
 Noche
 Vida nómada
 Código abierto
@@ -627,6 +660,7 @@ Compañía
 Proyectos
 Mantenimiento cubierto
 Ver opciones de jubilación en Familia
+La recompensa va a tu habilidad de estudio. Puedes cambiarla antes de recoger los XP.
 Vista de tu habitación
 Elige una actividad. Se repite al terminar cada jornada hasta que la cambies.
 Meses de colchón
@@ -643,7 +677,10 @@ Transporte
 Usuarios
 Cuidados
 Proyecto
+Primer aniversario
 Aplicación · ¿Era para ayer?
+Arquitecto de guardia
+Memoria del equipo
 Bicicleta
 Cuidar de tu mascota
 Pixel, el gato
@@ -656,6 +693,7 @@ Vue · 0,95 € por usuario al mes
 +5 de energía por tarde
 −10 energía · desarrollo o mantenimiento
 Mentoría · 1,15 € por usuario al mes
+Década en producción
 Sin alquiler. El táper viene incluido.
 −3 de estrés por tarde.
 JavaScript · 0,75 € por usuario al mes
@@ -668,12 +706,21 @@ Sin actividad programada
 +1 de desarrollo por tarde
 +18 energía · −4 estrés
 +1 de desarrollo por tarde.
+Escuela de cantera
 Habitación familiar
+Superviviente del primer viernes
+Quinquenio sin manual
 Piso en la ciudad
 Juego · La última daily
+Mentorías completas
+Leyenda del despliegue
 Piso en Lisboa
+Fábrica de versiones
+Profe de Dani
 Tocar música
+Oráculo del código antiguo
 Planta de escritorio
+Proyectos entregados
 Tarde libre
 Presentar mi perfil del juego
 Rechazar automáticamente · −3 de reputación por descarte inicial
@@ -704,6 +751,9 @@ Si acepta, pierdes 1 de confianza en la empresa de origen.
 Años de experiencia
 Rehacer el producto gratis · −10 reputación
 Antiguo compañero
+Parte del mobiliario
+Especialista en entregas
+Entrega fiable
 Vacante cerrada con respuesta personal
 Iris · especialista
 La vacante caducó sin respuesta
@@ -720,6 +770,9 @@ Casa rural
 Servidor casero
 Hacer ejercicio
 Estudio propio
+Siete años de retrospectivas
+Veterano de Jirafa
+Sprints cerrados
 Selecciona un clásico para estudiarlo. Consulta las fechas y las primas en el mercado de empleo.
 Tu primer encuentro o contrato aparecerá aquí.
 En demanda hasta
@@ -845,13 +898,17 @@ Tu contrato
 CV y contactos
 Ahorro frente a tu contrato
 Ganas 1 al completar la entrega sin bugs.
+Tu salario ya iguala o supera la oferta. La taza también es tuya.
 Cada petición consume una ronda. Si falta margen, la empresa puede ceder en parte o rechazarla. Conservas lo ya pactado.
-Plus de guardia
+Guardias y turnos
+Bruto anual con complemento de rango · Tú {mine} · Junior {junior}
 Volver a la empresa externa para una última subida
 Ramas afines equipadas
 Renuncias a la contraoferta. Tu contrato original sigue vigente si te retiras.
 En búsqueda activa
 Salida
+Complemento de rango
+Cada 6 nóminas del contrato se reconoce un rango ganado. Cada rango suma 200 € brutos al mes, hasta 600 €. El sueldo de 150.000 € queda excluido.
 Bruto base
 «Justo hoy íbamos a revisar tus condiciones. Qué casualidad.»
 h/sem. con trayectos
@@ -860,10 +917,13 @@ Cada sprint interactivo representa un cierre mensual. Euros ficticios, independi
 Contraoferta actual
 Retirar candidatura
 El mercado abre el lunes antes de empezar y al cerrar el viernes.
+Diez años. Dirección te ha regalado una taza. Al quitarle la etiqueta aparece la oferta del nuevo Junior.
 Neto mensual
 Sin guardias
 Propuesta externa
 Con guardias
+Pedir equiparación · +{gap} brutos al año
+Pídela al cierre del viernes o al planificar el lunes, sin otra negociación en curso.
 Resuelve la candidatura para continuar la jornada.
 Última nómina
 estrés de martes a viernes
@@ -878,6 +938,7 @@ Propuesta final
 Rondas
 Ahorro al mes
 Valoración
+Antigüedad · {n} nóminas en esta empresa
 Firmar con
 Comunicación y mentoría
 Aceptar la contraoferta
@@ -1037,7 +1098,7 @@ Staff
 Principal
 Fellow
 Técnica
-Martes y jueves por la tarde durante un sprint. Sustituye tu rutina de casa. Por turno gastas 12 de energía, sumas 6 de estrés y ganas 5 XP en {skill}.
+Martes y jueves por la tarde durante un sprint. Sustituye tu rutina de casa. Por turno gastas 16 de energía, sumas 10 de estrés y ganas 5 XP en {skill}.
 Mi gente
 Esta tarde trabajas con {name} en {firm}. Tu rutina de casa se pausa.
 +7 respeto · +12 confianza · +10 afinidad
@@ -1338,6 +1399,10 @@ Técnica · Una por día
 Dani · {n}/{goal} sesiones
 Devuelve primero los talentos que dependen de este.
 Cierra un sprint y gana {n} puntos para combinar dos ramas.
+Aprende y resuelve tickets. Las reuniones entrenan comunicación.
+Estima tickets, revisa cambios y negocia plazos. Prueba una reunión de coordinación en tu agenda.
+Diseña servicios, forma a Dani y gestiona incidencias. Delega trabajo en reuniones de coordinación.
+Delega entregas, entrevista candidatos y defiende al equipo. El exceso de reuniones consume tiempo y aumenta el estrés.
 Equipar
 Materia de estudio
 Devolver punto
@@ -1367,9 +1432,9 @@ Caza de bugs
 Prototipo exprés
 Elige una materia. Estudiar en Jirafa da 8 XP. Las primeras {max} candidaturas manuales dan 1 XP cada {step} clics.
 Junior
-Profesional
+Mid
 Senior
-Referente
+Tech Lead
 Cada ascenso añade 1 punto de entrega al iniciar el siguiente sprint.
 {projects} proyectos · {weeks} sprints · {graduates} mentorías completas
 Evaluación del viernes
@@ -1459,6 +1524,9 @@ Arqueología de software · Git y un lenguaje clásico al nivel 3 eliminan 3 de 
 Auditar código
 Auditoría de IA · Pruebas y automatización al nivel 5 permiten revisar cuatro bloques a la vez.
 Delegar en Botijo IA
+Laura pregunta quién mantiene el código del bot. El bot te ha mencionado.
+Documentar riesgos con Laura. Queda pendiente la auditoría
+Aceptar la autoría sin leer
 Botijo IA
 Descanso
 Bugs
@@ -1472,41 +1540,130 @@ El cliente quiere un botón para deshacer el botón de deshacer.
 Aclarar qué necesita
 Añadir otro botón
 Fin de jornada
+Dani lleva dos horas defendiendo su código ante tres responsables.
+Escuchar a Dani y mediar
+Cerrar el debate por decreto
 La demo empieza en cinco minutos. El historial solo funciona con tu usuario.
 Probar con una cuenta nueva
 Mostrarlo desde mi portátil
 Entrega estable. Alguien acaba de escribir «gracias» en Jirafa.
+Roberto y el cliente usan tres definiciones de «terminado».
+Acordar criterios de aceptación
+Elegir la más corta
+Laura propone separar el servicio de pagos. Hoy también calcula los cumpleaños.
+Diseñar una interfaz común
+Duplicar la lógica
+Dirección quiere ahorrar eliminando el entorno de pruebas. Sara espera tu respuesta.
+Defender el presupuesto de calidad
+Aceptar el recorte
+La campaña de mañana espera diez veces más tráfico. Laura trae las métricas.
+Revisar los cuellos de botella
+Posponer las pruebas de carga
+Dani trae su primer diseño de arquitectura. Hay una flecha que sale del papel.
+Guiar a Dani en la revisión
+Sustituirlo por tu diseño
+Lucía pregunta si el lunes puede ser el viernes pasado.
+Renegociar la fecha
+Recortar las pruebas
+Dani pide dirigir la entrega. Tu agenda ya tiene dos lunes.
+Delegar la entrega en Dani
+Centralizar las decisiones
+Roberto necesita una fecha. El ticket solo dice «mejorar eso».
+Dividir el trabajo y estimarlo
+Prometerlo para hoy
+Dani cubrirá tu guardia. La guía empieza por «pregúntame».
+Preparar un relevo con Dani
+Dejarle tu teléfono
+Laura necesita refuerzos. Dirección propone contratar a quien escriba más rápido.
+Preparar una entrevista con Laura
+Cubrir la vacante sin entrevista técnica
+Sara detecta pedidos duplicados. El teléfono de guardia vibra al ritmo de las ventas.
+Coordinar la respuesta con Sara
+Atender todo en solitario
+Dani quiere mantener el servicio que le enseñaste a depurar.
+Compartir la responsabilidad
+Quedarte todas las guardias
+Dani lleva meses formando a otros. Hoy se revisan los ascensos.
+Defender el trabajo de Dani
+Aplazar la conversación
+Laura ha enviado 900 líneas. La descripción dice «retoque».
+Revisar los cambios con Laura
+Aprobar sin mirar
+Sara recibe un fallo que solo ocurre en el móvil del cliente.
+Pedir trazas y reproducirlo
+Cerrar por falta de datos
+Lucía trae ocho prioridades número uno para el trimestre.
+Negociar qué se queda fuera
+Comprometer al equipo con todas
+Lucía pregunta si podemos revertir la migración. El botón tiene un TODO.
+Ensayar la recuperación
+Confiar en la copia de anoche
+Roberto invita a todo el equipo a seis reuniones de seguimiento.
+Representar al equipo y proteger su tiempo
+Reenviar las seis invitaciones
 Semana anterior y primer contrato
+Todo listo. Lucía mira el reloj y luego la puerta.
+Quedarse a reducir riesgos
+Salir antes y cambiar los bloques restantes por descanso
 Corregir bugs
 JRF-404 · Errores al guardar
+Sara ha encontrado una prueba que solo pasa cuando alguien la mira.
+Aislar la condición de carrera
+Desactivar la prueba
 Concentrarse (+1)
 Concentración activa
 Entrega frágil. La deuda generará más bugs el lunes.
 +{work} avance · +{debt} deuda · +1 sin revisar
 Objetivo del viernes · {goal} puntos, cero bugs y deuda del {limit} % o menos.
 Botijo ha recibido tu silla y una cuenta de correo. Ya ha abierto una incidencia porque nadie entiende tu código. ¿Puedes volver el lunes?
+Entrega lista. Lucía propone dejar preparado el lunes.
+Revisar riesgos antes de salir
+Adelantar trabajo del lunes
 Cada bloque dura 5 s. Elige una hora y cambia su tarea, incluso mientras trabajas. Puedes pausar para planificar.
 Revisa hasta {n} bloques anteriores y reduce su deuda.
+Laura detecta 800 consultas para mostrar un avatar.
+Revisar el plan de ejecución
+Cachear la respuesta
+Gestión de equipo
+Contratación y prioridades. Cada reunión útil aporta {work} de trabajo base.
 Roberto propone una reunión para decidir si hace falta otra reunión.
 Mandar un resumen y cerrar la sala
 Seguir programando en la llamada
 Dani pregunta si borrar los tests que fallan cuenta como arreglarlos.
 Depurar juntos
 Hacer su ticket por él
+Sara pregunta si alguien probó la migración con datos que no se llaman Pepe.
+Ensayar la vuelta atrás
+Migrar de golpe
+El lunes empiezas con +{n} de trabajo.
 Lunes · Sprint {n}
 Siguiente jornada
 Sin cambios
 Ahora
 Quedan bugs abiertos. Algunos volverán el lunes.
+Producción caída. El lunes se revisa el incidente.
+El parche temporal caduca el viernes.
 Queda trabajo pendiente. El equipo se sumará el lunes.
 Botijo IA · {n} sin revisar · {end} al acabar hoy
+Laura abre la web en el móvil. El botón de pagar vive fuera de la pantalla.
+Rehacer el diseño adaptable
+Fijar un ancho a mano
 Planifica tu jornada
+Sara trae el informe de la caída del viernes. Tu frase aparece en negrita.
+Corregir la causa con Sara
+Aplicar un parche temporal. Volverá el viernes
 Energía
 Preparar el próximo sprint
+Roberto ha impreso el repositorio para revisarlo en el tren. Faltan 312 páginas.
+Enseñarle a usar Git sin conexión
+Imprimir el resto
 Recuperarme
 Sara ha reproducido el fallo de guardado. Basta con darle a guardar.
 Aislar el fallo con Sara
 Aplicar un parche urgente
+El parche del lunes ha caducado. Lucía reconoce la alerta.
+Retirar el parche y corregir el fallo
+«Está todo probado». Repetir la caída
 Viernes. Lucía pregunta quién se queda de guardia si desplegamos ahora.
 Validar antes del despliegue
 Desplegar y cruzar los dedos
@@ -1518,15 +1675,28 @@ Oferta de rescate · +2 al CV para volver y arreglar el desastre.
 Laura ha dejado 47 comentarios en tu revisión. El primero dice «una cosita».
 Revisar el código con Laura
 Resolverlos todos con un «hecho»
+Hasta el viernes, cada reunión útil reduce la deuda en {n}.
 Con {n} bloques sin revisar al cierre del viernes, Botijo se queda con tu puesto. Audita antes de entregar.
-Rutina guardada para mañana
+Rutina general guardada
 En curso
+Hasta el viernes, cada reunión útil suma {n} de trabajo extra y {n} de deuda.
 Repetir este plan cada mañana
+Roberto pide «un botón más». El boceto tiene cuatro pantallas.
+Negociar el alcance
+Aceptar el cambio
 Avanzar hasta la próxima decisión
 Empezar jornada
 Estrés
+Reunión de coordinación
++{work} de trabajo · Quedan {n}/{max} reuniones útiles hoy. Las siguientes aumentan el estrés sin avanzar.
+Dirección técnica
+Arquitectura y mentoría. Programar o corregir rinde {n} punto más por bloque. Cada reunión útil aporta {work} de trabajo base.
 Hacer pruebas
 Rindes menos por cansancio o estrés. Programa un descanso.
+Elige cada lunes cómo ejercer de Tech Lead. Conservas el sueldo y la elección hasta que la cambies.
+Lucía pide garantías. Hay riesgos sin resolver y producción espera.
+Validar y reducir riesgos
+«Está todo probado». Desplegar y provocar una caída
 Fin de semana
 No se ha podido guardar. Tu progreso solo vive en esta pestaña.
 Partida
@@ -1739,6 +1909,7 @@ Estudio vendido
 Publicar expansión · +50 % de público futuro
 Mes prometido
 Mostrar demo y prometer una fecha
+Demanda los primeros 3 meses · umbrales de 45, 60 y 80 puntos
 Tras la demo puedes vender una tanda de pruebas a mitad de precio y recibir correcciones al próximo cierre.
 Motor
 Con dos lanzamientos y un premio o un clásico de culto, llega una oferta. Si aceptas, conservas el catálogo como recuerdo y cedes las ventas futuras.
@@ -2339,6 +2510,18 @@ Lo intento igual
 Copiar, pegar, cambiar el nombre
 Me apasiona vuestra misión
 Cien veces. Sigues sin saber cuál es.
+Mi compañero de remoto
+Se sienta sobre el teclado y aun así mejora el ambiente.
+Fuera de la oficina
+Por fin tienes fotos de algo que no sea un error.
+Diez años y una taza
+Se puede meter en el lavavajillas. El aumento se lava a mano.
+Este sprint lo lleva Dani
+Tu antiguo alumno te ha pedido que no toques nada.
+Por fin soy Senior
+Cero líneas de código. Tres calendarios en conflicto.
+En mi máquina funciona
+Perfecto. Ahora tu portátil es producción.
 Estoy de vacaciones
 Volvió producción. La arena sigue en el teclado.
 Tenemos que hablar

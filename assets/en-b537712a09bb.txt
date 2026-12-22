@@ -108,7 +108,9 @@ Sign an exclusive deal · upfront payment, −25% demand and no mods
 Get rejected for lack of experience by one of your graduates.
 Click apply {count} times
 Click apply for the first time
+Start as Senior or Tech Lead and finish a weekly delivery without manual coding.
 Take three multinationals offline by abandoning an eleven-line library.
+Give all five feature tickets to a trained Dani. No manual coding, bots or coordination meetings.
 Live through {count} story events
 Sell a full release copy of the job-hunting clicker for €2.99.
 Pass {count} act milestones
@@ -119,6 +121,8 @@ Earn more teaching code than writing it in one lifetime, with income from both.
 Get {count} interviews in one run
 Get your first interview
 Open a Jirafa ticket during an argument with your partner.
+Claim everything is tested and bring down production.
+Collect 120 consecutive paychecks at one company.
 Receive a negative review from someone who played one of your games for 1,000 hours.
 Apply to {count} impossible offers
 Apply to your first impossible offer
@@ -127,6 +131,8 @@ Pass on your first impossible offer
 Work five consecutive 14-hour days in your Bali apartment.
 Buy {count} permanent upgrades
 Buy your first permanent upgrade
+Reach a bond of {count} with your pet.
+Collect photos from {count} different holiday destinations.
 Own {count} × {name}
 Earn €150,000 annually for twelve consecutive monthly AI deliveries, fully audited and without manual coding.
 Produce {count} applications per second
@@ -200,7 +206,7 @@ Progress per generated block
 Use Botijo, meet the work goal and finish Friday with no unreviewed blocks. The first delivery unlocks agents and the second unlocks specialties.
 Unreviewed blocks that trigger dismissal
 Building, fixing, pairing or using techniques other than leadership breaks this month’s streak.
-With four deliveries, a contract and the prompt specialty, you can get promoted during the bubble. Your specialty is locked to the contract.
+With eight reviewed deliveries and a contract you can get promoted in prompts during the boom. Your specialty is locked. Three unchecked blocks at month end cost you the job. During a crash, one is enough.
 Next income
 Latent bugs
 Negotiate senior position
@@ -347,7 +353,7 @@ Dani · “You helped me with tests. Now I get to look after the team.”
 Deposit €500 of your own money
 Sell after 12 months and a launch. Retire after 24 months with a CTO, three markets and a profitable last month. Both endings permanently close management.
 Enter market · €3,000
-The business distributes 25% of profits according to ownership and reinvests the rest. Your personal product settles separately.
+Owners share 25% of profits according to their stakes. This rises to 35% with a working CTO, two prior releases and six months of expenses in cash. The rest is reinvested.
 Dismiss
 Your priority this month
 Hire
@@ -418,36 +424,55 @@ Support
 BugCorp cuts prices. Assign sales or lose four clients.
 Decision pending
 Desktop
+Ticket in progress
+Starting or answering jumps to the next decision, crisis or end of day. You choose every answer.
+Enable auto-advance
+Auto-advance on
 Back to messages
 Chat with {name}
 City
+Copy the current plan to a weekday. It takes priority over the general routine the next time that day starts.
+Delegate a ticket today
+Ticket delivered
 Open profile
+No teammates available.
 Work archive
+Dani founded his own company and no longer takes team tickets.
 All signed. This time we’re on the same side of the table.
 Home
 Your team will message you after your first incident together.
 Jobs
+Ticket type
 Level {n}
 Opening the office…
+Specialty
 Messages
+Outside specialty
 A decision is waiting in Jirafa.
 Next level
 Resume negotiations
 Office
+Overloaded
 Pending
 Phone
 Plan shift
 Sprint progress
 I got promoted! I’m at {firm} now. Remember where we started?
+Recall ticket
+Replace plan
 Reply in Jirafa
+Remove plan
 Return to Jirafa
 Could not open the office. Retry
 Your next delivery could decide your contract.
 Open {app}
 Find a job
+Copy plan
 Delivery
 Select the laptop, phone or briefcase to open them.
+One ticket a day, delivered at closing. A third weekly assignment overloads a teammate. After training ({n}/{goal}), Dani can take all five.
 {name} is waiting for you
+Weekday routines
 Jirafa
 Dani sets the clock to Friday. The test finally passes. You find your first Jirafa comment. “Let’s look at it on Monday.”
 Dani slides the keyboard across. The new intern spots the bug before introductions are over. This time both of you take notes.
@@ -462,8 +487,12 @@ Sit with the intern and let them drive.
 Show you the line on my CV I earned fixing this.
 Message from Dani · “I’ve been invited to the next hiring panel at {firm}. Do you still have that ticket?”
 Dani still has your first ticket. You can meet again at {firm} in {months} months.
+Debt cleanup
+Feature
 Satirical simulation. No real applications are sent.
 Close
+Bug fixes
+Negotiate scope
 Available to spend: {count}
 {years} years · +{percent} % production
 Years of experience
@@ -473,8 +502,8 @@ Overdue invoice
 Fix Botijo
 “One tiny change. Can we add invoicing?”
 “While you are at it, could you translate it into fourteen languages?”
-After 3 payments, start an agency for €900 before your next project. Your team prevents delays and defaults.
-Net amounts after delivery costs.
+After 3 payments, start an agency for €900. Your team prevents defaults and bills 20 hours instead of 16 for fixed projects.
+Net payments. If employed, collecting a fee adds 5 stress each day from Tuesday to Friday.
 Between jobs, advance a month in home finances if you can cover bills.
 Paid · next project next month
 Rush client flagged for nonpayment. Only 60% recoverable.
@@ -486,7 +515,7 @@ Unpaid invoice · recover 60%
 Deliver as agreed
 Your inbox is empty. For now.
 Handle extras yourself
-16 h · 5 days
+{hours} h · 5 days
 Start agency
 It wasn't impossible. It was just badly designed.
 An interview! It was an automated survey, but it counts.
@@ -577,6 +606,8 @@ Adopt
 Recruiting
 Self-employed · advance one month
 Net worth including equipment at cost
+{n} to claim
+Honours
 Bond
 Business
 Choose a permanent companion. Care costs €30 a month. Affection never decays while away.
@@ -599,6 +630,7 @@ View freelance gigs and job openings
 Essentials
 Financial independence
 Inseparable. Pet care now also gives 3 communication XP.
+Pick a skill with room for this XP.
 Available
 Games
 Shortfall at month end
@@ -616,6 +648,7 @@ Resume manual maintenance
 Finances
 monthly
 Move before starting Monday or after finishing Friday.
+Next goal
 Night
 Nomad life
 Open source
@@ -627,6 +660,7 @@ Companion
 Projects
 Maintenance covered
 Review retirement options in Family
+Rewards go to your study focus. You can change it before claiming XP.
 Your room
 Pick an activity. It repeats after each shift until you change it.
 Months covered by cash
@@ -643,7 +677,10 @@ Transport
 Users
 Pet care
 Project
+First anniversary
 App · Due Yesterday?
+On-call architect
+Team historian
 Bicycle
 Spend time with your pet
 Pixel the cat
@@ -656,6 +693,7 @@ Vue · €0.95 per user monthly
 +5 energy per evening
 −10 energy · development or maintenance
 Mentoring · €1.15 per user monthly
+A decade in production
 Rent-free. Leftovers included.
 −3 stress per evening.
 JavaScript · €0.75 per user monthly
@@ -668,12 +706,21 @@ No planned activity
 +1 development per evening
 +18 energy · −4 stress
 +1 development per evening.
+Talent academy
 Family room
+First Friday survivor
+Five years without a manual
 City flat
 Game · The Last Standup
+Completed mentorships
+Deployment legend
 Lisbon apartment
+Release factory
+Dani’s teacher
 Play music
+Legacy code oracle
 Desk plant
+Projects shipped
 Free evening
 Submit my in-game profile
 Auto-reject · −3 reputation per initial rejection
@@ -704,6 +751,9 @@ A successful hire costs 1 trust at their previous company.
 Years of experience
 Rebuild the product for free · −10 reputation
 Former colleague
+Part of the furniture
+Release specialist
+Safe pair of hands
 Closed with personal feedback
 Iris · specialist
 Vacancy expired without a reply
@@ -720,6 +770,9 @@ Country house
 Home server
 Exercise
 Private studio
+Seven years of retrospectives
+Jirafa veteran
+Completed sprints
 Select a classic to study it. Check dates and premiums in the job market.
 Your first encounter or contract will appear here.
 In demand until
@@ -845,13 +898,17 @@ Your contract
 CV and contacts
 Savings vs current contract
 Earn 1 for a complete bug-free delivery.
+You already earn at least as much. You get to keep the mug.
 Each request takes one round. With little leverage, expect a compromise or rejection. Previous agreements stand.
-On-call bonus
+On-call and extra shifts
+Annual gross including rank bonus · You {mine} · Junior {junior}
 Go back to the outside firm for one last raise
 Matching specializations equipped
 Forfeit the retention offer. Your original contract still stands if you withdraw.
 Open to work
 Opening
+Rank bonus
+Every 6 paychecks on this contract unlock one earned rank. Each adds €200 gross per month, up to €600. The €150,000 salary is excluded.
 Base gross
 “We were just about to review your terms today. What a coincidence.”
 h/week incl. commute
@@ -860,10 +917,13 @@ Each interactive sprint closes one month. Fictional euros are separate from tuto
 Retention offer
 Withdraw application
 The market opens before Monday starts and after Friday ends.
+Ten years. Management gave you a mug. Under the sticker is the new Junior’s offer.
 Monthly net
 No on-call
 Outside offer
 On-call
+Request equal pay · +{gap} gross per year
+Ask at Friday close or during Monday planning, outside other negotiations.
 Resolve the application to resume work.
 Latest payslip
 stress Tue–Fri
@@ -878,6 +938,7 @@ Final offer
 Rounds
 Monthly savings
 Score
+Tenure · {n} paychecks at this company
 Sign with
 Communication and mentoring
 Accept counteroffer
@@ -1037,7 +1098,7 @@ Staff
 Principal
 Fellow
 Technical
-Tuesday and Thursday evenings for one sprint, replacing your home routine. Each shift costs 12 energy and adds 6 stress and 5 {skill} XP.
+Tuesday and Thursday evenings for one sprint, replacing your home routine. Each shift costs 16 energy and adds 10 stress and 5 {skill} XP.
 My people
 Tonight you work with {name} at {firm}. Your home routine pauses.
 +7 respect · +12 trust · +10 affinity
@@ -1338,6 +1399,10 @@ Technique · One per day
 Dani · {n}/{goal} sessions
 Refund dependent talents first.
 Finish a sprint and earn {n} points to combine two branches.
+Learn the ropes and resolve tickets. Meetings train communication.
+Estimate tickets, review changes and negotiate deadlines. Try a coordination meeting in your plan.
+Design services, coach Dani and handle incidents. Delegate work in coordination meetings.
+Delegate releases, interview candidates and defend the team. Too many meetings cost time and raise stress.
 Equip
 Study focus
 Refund point
@@ -1367,9 +1432,9 @@ Bug hunt
 Rapid prototype
 Pick a subject. Study in Jirafa for 8 XP. Your first {max} manual applications award 1 XP per {step} clicks.
 Junior
-Developer
+Mid
 Senior
-Principal
+Tech Lead
 Each promotion adds 1 delivery point at the start of the next sprint.
 {projects} projects · {weeks} sprints · {graduates} completed mentorships
 Friday review
@@ -1459,6 +1524,9 @@ Software archaeologist · Level 3 Git and a classic language remove 3 extra debt
 Audit code
 AI auditor · Level 5 testing and automation let you review four blocks at once.
 Delegate to Botijo AI
+Laura asks who owns the bot’s code. The bot tagged you.
+Document risks with Laura. An audit is still due
+Sign off without reading
 Botijo AI
 Break
 Bugs
@@ -1472,41 +1540,130 @@ The client wants a button to undo the Undo button.
 Clarify the request
 Add another button
 Shift complete
+Dani has spent two hours defending his code to three managers.
+Hear Dani out and mediate
+Overrule the team
 The demo starts in five minutes. History only works for your account.
 Test with a new account
 Demo it from my laptop
 Stable release. Someone just typed “thanks” in Jirafa.
+Roberto and the client have three definitions of “done”.
+Agree on acceptance criteria
+Pick the shortest
+Laura wants a separate payments service. It also tracks birthdays.
+Design a shared interface
+Duplicate the logic
+Management wants to cut the test environment. Sara awaits your reply.
+Defend the quality budget
+Accept the cut
+Tomorrow’s campaign expects ten times the traffic. Laura brings metrics.
+Review bottlenecks
+Defer load tests
+Dani brings his first architecture diagram. One arrow goes off the page.
+Coach Dani through the review
+Replace it with yours
+Lucía asks if Monday can be last Friday.
+Renegotiate the deadline
+Cut testing
+Dani wants to lead the release. Your calendar already has two Mondays.
+Delegate the release to Dani
+Centralise decisions
+Roberto needs a date. The ticket just says “improve that”.
+Break it down and estimate
+Promise it today
+Dani will cover your shift. The guide starts with “ask me”.
+Walk Dani through the handover
+Leave your number
+Laura needs help. Management wants the fastest typist.
+Design an interview with Laura
+Fill the vacancy without a technical screen
+Sara finds duplicate orders. The on-call phone buzzes with every sale.
+Coordinate the response with Sara
+Handle it alone
+Dani wants to maintain the service you taught him to debug.
+Share responsibility
+Keep every shift
+Dani has trained others for months. Today is promotion review day.
+Make the case for Dani
+Defer the conversation
+Laura submitted 900 lines. The description says “tweak”.
+Review the changes with Laura
+Approve unread
+Sara gets a bug that only happens on the client’s phone.
+Get logs and reproduce it
+Close for lack of evidence
+Lucía brings eight top priorities for the quarter.
+Negotiate what to leave out
+Commit the team to all eight
+Lucía asks about rollback. The button contains a TODO.
+Rehearse recovery
+Trust last night’s backup
+Roberto invites the whole team to six status meetings.
+Represent the team and protect their time
+Forward all six invitations
 Previous week and first contract
+All done. Lucía looks at the clock, then the door.
+Stay to reduce risks
+Leave early and replace remaining blocks with breaks
 Fix bugs
 JRF-404 · Save errors
+Sara found a test that only passes when someone watches.
+Isolate the race condition
+Disable the test
 Focus (+1)
 Focused
 Fragile release. Debt will cause more bugs on Monday.
 +{work} work · +{debt} debt · +1 unchecked
 Friday goal · {goal} points, zero bugs and at most {limit}% debt.
 Botijo got your chair and an email account. It already filed a ticket because nobody understands your code. Can you come back on Monday?
+Delivery ready. Lucía suggests getting ahead for Monday.
+Check risks before leaving
+Get ahead for Monday
 Each slot lasts 5s. Pick a time and change its task, even while working. Pause to plan at your own pace.
 Review up to {n} earlier blocks and reduce their debt.
+Laura finds 800 queries behind one avatar.
+Inspect the query plan
+Cache the response
+Team management
+Hiring and priorities. Each productive meeting adds {work} base work.
 Roberto wants a meeting to decide if you need another meeting.
 Send notes and end the meeting
 Keep coding during the call
 Dani asks if deleting failing tests counts as fixing them.
 Debug together
 Finish his ticket for him
+Sara asks if anyone tested the migration with data other than Bob.
+Rehearse a rollback
+Migrate everything
+Monday starts with +{n} work.
 Monday · Sprint {n}
 Next shift
 No change
 Now
 Open bugs remain. Some will return on Monday.
+Production is down. Incident review on Monday.
+Temporary fix expires on Friday.
 Unfinished work. The team will join in on Monday.
 Botijo AI · {n} unchecked · {end} by close today
+Laura opens the site on mobile. The pay button lives offscreen.
+Fix the responsive layout
+Hardcode a width
 Plan your shift
+Sara brings Friday’s outage report. Your quote is in bold.
+Fix the underlying cause with Sara
+Apply a temporary fix. It will break again on Friday
 Energy
 Prepare for next sprint
+Roberto printed the repo for his train ride. He is 312 pages short.
+Show him offline Git
+Print the rest
 Recover
 Sara reproduced the save bug. Just hit Save.
 Isolate the bug with Sara
 Ship a hotfix
+Monday’s patch expired. Lucía recognises the alert.
+Remove the patch and fix the bug
+“All tested.” Repeat the outage
 Friday. Lucía asks who is on call if we deploy now.
 Verify before deploying
 Deploy and cross your fingers
@@ -1518,15 +1675,28 @@ Rescue offer · +2 CV to come back and fix the mess.
 Laura left 47 review comments. The first says “one tiny thing”.
 Review the code with Laura
 Mark everything as done
+Through Friday, each productive meeting clears {n} debt.
 Leave {n} blocks unchecked at Friday close and Botijo gets your job. Audit before shipping.
-Routine saved for tomorrow
+General routine saved
 Working
+Through Friday, each productive meeting adds {n} extra work and {n} debt.
 Repeat this plan every morning
+Roberto wants “one more button”. The mockup has four screens.
+Negotiate the scope
+Accept the change
 Skip to the next decision
 Start shift
 Stress
+Coordination meeting
++{work} work · {n}/{max} productive meetings left today. Extra meetings increase stress and produce no work.
+Technical leadership
+Architecture and mentoring. Coding or fixing earns {n} extra point per block. Each productive meeting adds {work} base work.
 Run tests
 Fatigue or stress is slowing you down. Schedule a break.
+Choose your Tech Lead focus on Mondays. Your pay stays the same and your choice carries over.
+Lucía wants assurances. Unresolved risks remain before release.
+Validate and reduce risks
+“All tested.” Deploy and cause an outage
 Weekend
 Could not save. Your progress only lives in this tab.
 Save
@@ -1739,6 +1909,7 @@ Studio sold
 Release expansion · +50% future reach
 Promised month
 Show a demo and promise a date
+First 3 months of demand · thresholds at 45, 60 and 80 points
 After a demo, sell one batch of half-price test copies and get fixes at the next close.
 Engine
 Two releases and an award or cult classic attract a bid. Accepting keeps your catalog as a souvenir and gives up future sales.
@@ -2339,6 +2510,18 @@ Applying anyway
 Copy, paste, change the name
 I love your mission
 A hundred times. You still do not know what it is.
+My remote coworker
+Sits on the keyboard. Still great for morale.
+Out of office
+Finally, photos of something other than an error.
+Ten years and a mug
+Dishwasher safe. Hand wash the raise.
+Dani is running this sprint
+Your former student asked you not to touch anything.
+Finally a Senior
+Zero lines of code. Three calendar conflicts.
+Works on my machine
+Great. Your laptop is production now.
 I’m on holiday
 Production is back. The sand is still in the keyboard.
 We need to talk
