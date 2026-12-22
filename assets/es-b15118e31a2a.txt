@@ -254,6 +254,25 @@ Cobra 6 encargos y deja el empleo asalariado.
 Completa 3 sprints.
 Gradúa a 4 aprendices y ayuda a ascender a 2 compañeros distintos.
 Guarda 5 finales profesionales distintos. En esta vida forma a un alumno y alcanza nivel 10 en una habilidad.
+Mes {month} ·
+Aporte ya incluido
+«He reservado tiempo para aplicar lo aprendido. ¿Adelantamos la entrega o limpiamos el código? Te cubro la limpieza».
+«Ha vuelto a pasar. Rescaté tu mensaje del archivo de correos importantes, justo al lado del menú del comedor».
+«Acabamos de lanzar nuestra versión. Te paso la demo». Ya sabes cómo acortar la entrega.
+Sin efecto adicional por el límite
+Asunto pendiente
+Compartir los pasos. Mejorará la próxima respuesta.
+Enviar solo el resultado. Quedará menos material para la próxima vez.
+Dirige tu equipo
+Documentaste los pasos.
+«¿Guardamos este caso para la formación? Mi primer curso fue un enlace a una wiki borrada».
+Solo enviaste el resultado.
+«Quiero enseñar cómo resolvimos esto. ¿Guardo el proceso o solo el pantallazo verde?»
+«¿Dejamos instrucciones para el próximo viernes o confiamos otra vez en la astrología?»
+Contacto del sector
+Competencia · {company}
+«Me piden una presentación con lo aprendido. De momento tengo la portada».
+«Mi colección de fallos irrepetibles acaba de crecer. ¿Anotamos los pasos?»
 1998
 Excelverso
 La última factura, cobrada

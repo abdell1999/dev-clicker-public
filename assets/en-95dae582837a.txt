@@ -254,6 +254,25 @@ Collect payment for 6 gigs and leave salaried work.
 Complete 3 sprints.
 Train 4 graduates and help 2 different coworkers get promoted.
 Collect 5 different career endings. Train a graduate and reach skill level 10 in this life.
+Month {month} ·
+Already included
+“I set aside time to put that lesson to use. Ship sooner or clean up the code? I can help with cleanup.”
+“It happened again. I found your message in my important mail folder, right next to the lunch menu.”
+“We just shipped our version. Here’s the demo.” Now you know a shortcut to delivery.
+No extra effect at the limit
+Unfinished business
+Share the steps. Improve your next response.
+Send just the result. Less material for next time.
+Your team lead
+You documented the steps.
+“Can we use this for onboarding? My first course was a link to a deleted wiki.”
+You only sent the result.
+“I want to show how we solved this. Should I save the process or just the green screenshot?”
+“Shall we leave instructions for next Friday or stick with astrology?”
+Industry contact
+Competitor · {company}
+“They want a slide deck on lessons learned. So far I have a title slide.”
+“Another entry for my collection of impossible-to-reproduce bugs. Shall we write down the steps?”
 1998
 Sheetverse
 The last invoice, paid
